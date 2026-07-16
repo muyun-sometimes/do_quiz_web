@@ -111,6 +111,7 @@ quiz_web/
 ```
 
 ### 📡 API 接口
+```
 接口	方法	说明
 /api/questions	GET	按题型获取题目列表
 /api/submit	POST	提交答案，返回判题结果
@@ -119,7 +120,7 @@ quiz_web/
 /api/config	GET/POST	获取/更新 AI 配置
 /api/upload_questions	POST	导入题库文件（支持 .docx/.pdf/.doc）
 /api/version	GET	获取题库版本（文件修改时间）
-
+```
 ### 🧩 如何贡献
 欢迎提交 Issue 和 Pull Request！
 
@@ -134,7 +135,7 @@ Fork 本仓库
 打开 Pull Request
 
 ### 📜 License
-本项目采用 MIT 许可证，详情见 LICENSE 文件。
+本项目采用 Apache 许可证，详情见 LICENSE 文件。
 
 ### 🙏 致谢
 DeepSeek 提供 AI 解析能力
