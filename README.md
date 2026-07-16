@@ -60,7 +60,9 @@
 bash
 
 git clone
+
 https://github.com/muyun-sometimes/do_quiz_web.git
+
 cd quiz_web
 
 ### 2. 安装依赖
