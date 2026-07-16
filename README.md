@@ -144,39 +144,3 @@ Font Awesome 部分图标参考
 如有问题或建议，欢迎提交 Issue 或联系作者。
 
 ### ⭐ 如果觉得这个项目对你有帮助，请给一个 Star 支持一下！
-
-## 📌 如何使用
-
-1. 在项目根目录创建 `README.md` 文件。
-2. 将上面的内容粘贴进去。
-3. 替换其中的 `yourusername`、`your-email` 等占位信息。
-4. 如果有 `LICENSE` 文件，确保存在；如果没有，可以添加 MIT 许可证。
-
----
-
-## 🧪 可选：添加 `questions.example.json`
-
-为了让用户了解题库格式，可以创建一个示例文件：
-
-```json
-{
-  "questions": [
-    {
-      "id": 1,
-      "type": "choice",
-      "question": "Python 中定义函数的关键字是？",
-      "options": ["def", "function", "define", "func"],
-      "answer": "def",
-      "correctText": "def",
-      "explanation": "Python 使用 def 关键字定义函数。"
-    },
-    {
-      "id": 2,
-      "type": "judge",
-      "question": "Python 是解释型语言。",
-      "answer": "A",
-      "correctText": "正确",
-      "explanation": "Python 代码逐行解释执行。"
-    }
-  ]
-}
