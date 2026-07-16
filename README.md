@@ -135,7 +135,7 @@ ren questions.example.json questions.json
 在项目根目录创建 config.json 文件。
 
 用记事本打开，粘贴以下内容：
-
+```
 json
 {
     "deepseek_api_key": "your-api-key-here",
@@ -143,6 +143,7 @@ json
     "model": "deepseek-chat",
     "api_base": "https://api.deepseek.com/v1/chat/completions"
 }
+```
 将 your-api-key-here 替换为你的 DeepSeek API Key（可在 DeepSeek 平台 获取）。
 
 如果不使用 AI 功能，将 "ai_enabled": true 改为 false，或者不创建此文件。
@@ -180,6 +181,7 @@ http://127.0.0.1:5000
 在运行 python app.py 的命令提示符窗口中，按 Ctrl + C 即可停止 Flask 服务。
 
 ### ❗ 常见问题排查
+```
 问题	解决方法
 pip install 报错	使用 python -m pip install -r requirements.txt，或换用清华镜像源
 python 命令未找到	Python 未安装或未添加到 PATH，重新安装并勾选“Add Python to PATH”
@@ -190,6 +192,8 @@ ModuleNotFoundError: No module named 'flask'	依赖未安装成功，重新执�
 加载题库失败（0 道题）	检查 questions.json 是否存在且格式正确；浏览器缓存可清除
 .doc 文件导入失败	需要安装 Microsoft Office Word，或先将 .doc 另存为 .docx 再上传
 AI 解析无响应	检查 config.json 中 API Key 是否正确；检查网络是否通畅
+```
+
 ### 📌 总结
 完成上述步骤后，你就成功在本地运行了一个功能完整的刷题工具。你可以：
 
@@ -203,7 +207,8 @@ AI 解析无响应	检查 config.json 中 API Key 是否正确；检查网络是
 
 如果还有其他问题，欢迎提交 Issue 或联系作者。😊
 
-## 📐 题库清洗规则
+
+### 📐 题库清洗规则
 
 ### 支持的文档格式
 
@@ -339,7 +344,8 @@ python app.py
 或者您实际在终端弹出的本地地址
 
 ### 📂 项目结构
-```text
+```
+text
 quiz_web/
 ├── app.py                    # Flask 后端主程序
 ├── questions.json            # 题库文件
