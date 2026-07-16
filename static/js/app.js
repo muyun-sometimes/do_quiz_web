@@ -25,8 +25,33 @@ let isWrongBookMode = false;
 let isDoubtBookMode = false;
 let wrongFilter = 'all';
 
-// ========== 工具函数 ==========
-// 打乱函数已删除，不再使用
+// ---------- 洗牌工具 ----------
+function shuffleArray(arr) {
+    for (let i = arr.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [arr[i], arr[j]] = [arr[j], arr[i]];
+    }
+    return arr;
+}
+
+function shuffleOptions(question) {
+    if (question.type !== 'choice' || !question.options || question.options.length < 2) return question;
+    const opts = [...question.options];
+    let correctText = question.correctText;
+    if (!correctText) {
+        const idx = question.answer ? question.answer.charCodeAt(0) - 65 : 0;
+        correctText = opts[idx] || '';
+    }
+    const shuffled = shuffleArray(opts);
+    const newIndex = shuffled.indexOf(correctText);
+    if (newIndex !== -1) {
+        const newLetter = String.fromCharCode(65 + newIndex);
+        question.answer = newLetter;
+        question.correctText = correctText;
+    }
+    question.options = shuffled;
+    return question;
+}
 
 // ---------- 页面状态管理 ----------
 function setPageState(state) {
@@ -131,7 +156,7 @@ function updateWrongCount() {
     document.getElementById('wrong-count').textContent = getWrongList().length;
 }
 
-// ---------- 疑惑本 ----------
+// ---------- 标记本 ----------
 function getDoubtList() {
     try { return JSON.parse(localStorage.getItem(DOUBT_KEY) || '[]'); } catch { return []; }
 }
@@ -254,10 +279,10 @@ function saveWrongProgress() {
     }));
 }
 
-// ---------- 进入疑惑本 ----------
+// ---------- 进入标记本 ----------
 function openDoubtBook() {
     const doubtObjects = getDoubtQuestionObjects();
-    if (doubtObjects.length === 0) { alert('疑惑本为空'); return; }
+    if (doubtObjects.length === 0) { alert('标记本为空'); return; }
     document.getElementById('wrong-filter').style.display = 'none';
     isDoubtBookMode = true;
     isWrongBookMode = false;
@@ -328,7 +353,7 @@ function saveProgress() {
     localStorage.setItem(PROGRESS_KEY, JSON.stringify(data));
 }
 
-// ========== 标准化题目（确保 answer 为字母，保存 correctText） ==========
+// ========== 标准化题目 ==========
 function normalizeQuestion(q) {
     if (q.type === 'choice' && q.options && q.options.length > 0) {
         const opts = q.options;
@@ -450,6 +475,7 @@ function updateMenuCounts() {
     document.getElementById('count-fill').textContent = (counts.fill - completedCounts.fill) + '道';
 }
 
+// ========== 启动刷题（包含乱序） ==========
 function startQuiz(type) {
     if (!allQuestions || allQuestions.length === 0) {
         alert('题库尚未加载，请检查网络后刷新页面');
@@ -459,14 +485,26 @@ function startQuiz(type) {
     isDoubtBookMode = false;
     document.getElementById('wrong-filter').style.display = 'none';
     currentType = type;
+
     let filtered = allQuestions.filter(q => q.type === type);
     if (filtered.length === 0) {
         alert('该题型暂无题目');
         return;
     }
 
-    // 不调用 shuffleArray，保持原始顺序
-    questions = filtered;
+    // 整体洗牌
+    let shuffled = shuffleArray([...filtered]);
+
+    // 选项洗牌
+    shuffled = shuffled.map(q => {
+        if (q.type === 'choice') {
+            const cloned = { ...q, options: [...q.options] };
+            return shuffleOptions(cloned);
+        }
+        return { ...q };
+    });
+
+    questions = shuffled;
     totalQuestions = questions.length;
 
     const saved = loadProgress();
@@ -477,7 +515,6 @@ function startQuiz(type) {
         currentIndex = saved.currentIndex || 0;
         if (currentIndex >= totalQuestions) currentIndex = 0;
 
-        // 清理不属于当前题库的状态
         const validIds = new Set(questions.map(q => q.id));
         for (let key of Object.keys(answered)) {
             if (!validIds.has(Number(key))) {
@@ -761,13 +798,11 @@ async function submitAnswer(userAns) {
         if (currentIndex >= totalQuestions - 1) {
             setTimeout(() => {
                 alert('🎉 恭喜你完成了所有题目！');
-                // 不再删除进度，直接返回菜单
                 goBack();
             }, 600);
             return;
         }
 
-        // 统一延迟为 600ms
         const delay = 600;
         setTimeout(() => {
             if (currentIndex < totalQuestions - 1) {
@@ -986,9 +1021,7 @@ function goBack() {
         return;
     }
 
-    // ★ 普通刷题返回前强制保存进度
     saveProgress();
-
     document.getElementById('quiz').classList.remove('active');
     document.getElementById('menu').classList.add('active');
     setPageState('menu');
@@ -1024,7 +1057,7 @@ function resetAll() {
         isWrongBookMode = false;
         isDoubtBookMode = false;
 
-        alert('所有进度已重置，错题本和疑惑本已清空！');
+        alert('所有进度已重置，错题本和标记本已清空！');
     }
 }
 
@@ -1086,6 +1119,62 @@ async function saveApiKey() {
         document.getElementById('ai-status').textContent = '✅ API Key 已保存';
     } catch (e) {
         alert('保存 API Key 失败');
+    }
+}
+
+// ---------- 导入题库 ----------
+function openUploadModal() {
+    document.getElementById('uploadModal').style.display = 'flex';
+    document.getElementById('uploadStatus').textContent = '';
+    document.getElementById('fileInput').value = '';
+}
+
+function closeUploadModal() {
+    document.getElementById('uploadModal').style.display = 'none';
+}
+
+async function uploadFile() {
+    const fileInput = document.getElementById('fileInput');
+    const statusDiv = document.getElementById('uploadStatus');
+    const file = fileInput.files[0];
+    if (!file) {
+        statusDiv.textContent = '⚠️ 请选择一个文件';
+        statusDiv.style.color = 'orange';
+        return;
+    }
+    const ext = file.name.split('.').pop().toLowerCase();
+    if (!['docx', 'pdf', 'doc'].includes(ext)) {
+        statusDiv.textContent = '⚠️ 仅支持 .docx、.doc 和 .pdf 格式';
+        statusDiv.style.color = 'orange';
+        return;
+    }
+
+    statusDiv.textContent = '⏳ 上传中，请稍候...';
+    statusDiv.style.color = '#333';
+
+    const formData = new FormData();
+    formData.append('file', file);
+
+    try {
+        const resp = await fetch('/api/upload_questions', {
+            method: 'POST',
+            body: formData
+        });
+        const data = await resp.json();
+        if (data.success) {
+            statusDiv.textContent = `✅ ${data.message}`;
+            statusDiv.style.color = 'green';
+            localStorage.removeItem('quiz_data');
+            setTimeout(() => {
+                location.reload();
+            }, 1500);
+        } else {
+            statusDiv.textContent = `❌ ${data.error}`;
+            statusDiv.style.color = 'red';
+        }
+    } catch (e) {
+        statusDiv.textContent = `❌ 请求失败：${e.message}`;
+        statusDiv.style.color = 'red';
     }
 }
 

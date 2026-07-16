@@ -4,6 +4,12 @@ import os
 import requests
 import time
 import re
+import docx
+import pdfplumber
+from io import BytesIO
+import win32com.client as win32
+import tempfile
+import pythoncom
 
 app = Flask(__name__, template_folder='templates')
 
@@ -117,11 +123,229 @@ D. {opts[3]}
     except Exception as e:
         return f"AI 解析出错：{str(e)}"
 
+# ---------- 题库清洗函数 ----------
+def parse_choice_docx_paragraphs(paragraphs):
+    questions = []
+    blocks = []
+    current = []
+    for para in paragraphs:
+        if re.match(r'^\d+[、\.]', para):
+            if current:
+                blocks.append(current)
+            current = [para]
+        else:
+            if current:
+                current.append(para)
+    if current:
+        blocks.append(current)
+
+    for block in blocks:
+        if not block:
+            continue
+        first = block[0]
+        num_match = re.match(r'^(\d+)[、\.]\s*', first)
+        if not num_match:
+            continue
+        num = int(num_match.group(1))
+        rest = first[len(num_match.group(0)):].strip()
+
+        ans_match = re.search(r'（([A-D])）', rest)
+        if ans_match:
+            answer = ans_match.group(1)
+            question_text = re.sub(r'（[A-D]）\s*（\d+分）?', '', rest).strip()
+        else:
+            answer = None
+            question_text = rest
+
+        if not question_text:
+            lines = []
+            for line in block[1:]:
+                if re.match(r'^[A-D][、\.]', line):
+                    break
+                lines.append(line)
+            question_text = ' '.join(lines).strip()
+            if not question_text:
+                question_text = rest
+
+        options = []
+        for line in block:
+            opt_match = re.match(r'^([A-D])[、\.]\s*(.*)', line)
+            if opt_match:
+                opt_text = opt_match.group(2).strip()
+                opt_text = re.sub(r'（\d+分）$', '', opt_text).strip()
+                options.append(opt_text)
+
+        if answer is None:
+            for line in block:
+                m = re.search(r'答案[：:]\s*([A-D])', line)
+                if m:
+                    answer = m.group(1)
+                    break
+
+        q = {
+            "type": "choice",
+            "question": question_text,
+            "options": options,
+            "answer": answer,
+            "explanation": ""
+        }
+        if answer is not None and len(options) >= 2:
+            questions.append(q)
+    return questions
+
+def parse_judge_docx_paragraphs(paragraphs):
+    questions = []
+    current_q = None
+    for para in paragraphs:
+        text = para.strip()
+        if not text:
+            continue
+        match = re.match(r'^(\d+)[、\.]\s*(.*)', text)
+        if match:
+            if current_q:
+                questions.append(current_q)
+            num = int(match.group(1))
+            question_text = match.group(2).strip()
+            question_text = re.sub(r'（\d+分）$', '', question_text).strip()
+            current_q = {
+                "type": "judge",
+                "question": question_text,
+                "answer": None,
+                "explanation": ""
+            }
+            continue
+        if current_q and current_q["answer"] is None:
+            if text in ["正确", "错误"]:
+                current_q["answer"] = (text == "正确")
+            elif text.startswith("正确") or text.startswith("错误"):
+                current_q["answer"] = text.startswith("正确")
+    if current_q:
+        questions.append(current_q)
+    valid = [q for q in questions if q["answer"] is not None]
+    return valid
+
+def parse_fill_docx_paragraphs(paragraphs):
+    questions = []
+    blocks = []
+    current = []
+    for para in paragraphs:
+        if re.match(r'^\d+[、\.]', para):
+            if current:
+                blocks.append(current)
+            current = [para]
+        else:
+            if current:
+                current.append(para)
+    if current:
+        blocks.append(current)
+
+    for block in blocks:
+        if not block:
+            continue
+        first = block[0]
+        num_match = re.match(r'^(\d+)[、\.]\s*', first)
+        if not num_match:
+            continue
+        num = int(num_match.group(1))
+        rest = first[len(num_match.group(0)):].strip()
+
+        answer = None
+        question_text = rest
+
+        m1 = re.search(r'\*\*\[([^\]]+)\]\*\*', question_text)
+        if m1:
+            answer = m1.group(1).strip()
+            question_text = re.sub(r'\*\*\[[^\]]+\]\*\*', '____', question_text).strip()
+        else:
+            m2 = re.search(r'【([^】]+)】', question_text)
+            if m2:
+                answer = m2.group(1).strip()
+                question_text = re.sub(r'【[^】]+】', '____', question_text).strip()
+            else:
+                m3 = re.search(r'（(.+)）$', question_text)
+                if m3:
+                    answer = m3.group(1).strip()
+                    question_text = re.sub(r'（.+）$', '____', question_text).strip()
+
+        if answer is None:
+            for line in block[1:]:
+                m1 = re.search(r'\*\*\[([^\]]+)\]\*\*', line)
+                if m1:
+                    answer = m1.group(1).strip()
+                    break
+                m2 = re.search(r'【([^】]+)】', line)
+                if m2:
+                    answer = m2.group(1).strip()
+                    break
+                if line in ["正确", "错误"]:
+                    answer = line
+                    break
+
+        q = {
+            "type": "fill",
+            "question": question_text,
+            "answer": answer,
+            "explanation": ""
+        }
+        if answer is not None:
+            questions.append(q)
+    return questions
+
+# ---------- 文本提取函数 ----------
+def extract_text_from_docx(file_bytes):
+    doc = docx.Document(BytesIO(file_bytes))
+    return [p.text.strip() for p in doc.paragraphs if p.text.strip()]
+
+def extract_text_from_pdf(file_bytes):
+    text = ""
+    with pdfplumber.open(BytesIO(file_bytes)) as pdf:
+        for page in pdf.pages:
+            text += page.extract_text() or ""
+    lines = [line.strip() for line in text.split('\n') if line.strip()]
+    return lines
+
+def convert_doc_to_docx(file_bytes):
+    """将 .doc 字节流转换为 .docx 字节流（使用 Word COM）"""
+    import pythoncom
+    pythoncom.CoInitialize()
+    with tempfile.NamedTemporaryFile(suffix='.doc', delete=False) as tmp_in:
+        tmp_in.write(file_bytes)
+        input_path = tmp_in.name
+    output_path = input_path + 'x'
+    try:
+        word = win32.Dispatch("Word.Application")
+        word.Visible = False
+        doc = word.Documents.Open(input_path)
+        doc.SaveAs(output_path, FileFormat=16)  # 16 = wdFormatXMLDocument
+        doc.Close()
+        word.Quit()
+        with open(output_path, 'rb') as f:
+            docx_bytes = f.read()
+        return docx_bytes
+    except Exception as e:
+        raise Exception(f"转换 .doc 到 .docx 失败：{e}，请确保已安装 Microsoft Office Word。")
+    finally:
+        os.unlink(input_path)
+        if os.path.exists(output_path):
+            os.unlink(output_path)
+        pythoncom.CoUninitialize()
+
+def classify_and_parse(paragraphs):
+    has_options = any(re.match(r'^[A-D][、\.]', p) for p in paragraphs)
+    if has_options:
+        return parse_choice_docx_paragraphs(paragraphs)
+    has_judge = any(p in ["正确", "错误"] for p in paragraphs)
+    if has_judge:
+        return parse_judge_docx_paragraphs(paragraphs)
+    return parse_fill_docx_paragraphs(paragraphs)
+
 # ---------- 加载题库 ----------
 def load_questions():
-    with open('questions.json', 'r', encoding='utf-8') as f:
-        data = json.load(f)
-        return data.get('questions', [])
+    if os.path.exists('questions.json'):
+        with open('questions.json', 'r', encoding='utf-8') as f:
+            data = json.load(f)
+            return data.get('questions', [])
+    return []
 
 all_questions = load_questions()
 
@@ -271,5 +495,85 @@ def config():
         save_config(cfg)
         return jsonify({'status': 'ok'})
 
+# ---------- 导入题库路由（含 .doc 自动转换 + 去重） ----------
+@app.route('/api/upload_questions', methods=['POST'])
+def upload_questions():
+    if 'file' not in request.files:
+        return jsonify({'error': '未选择文件'}), 400
+    file = request.files['file']
+    filename = file.filename
+    if not (filename.endswith('.docx') or filename.endswith('.pdf') or filename.endswith('.doc')):
+        return jsonify({'error': '仅支持 .docx、.doc 和 .pdf 格式'}), 400
+
+    file_bytes = file.read()
+    try:
+        # 根据文件类型提取文本
+        if filename.endswith('.docx'):
+            paragraphs = extract_text_from_docx(file_bytes)
+        elif filename.endswith('.doc'):
+            # 先转换为 docx
+            docx_bytes = convert_doc_to_docx(file_bytes)
+            paragraphs = extract_text_from_docx(docx_bytes)
+        else:  # pdf
+            paragraphs = extract_text_from_pdf(file_bytes)
+        if not paragraphs:
+            return jsonify({'error': '未能提取任何文本，请检查文件格式'}), 400
+
+        new_qs = classify_and_parse(paragraphs)
+        if not new_qs:
+            return jsonify({'error': '未能解析出有效题目，请检查文档格式'}), 400
+
+        # 加载已有题库
+        existing = []
+        if os.path.exists('questions.json'):
+            with open('questions.json', 'r', encoding='utf-8') as f:
+                existing_data = json.load(f)
+                existing = existing_data.get('questions', [])
+
+        # 去重特征集
+        existing_features = set()
+        for q in existing:
+            key = (q.get('type'), q.get('question'), json.dumps(q.get('options', []), sort_keys=True))
+            existing_features.add(key)
+
+        added = 0
+        skipped = 0
+        for q in new_qs:
+            key = (q.get('type'), q.get('question'), json.dumps(q.get('options', []), sort_keys=True))
+            if key in existing_features:
+                skipped += 1
+                continue
+            q['id'] = None
+            existing.append(q)
+            existing_features.add(key)
+            added += 1
+
+        # 重新编号
+        for idx, q in enumerate(existing, 1):
+            q['id'] = idx
+
+        # 保存
+        with open('questions.json', 'w', encoding='utf-8') as f:
+            json.dump({"questions": existing}, f, ensure_ascii=False, indent=2)
+
+        # 更新全局变量
+        global all_questions, type_map
+        all_questions = existing
+        type_map = {
+            'choice': [q for q in all_questions if q['type'] == 'choice'],
+            'judge': [q for q in all_questions if q['type'] == 'judge'],
+            'fill': [q for q in all_questions if q['type'] == 'fill']
+        }
+
+        return jsonify({
+            'success': True,
+            'added': added,
+            'skipped': skipped,
+            'total': len(existing),
+            'message': f'导入完成：新增 {added} 道，跳过 {skipped} 道重复，当前共 {len(existing)} 道题'
+        })
+    except Exception as e:
+        return jsonify({'error': str(e)}), 500
+
 if __name__ == '__main__':
-    app.run(host='127.0.0.1', port=5000, debug=False)
+    app.run(host='0.0.0.0', port=5000, debug=False)

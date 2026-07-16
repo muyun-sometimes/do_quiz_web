@@ -26,15 +26,18 @@
                     <span class="emoji">✏️</span> 填空题 <span id="count-fill" class="badge">加载中...</span>
                 </button>
             </div>
-            <button onclick="resetAll()" class="reset-btn">🔄 重置所有进度</button>
-            <button onclick="openWrongBook()" class="wrong-book-btn">
+            <!-- 功能按钮（与题型按钮视觉统一） -->
+            <button onclick="resetAll()" class="action-btn reset-btn">🔄 重置所有进度</button>
+            <button onclick="openWrongBook()" class="action-btn wrong-book-btn">
                 📕 错题本 <span id="wrong-count" class="badge">0</span>
             </button>
-            <button onclick="openDoubtBook()" class="doubt-book-btn">
-                ⚪ 疑惑本 <span id="doubt-count" class="badge">0</span>
+            <button onclick="openDoubtBook()" class="action-btn doubt-book-btn">
+                ⚪ 标记本 <span id="doubt-count" class="badge">0</span>
             </button>
-            <!-- 手动刷新题库按钮 -->
-            <button onclick="refreshQuestions()" class="reset-btn" style="border-color: #4a90d9; color: #4a90d9; margin-top: 8px;">
+            <button onclick="openUploadModal()" class="action-btn upload-btn">
+                📂 导入题库（Word/PDF）
+            </button>
+            <button onclick="refreshQuestions()" class="action-btn refresh-btn">
                 🔄 刷新题库（从服务器同步）
             </button>
             <!-- AI 设置区域 -->
@@ -110,6 +113,21 @@
             </div>
         </div>
     </div>
+
+    <!-- 导入题库模态框 -->
+    <div id="uploadModal" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.5); z-index:1000; align-items:center; justify-content:center;">
+        <div style="background:white; padding:30px; border-radius:16px; max-width:500px; width:90%; box-shadow:0 4px 20px rgba(0,0,0,0.2);">
+            <h2 style="margin-top:0;">📂 导入题库</h2>
+            <p style="color:#666;">支持 .docx / .doc / .pdf 文件，自动识别题型并清洗。</p>
+            <input type="file" id="fileInput" accept=".docx,.pdf,.doc" style="width:100%; padding:10px; border:1px solid #ccc; border-radius:8px; margin:16px 0;">
+            <div id="uploadStatus" style="margin:10px 0; font-size:14px; color:#666;"></div>
+            <div style="display:flex; gap:10px; justify-content:flex-end;">
+                <button onclick="closeUploadModal()" style="padding:8px 20px; border:1px solid #ccc; border-radius:8px; background:transparent; cursor:pointer;">取消</button>
+                <button onclick="uploadFile()" style="padding:8px 20px; border:none; border-radius:8px; background:#4a90d9; color:white; cursor:pointer;">上传并导入</button>
+            </div>
+        </div>
+    </div>
+
     <script src="/static/js/app.js"></script>
     <script>
         if ('serviceWorker' in navigator) {

@@ -3800,4 +3800,4 @@ class RepoFilter(object):
       self._output.flush()
       parent_version = fi_output.readline().split()
       if change.type == b'D':
-        if 
+        if
