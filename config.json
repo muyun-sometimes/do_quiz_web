@@ -1,0 +1,7 @@
+{
+  "api_base": "https://api.deepseek.com/v1/chat/completions",
+  "model": "deepseek-chat",
+  "ai_enabled": true,
+  "use_ai_parse": true,
+  "font_size": 19
+}

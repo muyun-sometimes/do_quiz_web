@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>智能刷题工具</title>
+    <link rel="manifest" href="/static/manifest.json">
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <div id="app">
+        <!-- 主菜单 -->
+        <div id="menu" class="page active">
+            <div class="menu-header">
+                <h1>📚 智能刷题</h1>
+                <p class="subtitle">点击下方选择题型开始练习</p>
+            </div>
+            <div class="menu-buttons">
+                <button onclick="startQuiz('choice')" class="menu-btn choice-btn">
+                    <span class="emoji">📝</span> 选择题 <span id="count-choice" class="badge">加载中...</span>
+                </button>
+                <button onclick="startQuiz('judge')" class="menu-btn judge-btn">
+                    <span class="emoji">⚖️</span> 判断题 <span id="count-judge" class="badge">加载中...</span>
+                </button>
+                <button onclick="startQuiz('fill')" class="menu-btn fill-btn">
+                    <span class="emoji">✏️</span> 填空题 <span id="count-fill" class="badge">加载中...</span>
+                </button>
+            </div>
+            <button onclick="resetAll()" class="reset-btn">🔄 重置所有进度</button>
+            <button onclick="openWrongBook()" class="wrong-book-btn">
+                📕 错题本 <span id="wrong-count" class="badge">0</span>
+            </button>
+            <button onclick="openDoubtBook()" class="doubt-book-btn">
+                ⚪ 疑惑本 <span id="doubt-count" class="badge">0</span>
+            </button>
+            <!-- 手动刷新题库按钮 -->
+            <button onclick="refreshQuestions()" class="reset-btn" style="border-color: #4a90d9; color: #4a90d9; margin-top: 8px;">
+                🔄 刷新题库（从服务器同步）
+            </button>
+            <!-- AI 设置区域 -->
+            <div class="ai-settings">
+                <div style="display:flex; align-items:center; gap:12px; flex-wrap:wrap; margin-top:16px; padding:12px; background:#f8f9fa; border-radius:12px;">
+                    <label style="display:flex; align-items:center; gap:6px; font-size:14px;">
+                        <input type="checkbox" id="ai-toggle" onchange="toggleAI()">
+                        🤖 启用 AI 解析
+                    </label>
+                    <input type="password" id="api-key-input" placeholder="输入 DeepSeek API Key" 
+                           style="flex:1; min-width:150px; padding:6px 10px; border:1px solid #ccc; border-radius:6px; font-size:13px;">
+                    <button onclick="saveApiKey()" style="padding:6px 16px; background:#4a90d9; color:white; border:none; border-radius:6px; cursor:pointer; font-size:13px;">保存</button>
+                </div>
+                <div id="ai-status" style="font-size:12px; color:#666; margin-top:4px; padding-left:12px;"></div>
+            </div>
+            <div style="margin-top:16px; padding:12px; background:#e8f5e9; border-radius:10px; text-align:center; font-size:13px; color:#2e7d32;">
+                📱 支持离线使用 · 添加到主屏幕获得更好体验
+            </div>
+        </div>
+
+        <!-- 刷题界面 -->
+        <div id="quiz" class="page">
+            <div class="quiz-header">
+                <button class="back-btn" onclick="goBack()">←</button>
+                <span id="progress" class="progress-text">第 1/10 题</span>
+                <button id="toggle-wrong" class="star-btn" onclick="toggleWrongMark()" title="标记错题">☆</button>
+                <button id="toggle-doubt" class="doubt-btn" onclick="toggleDoubtMark()" title="标记疑惑">⚪</button>
+                <span id="score" class="score-text">已答: 0/0</span>
+            </div>
+
+            <div class="quiz-body">
+                <div class="question-area">
+                    <!-- 错题本筛选栏 -->
+                    <div id="wrong-filter" style="display:none; margin-bottom:12px; display:flex; gap:8px; flex-wrap:wrap;">
+                        <button class="filter-btn active" data-filter="all" onclick="filterWrongQuestions('all')">📋 全部</button>
+                        <button class="filter-btn" data-filter="choice" onclick="filterWrongQuestions('choice')">📝 选择题</button>
+                        <button class="filter-btn" data-filter="judge" onclick="filterWrongQuestions('judge')">⚖️ 判断题</button>
+                        <button class="filter-btn" data-filter="fill" onclick="filterWrongQuestions('fill')">✏️ 填空题</button>
+                    </div>
+
+                    <div id="question-text" class="question-text">题目加载中...</div>
+                    <div id="options" class="options-container"></div>
+                    <div id="judge-options" class="judge-container" style="display:none;">
+                        <button class="judge-btn" data-value="A" onclick="submitJudge('A')">✅ 正确</button>
+                        <button class="judge-btn" data-value="B" onclick="submitJudge('B')">❌ 错误</button>
+                    </div>
+                    <div id="fill-area" class="fill-container" style="display:none;">
+                        <input type="text" id="fill-input" placeholder="请输入答案..." onkeydown="if(event.key==='Enter')submitFill()">
+                        <button onclick="submitFill()">提交</button>
+                    </div>
+                    <div id="status" class="status-text"></div>
+                    <div id="explanation-box" class="explanation-box"></div>
+                    
+                    <!-- AI 对话区域 -->
+                    <div class="chat-area" id="chat-area">
+                        <div class="chat-title">💬 AI 对话（针对本题）</div>
+                        <div class="chat-messages" id="chat-messages">
+                            <div class="chat-placeholder">可输入你的疑问，AI 将结合本题为你解答。</div>
+                        </div>
+                        <div class="chat-input-row">
+                            <input type="text" id="chat-input" placeholder="请输入你的问题..." onkeydown="if(event.key==='Enter')sendChat()">
+                            <button onclick="sendChat()">发送</button>
+                        </div>
+                    </div>
+                    
+                    <div class="nav-buttons">
+                        <button onclick="prevQuestion()">上一题</button>
+                        <button onclick="nextQuestion()">下一题</button>
+                    </div>
+                </div>
+
+                <div class="card-container" id="card-container"></div>
+            </div>
+        </div>
+    </div>
+    <script src="/static/js/app.js"></script>
+    <script>
+        if ('serviceWorker' in navigator) {
+            navigator.serviceWorker.register('/sw.js')
+                .then(reg => console.log('✅ Service Worker 注册成功'))
+                .catch(err => console.log('❌ Service Worker 注册失败:', err));
+        }
+    </script>
+</body>
+</html>

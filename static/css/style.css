@@ -1,0 +1,343 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #f0f2f5; color: #333; padding: 0; }
+
+.page { display: none; padding: 16px; max-width: 900px; margin: 0 auto; }
+.page.active { display: block; }
+
+/* 主菜单 */
+.menu-header { text-align: center; padding: 30px 0 20px; }
+.menu-header h1 { font-size: 28px; color: #1a1a2e; }
+.menu-header .subtitle { color: #666; font-size: 14px; margin-top: 6px; }
+.menu-buttons { display: flex; flex-direction: column; gap: 12px; margin: 20px 0; }
+.menu-btn { 
+    display: flex; 
+    align-items: center; 
+    justify-content: space-between; 
+    padding: 16px 20px; 
+    border: none; 
+    border-radius: 14px; 
+    font-size: 18px; 
+    font-weight: 700; 
+    color: #000;
+    cursor: pointer; 
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1); 
+    transition: transform 0.2s; 
+}
+.menu-btn:active { transform: scale(0.96); }
+.choice-btn { background: linear-gradient(135deg, #667eea, #764ba2); }
+.judge-btn { background: linear-gradient(135deg, #f093fb, #f5576c); }
+.fill-btn { background: linear-gradient(135deg, #4facfe, #00f2fe); }
+.menu-btn .emoji { font-size: 22px; }
+.menu-btn .badge { background: rgba(0,0,0,0.15); padding: 2px 12px; border-radius: 20px; font-size: 14px; font-weight: 400; color: #000; }
+.reset-btn { display: block; width: 100%; padding: 14px; border: 2px dashed #ccc; border-radius: 12px; background: transparent; color: #999; font-size: 16px; cursor: pointer; text-align: center; }
+.reset-btn:active { background: #f5f5f5; }
+
+/* 错题本按钮 */
+.wrong-book-btn {
+    display: block;
+    width: 100%;
+    padding: 14px;
+    border: 2px solid #ff6b6b;
+    border-radius: 12px;
+    background: #fff5f5;
+    color: #c0392b;
+    font-size: 16px;
+    cursor: pointer;
+    text-align: center;
+    margin-top: 12px;
+}
+.wrong-book-btn .badge {
+    background: #ff6b6b;
+    color: white;
+    padding: 2px 10px;
+    border-radius: 20px;
+    font-size: 14px;
+    margin-left: 8px;
+}
+
+/* 疑惑本按钮 */
+.doubt-book-btn {
+    display: block;
+    width: 100%;
+    padding: 14px;
+    border: 2px solid #3498db;
+    border-radius: 12px;
+    background: #ebf5fb;
+    color: #2980b9;
+    font-size: 16px;
+    cursor: pointer;
+    text-align: center;
+    margin-top: 12px;
+}
+.doubt-book-btn .badge {
+    background: #3498db;
+    color: white;
+    padding: 2px 10px;
+    border-radius: 20px;
+    font-size: 14px;
+    margin-left: 8px;
+}
+
+/* 刷题界面 */
+.quiz-header { display: flex; justify-content: space-between; align-items: center; padding: 12px 0; border-bottom: 1px solid #e8e8e8; margin-bottom: 16px; }
+.back-btn { background: none; border: none; font-size: 28px; cursor: pointer; padding: 0 8px; color: #555; }
+.progress-text { font-size: 16px; font-weight: 500; }
+.score-text { font-size: 14px; background: #e8f5e9; padding: 4px 12px; border-radius: 20px; color: #2e7d32; }
+
+/* 星标按钮（错题） */
+.star-btn {
+    background: none;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+    padding: 0 8px;
+    color: #ccc;
+    transition: color 0.2s;
+}
+.star-btn.active {
+    color: #f1c40f;
+}
+
+/* 疑惑按钮 */
+.doubt-btn {
+    background: none;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+    padding: 0 8px;
+    color: #ccc;
+    transition: color 0.2s;
+}
+.doubt-btn.active {
+    color: #3498db;
+}
+
+/* 左右布局 */
+.quiz-body { display: flex; gap: 20px; }
+.question-area { flex: 7; background: white; border-radius: 16px; padding: 20px; box-shadow: 0 2px 8px rgba(0,0,0,0.06); }
+.card-container { 
+    flex: 3; 
+    background: white; 
+    border-radius: 16px; 
+    padding: 8px; 
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06); 
+    display: flex; 
+    flex-wrap: wrap; 
+    align-content: flex-start; 
+    gap: 4px; 
+    height: fit-content; 
+    max-height: 400px; 
+    overflow-y: auto; 
+}
+
+.question-text { font-size: 17px; line-height: 1.7; margin-bottom: 18px; color: #1a1a2e; }
+.options-container { display: flex; flex-direction: column; gap: 8px; }
+.options-container button { padding: 12px 16px; border: 2px solid #e8e8e8; border-radius: 10px; background: #fafafa; font-size: 15px; text-align: left; cursor: pointer; transition: all 0.2s; color: #000; }
+.options-container button:active { transform: scale(0.98); }
+.options-container button.selected { border-color: #28a745; background: #e8f5e9; }
+.options-container button.wrong { border-color: #dc3545; background: #fce4ec; }
+.options-container button.correct { border-color: #28a745; background: #d4edda; }
+.options-container button.selected.wrong {
+    border-color: #dc3545 !important;
+    background: #fce4ec !important;
+}
+
+.judge-container { display: flex; gap: 12px; }
+.judge-btn { flex: 1; padding: 14px; border: 2px solid #e8e8e8; border-radius: 12px; background: #fafafa; font-size: 17px; cursor: pointer; text-align: center; color: #000; }
+.judge-btn:active { transform: scale(0.96); }
+.judge-btn.selected { border-color: #667eea; background: #f0f0ff; }
+.judge-btn.wrong { border-color: #dc3545; background: #fce4ec; }
+.judge-btn.correct { border-color: #28a745; background: #d4edda; }
+.judge-btn.selected.wrong {
+    border-color: #dc3545 !important;
+    background: #fce4ec !important;
+}
+
+.fill-container { display: flex; gap: 10px; }
+.fill-container input { flex: 1; padding: 12px 16px; border: 2px solid #e8e8e8; border-radius: 10px; font-size: 16px; outline: none; }
+.fill-container input:focus { border-color: #667eea; }
+.fill-container button { padding: 12px 24px; border: none; border-radius: 10px; background: #667eea; color: white; font-size: 16px; cursor: pointer; }
+
+.status-text { margin: 12px 0 8px; font-size: 15px; font-weight: 500; min-height: 24px; }
+
+/* 解析框 - 优化可读性 */
+.explanation-box { 
+    background: #f8f9fa; 
+    padding: 16px 20px; 
+    border-radius: 10px; 
+    font-size: 15px; 
+    color: #1e1e2f; 
+    line-height: 1.9; 
+    min-height: 50px; 
+    display: none; 
+    white-space: pre-wrap;
+    word-break: break-word;
+    border-left: 4px solid #667eea;
+    margin-top: 8px;
+}
+
+/* AI 对话区域 */
+.chat-area {
+    margin-top: 16px;
+    border-top: 1px solid #e8e8e8;
+    padding-top: 12px;
+}
+.chat-title {
+    font-size: 14px;
+    font-weight: 600;
+    color: #4a90d9;
+    margin-bottom: 6px;
+}
+.chat-messages {
+    background: #f8f9fa;
+    border-radius: 8px;
+    padding: 10px;
+    max-height: 150px;
+    overflow-y: auto;
+    font-size: 14px;
+    line-height: 1.6;
+    color: #333;
+    margin-bottom: 8px;
+}
+.chat-placeholder {
+    color: #999;
+    font-style: italic;
+}
+.chat-messages .user-msg {
+    text-align: right;
+    margin-bottom: 4px;
+    color: #4a90d9;
+}
+.chat-messages .ai-msg {
+    text-align: left;
+    margin-bottom: 4px;
+    color: #333;
+    background: #fff;
+    padding: 4px 8px;
+    border-radius: 6px;
+    display: inline-block;
+}
+.chat-input-row {
+    display: flex;
+    gap: 8px;
+}
+.chat-input-row input {
+    flex: 1;
+    padding: 8px 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 14px;
+    outline: none;
+}
+.chat-input-row input:focus {
+    border-color: #4a90d9;
+}
+.chat-input-row button {
+    padding: 8px 18px;
+    background: #4a90d9;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    cursor: pointer;
+    white-space: nowrap;
+}
+.chat-input-row button:active {
+    transform: scale(0.96);
+}
+
+/* 答题卡按钮 - 自适应 */
+.card-btn {
+    border: 1px solid #ddd;
+    border-radius: 50%;
+    background: #f5f5f5;
+    cursor: pointer;
+    font-weight: 500;
+    transition: all 0.2s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #000;
+    flex-shrink: 0;
+}
+.card-btn:active { transform: scale(0.9); }
+.card-btn.correct { background: #28a745; color: white; border-color: #28a745; }
+.card-btn.wrong { background: #dc3545; color: white; border-color: #dc3545; }
+.card-btn.answered { background: #ffc107; color: #333; border-color: #ffc107; }
+.card-btn.current { border: 3px solid #667eea; box-shadow: 0 0 0 2px white; }
+.card-btn.wrong-mark {
+    border: 3px solid #9b59b6;
+    box-shadow: 0 0 4px #9b59b6;
+}
+.card-btn.doubt-mark {
+    border: 3px solid #3498db;
+    box-shadow: 0 0 4px #3498db;
+}
+
+.nav-buttons { display: flex; gap: 12px; justify-content: center; padding-top: 16px; border-top: 1px solid #eee; margin-top: 16px; }
+.nav-buttons button { flex: 1; padding: 12px; border: none; border-radius: 10px; background: #e8e8e8; font-size: 15px; cursor: pointer; max-width: 120px; color: #000; }
+.nav-buttons button:active { transform: scale(0.96); }
+.nav-buttons button:first-child { background: #f0f0f0; }
+.nav-buttons button:last-child { background: #667eea; color: white; }
+
+/* AI 设置区域 */
+.ai-settings { margin-top: 20px; padding: 0; }
+.ai-settings label { font-size: 14px; color: #333; }
+
+/* 错题本分类按钮 */
+.filter-btn {
+    padding: 8px 16px;
+    border: none;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 500;
+    background: #f0f2f5;
+    color: #555;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+}
+.filter-btn:hover {
+    background: #e2e6ea;
+    transform: scale(1.02);
+}
+.filter-btn.active {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: #fff;
+    box-shadow: 0 2px 8px rgba(102, 126, 234, 0.3);
+}
+.filter-btn.active:hover {
+    transform: scale(1.02);
+}
+
+/* 移动端适配 */
+@media (max-width: 700px) {
+    .quiz-body { flex-direction: column; }
+    .card-container {
+        flex: none;
+        width: 100%;
+        max-height: 250px;
+        overflow-y: auto;
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 3px;
+        padding: 6px;
+    }
+    .question-area { flex: none; width: 100%; }
+    .filter-btn {
+        padding: 6px 12px;
+        font-size: 12px;
+    }
+}
+#question-text pre {
+    font-family: 'Courier New', monospace;
+    white-space: pre-wrap;
+    word-break: break-word;
+    background: #f8f9fa;
+    padding: 12px 16px;
+    border-radius: 8px;
+    border-left: 4px solid #667eea;
+    margin: 8px 0;
+    font-size: 14px;
+    line-height: 1.6;
+}

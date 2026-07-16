@@ -1,0 +1,6717 @@
+{
+  "questions": [
+    {
+      "type": "choice",
+      "question": "C语言规定，在一个源程序中，main函数的位置",
+      "options": [
+        "必须在最开始",
+        "必须在系统调用的库函数的后面",
+        "可以任意",
+        "必须在最后"
+      ],
+      "answer": "C",
+      "explanation": "",
+      "id": 1
+    },
+    {
+      "type": "choice",
+      "question": "以下叙述中正确的是",
+      "options": [
+        "用C语言实现的算法必须要有输入和输出操作",
+        "用C语言实现的算法可以没有输出但必须要有输入",
+        "用C程序实现的算法可以没有输入但必须要有输出",
+        "用C程序实现的算法可以既没有输入也没有输出"
+      ],
+      "answer": "C",
+      "explanation": "",
+      "id": 2
+    },
+    {
+      "type": "choice",
+      "question": "以下叙述不正确的是",
+      "options": [
+        "在C程序中，逗号运算符的优先级最低",
+        "在C程序中，APH和aph是两个不同的变量",
+        "若a和b类型相同，在执行了赋值表达式a=b后b的值将放入a中，而b的值不变",
+        "当从键盘输入数据时，对于整型变量只能输入整型数值，对于实型变量只能输入实型数值"
+      ],
+      "answer": "D",
+      "explanation": "",
+      "id": 3
+    },
+    {
+      "type": "choice",
+      "question": "C语言中的标识符只能由字母，数字和下划线三种字符组成，且第一个字符",
+      "options": [
+        "必须为字母",
+        "必须为下划线",
+        "必须为字母或下划线",
+        "可以是字母，数字和下划线中任一字符"
+      ],
+      "answer": "C",
+      "explanation": "",
+      "id": 4
+    },
+    {
+      "type": "choice",
+      "question": "在C语言中，int型数据在内存中是以形式存储的。",
+      "options": [
+        "原码",
+        "补码",
+        "ASCII码",
+        "反码"
+      ],
+      "answer": "B",
+      "explanation": "",
+      "id": 5
+    },
+    {
+      "type": "choice",
+      "question": "已有定义:int x=3,y=4,z=5；则表达式!(x+y)+z-1 && y+z/2的值是",
+      "options": [
+        "6",
+        "0",
+        "2",
+        "1"
+      ],
+      "answer": "D",
+      "explanation": "",
+      "id": 6
+    },
+    {
+      "type": "choice",
+      "question": "若从终端输入以下数据，要给变量c赋以283.19，则正确的输入语句是",
+      "options": [
+        "scanf(\"%f\",c)",
+        "scanf(\"%8.4f\", &c);",
+        "scanf(\"%6.2f\", &c);",
+        "scanf(\"%8f\", &c);"
+      ],
+      "answer": "D",
+      "explanation": "",
+      "id": 7
+    },
+    {
+      "type": "choice",
+      "question": "执行下列语句: double d; float f; long L; int i; i=f=L=d=20/3;  printf(\"%d %ld %f %f \\n\", i,L,f,d);  输出结果是(小数点后只写一位)",
+      "options": [
+        "6 6 6.0 6.0",
+        "6 6 6.7 6.7",
+        "6 6 6.0 6.7",
+        "6 6 6.7 6.0"
+      ],
+      "answer": "A",
+      "explanation": "",
+      "id": 8
+    },
+    {
+      "type": "choice",
+      "question": "若有以下程序段：int c1=1,c2=2,c3;c3=1.0/c2*c1;则执行后，c3中的值是",
+      "options": [
+        "0",
+        "0.5",
+        "1",
+        "2"
+      ],
+      "answer": "A",
+      "explanation": "",
+      "id": 9
+    },
+    {
+      "type": "choice",
+      "question": "下述表达式中,可以正确表示x≤0或x≥1的关系。",
+      "options": [
+        "(x>=1) || (x<=0)",
+        "x>=1 | x<=0",
+        "x>=1 && x<=0",
+        "(x>=1) && (x<=0)"
+      ],
+      "answer": "A",
+      "explanation": "",
+      "id": 10
+    },
+    {
+      "type": "choice",
+      "question": "以下语句char c='a';if('a'<c<='z')printf(\"LOW\");else printf(\"UP\");执行后的结果为。",
+      "options": [
+        "LOW",
+        "UP",
+        "LOWUP",
+        "语句错误，编译不能通过"
+      ],
+      "answer": "A",
+      "explanation": "",
+      "id": 11
+    },
+    {
+      "type": "choice",
+      "question": "程序int  k= 4,a=3,b=2,c=1;printf(\"\\n %d\\n\",k<a?k:c<b ?c :a);的运行结果是。",
+      "options": [
+        "4",
+        "3",
+        "2",
+        "1"
+      ],
+      "answer": "D",
+      "explanation": "",
+      "id": 12
+    },
+    {
+      "type": "choice",
+      "question": "对于程序段int x=-1; do { x=x*x; }while(!x);说法正确的是。",
+      "options": [
+        "是死循环",
+        "循环执行两次",
+        "循环执行一次",
+        "有语法错误"
+      ],
+      "answer": "C",
+      "explanation": "",
+      "id": 13
+    },
+    {
+      "type": "choice",
+      "question": "设有int  k=10;while (k=0)  k=k-1;则下面描述中正确的是。",
+      "options": [
+        "while循环执行10次",
+        "循环是无限循环",
+        "循环体语句一次也不执行",
+        "循环体语句执行一次"
+      ],
+      "answer": "C",
+      "explanation": "",
+      "id": 14
+    },
+    {
+      "type": "choice",
+      "question": "下列循环语句会进入死循环的是。",
+      "options": [
+        "i=0; do {  i++;  }while(i = =100)；",
+        "for(i=0; i<100; i+=3.14);",
+        "for(i=0; ; i+=2);",
+        "k=1; do { k--;} while(k);"
+      ],
+      "answer": "C",
+      "explanation": "",
+      "id": 15
+    },
+    {
+      "type": "choice",
+      "question": "以下描述正确的是。",
+      "options": [
+        "由于do-while循环中循环体语句只能是一条可执行语句，所以循环体内不能使用复合语句。",
+        "do-while循环由do开始，用while结束，在while（表达式）后面不能写分号。",
+        "在do-while循环体中，一定要有能使while后面表达式的值变成零（“假”）的操作。",
+        "do-while循环中，根据情况可以省略while"
+      ],
+      "answer": "C",
+      "explanation": "",
+      "id": 16
+    },
+    {
+      "type": "choice",
+      "question": "以下对二维整形数组a的正确说明是。",
+      "options": [
+        "int a[3][];",
+        "float a(3,4);",
+        "double a[1][4];",
+        "float a(3)(4)"
+      ],
+      "answer": "C",
+      "explanation": "",
+      "id": 17
+    },
+    {
+      "type": "choice",
+      "question": "对两个字符数组a和b进行初始化char a[ ]=\"ABCDEF\";  char  b[ ]={'A','B','C','D','E','F'}; 则以下叙述正确的是。",
+      "options": [
+        "a与b数组完全相同",
+        "a与b长度相同",
+        "a和b中都存放字符串",
+        "a数组比b数组长度长"
+      ],
+      "answer": "D",
+      "explanation": "",
+      "id": 18
+    },
+    {
+      "type": "choice",
+      "question": "以下不正确的定义语句是。",
+      "options": [
+        "double x[5]={2.0,4.0,6.0,8.0,10.0};",
+        "int y[5]={0,1,3,5,7,9};",
+        "char c1[]={‘1’,’2’,’3’,’4’,’5’};",
+        "char c2[]={‘\\x10’,’\\xa’,’\\x8’};"
+      ],
+      "answer": "B",
+      "explanation": "",
+      "id": 19
+    },
+    {
+      "type": "choice",
+      "question": "程序段 char c[ ]=\"\\t\\r\\\\\\0will\\n\";  printf(\"%d\",strlen(c ));的运行结果是。",
+      "options": [
+        "14",
+        "3",
+        "9",
+        "字符串中有非法字符，输出值不确定"
+      ],
+      "answer": "B",
+      "explanation": "",
+      "id": 20
+    },
+    {
+      "type": "choice",
+      "question": "实际参数不能是。",
+      "options": [
+        "常量",
+        "变量",
+        "表达式",
+        "不确定值"
+      ],
+      "answer": "D",
+      "explanation": "",
+      "id": 21
+    },
+    {
+      "type": "choice",
+      "question": "函数调用结束后，形式参数。",
+      "options": [
+        "继续占用相同大小的内存",
+        "占用的内存减小",
+        "释放内存",
+        "不确定"
+      ],
+      "answer": "C",
+      "explanation": "",
+      "id": 22
+    },
+    {
+      "type": "choice",
+      "question": "C语言程序的执行，总是起始于",
+      "options": [
+        "程序中的第一条可执行语句",
+        "程序中的第一个函数",
+        "main函数",
+        "包含文件中的第一个函数"
+      ],
+      "answer": "C",
+      "explanation": "",
+      "id": 23
+    },
+    {
+      "type": "choice",
+      "question": "以下不是结构化程序设计方法的是",
+      "options": [
+        "循环结构",
+        "模块结构",
+        "顺序结构",
+        "选择结构"
+      ],
+      "answer": "B",
+      "explanation": "",
+      "id": 24
+    },
+    {
+      "type": "choice",
+      "question": "优先级最高的为。",
+      "options": [
+        "&&",
+        "?:",
+        "!=",
+        "||"
+      ],
+      "answer": "C",
+      "explanation": "",
+      "id": 25
+    },
+    {
+      "type": "choice",
+      "question": "以下选项中正确的整型常量是",
+      "options": [
+        "5．",
+        "-10",
+        "1.000",
+        "4/5"
+      ],
+      "answer": "B",
+      "explanation": "",
+      "id": 26
+    },
+    {
+      "type": "choice",
+      "question": "设a和b均为double型变量，且a=5.5、b=2.5，则表达式(int)a+b/b的值是",
+      "options": [
+        "6.500000",
+        "6",
+        "5.500000",
+        "6.000000"
+      ],
+      "answer": "D",
+      "explanation": "",
+      "id": 27
+    },
+    {
+      "type": "choice",
+      "question": "以下选项中，与k=n++完全等价的表达式是",
+      "options": [
+        "k=n,n=n+1",
+        "n=n+1,k=n",
+        "k=++n",
+        "k+=n+1"
+      ],
+      "answer": "A",
+      "explanation": "",
+      "id": 28
+    },
+    {
+      "type": "choice",
+      "question": "以下选项中不是C语句的是",
+      "options": [
+        "{int  i;  i++;  printf(“%d\\n”,  i);  }",
+        ";",
+        "a=5,c=10",
+        "{   ;   }"
+      ],
+      "answer": "C",
+      "explanation": "",
+      "id": 29
+    },
+    {
+      "type": "choice",
+      "question": "若变量已正确说明，要求用语句:scanf(“%f%c%f%c”, &a, &c1, &b, &c2);给c1赋予字符%、给c2赋予字符#、给a赋予2.0、给b赋予4.0，则正确的输入形式是",
+      "options": [
+        "2.0  %  4.0 #",
+        "2.0%4.0#",
+        "2%  4#",
+        "2 % 4 #"
+      ],
+      "answer": "B",
+      "explanation": "",
+      "id": 30
+    },
+    {
+      "type": "choice",
+      "question": "执行以下语句 int x=102，y=012; printf(\"%2d,%2d\\n\",x,y);后输出结果是",
+      "options": [
+        "10,01",
+        "002,12",
+        "102,10",
+        "02,10"
+      ],
+      "answer": "C",
+      "explanation": "",
+      "id": 31
+    },
+    {
+      "type": "choice",
+      "question": "设char ch='A';则ch=(ch>='A'&&ch<='Z')?(ch+32):ch的值是。",
+      "options": [
+        "A",
+        "a",
+        "Z",
+        "z"
+      ],
+      "answer": "B",
+      "explanation": "",
+      "id": 32
+    },
+    {
+      "type": "choice",
+      "question": "以下错误的if语句是。",
+      "options": [
+        "if(x>y) z=x;",
+        "if(x==y) z=0;",
+        "if(x!=y) printf(\"%d\",x) else printf(\"%d\",y);",
+        "if(x<y) { x++;y--;}"
+      ],
+      "answer": "C",
+      "explanation": "",
+      "id": 33
+    },
+    {
+      "type": "choice",
+      "question": "执行程序段int  k=4,a=3,b=2,c=1; printf(“\\n%d \\n”,k<a?k:c<b ? c:a);后的输出结果是 。",
+      "options": [
+        "0",
+        "3",
+        "2",
+        "1"
+      ],
+      "answer": "D",
+      "explanation": "",
+      "id": 34
+    },
+    {
+      "type": "choice",
+      "question": "程序段for (i=2; i==0; )   printf(“%d” ,  i--) ;的循环次数是。",
+      "options": [
+        "无限次",
+        "0次",
+        "1次",
+        "2次"
+      ],
+      "answer": "B",
+      "explanation": "",
+      "id": 35
+    },
+    {
+      "type": "choice",
+      "question": "程序段 int a=1,b=2, c=3, t;  while (a<b<c) {t=a; a=b; b=t; c--;}  printf(“%d,%d,%d”,a,b,c); 的运行结果是。",
+      "options": [
+        "1,2,0",
+        "2,1,0",
+        "1,2,1",
+        "2,1,1"
+      ],
+      "answer": "C",
+      "explanation": "",
+      "id": 36
+    },
+    {
+      "type": "choice",
+      "question": "执行语句for (i=1;i++<4;) ; 后变量i的值是。",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "不定"
+      ],
+      "answer": "C",
+      "explanation": "",
+      "id": 37
+    },
+    {
+      "type": "choice",
+      "question": "while构成的循环int  ks=0; while (ks=2)  ks++;执行的次数是。",
+      "options": [
+        "无限次",
+        "有语法错误，不能执行",
+        "一次也不执行",
+        "执行一次"
+      ],
+      "answer": "A",
+      "explanation": "",
+      "id": 38
+    },
+    {
+      "type": "choice",
+      "question": "C语言规定，数组名做实参时，它和对应形参之间的数据传递方式是。",
+      "options": [
+        "用户指定传递方式",
+        "无传递",
+        "单向值传递",
+        "地址传递"
+      ],
+      "answer": "D",
+      "explanation": "",
+      "id": 39
+    },
+    {
+      "type": "choice",
+      "question": "在C语言中，一维数组的定义方式为：类型说明符 数组名。",
+      "options": [
+        "[常量表达式]",
+        "整型表达式",
+        "[整型常量]或[整型表达式]",
+        "[整型常量]"
+      ],
+      "answer": "A",
+      "explanation": "",
+      "id": 40
+    },
+    {
+      "type": "choice",
+      "question": "对以说明语句int a[10]={6,7,8,9,10};的正确理解是。",
+      "options": [
+        "将5个初值依次赋给a[1]至a[5]",
+        "将5个初值依次赋给a[0]至a[4]",
+        "将5个初值依次赋给a[6]至a[10]",
+        "因为数组长度与初值的个数不同，所以此语句不正确"
+      ],
+      "answer": "B",
+      "explanation": "",
+      "id": 41
+    },
+    {
+      "type": "choice",
+      "question": "C语言规定，程序中各函数之间。",
+      "options": [
+        "既允许直接递归调用也允许间接递归调用",
+        "不允许直接递归调用也不允许间接递归调用",
+        "允许直接递归调用不允许间接递归调用",
+        "不允许直接递归调用允许间接递归调用"
+      ],
+      "answer": "A",
+      "explanation": "",
+      "id": 42
+    },
+    {
+      "type": "choice",
+      "question": "一个C语言程序是由。",
+      "options": [
+        "一个主程序和若干子程序组成",
+        "函数组成",
+        "若干过程组成",
+        "若干子程序组成"
+      ],
+      "answer": "B",
+      "explanation": "",
+      "id": 43
+    },
+    {
+      "type": "choice",
+      "question": "以下选项中,不合法常量的是",
+      "options": [
+        "1.234e04",
+        "1.234e0.4",
+        "1.234e+4",
+        "1.234e0"
+      ],
+      "answer": "B",
+      "explanation": "",
+      "id": 44
+    },
+    {
+      "type": "choice",
+      "question": "C语言中最简单的数据类型包括",
+      "options": [
+        "整型、实型、逻辑型",
+        "整型、实型、字符型",
+        "整型、字符型、逻辑型",
+        "整型、实型、逻辑型、字符型"
+      ],
+      "answer": "B",
+      "explanation": "",
+      "id": 45
+    },
+    {
+      "type": "choice",
+      "question": "若已定义x和y为double类型,则表达式:x=1,y=x+3/2的值是",
+      "options": [
+        "1",
+        "2",
+        "2.0",
+        "2.5"
+      ],
+      "answer": "C",
+      "explanation": "",
+      "id": 46
+    },
+    {
+      "type": "choice",
+      "question": "执行下列语句int x=10,y=3;printf(\"%d\\n\",y=x/y);后的输出是",
+      "options": [
+        "0",
+        "1",
+        "3",
+        "不确定的值"
+      ],
+      "answer": "C",
+      "explanation": "",
+      "id": 47
+    },
+    {
+      "type": "choice",
+      "question": "执行下列语句int x=10,y=10;printf(\"%d %d\\n\",x--,--y); 后的输出是",
+      "options": [
+        "10 10",
+        "9 9",
+        "9 10",
+        "10 9"
+      ],
+      "answer": "D",
+      "explanation": "",
+      "id": 48
+    },
+    {
+      "type": "choice",
+      "question": "执行下列语句 int k=2, i=2, m;m=(k+=i*=k); printf(\"%d,%d\\n\",m,i);后的输出结果是",
+      "options": [
+        "8,6",
+        "8,3",
+        "6,4",
+        "7,4"
+      ],
+      "answer": "C",
+      "explanation": "",
+      "id": 49
+    },
+    {
+      "type": "choice",
+      "question": "能正确表示“当x的取值在[1,10]和[200,210]范围内为真，否则为假”的表达式是。",
+      "options": [
+        "(x>=1) && (x<=10) && (x>=200) && (x<=210)",
+        "(x>=1) || (x<=10) || (x>=200) || (x<=210)",
+        "(x>=1) && (x<=10) || (x>=200) && (x<=210)",
+        "(x>=1) || (x<=10) && (x>=200) || (x<=210)"
+      ],
+      "answer": "C",
+      "explanation": "",
+      "id": 50
+    },
+    {
+      "type": "choice",
+      "question": "语句printf(\"%d\",(a=2)&&(b= -2));的输出结果是。",
+      "options": [
+        "无输出",
+        "结果不确定",
+        "-1",
+        "1"
+      ],
+      "answer": "D",
+      "explanation": "",
+      "id": 51
+    },
+    {
+      "type": "choice",
+      "question": "下面有关for循环的正确描述是。",
+      "options": [
+        "for循环只能用于循环次数已经确定的情况。",
+        "for循环是先执行循环体语句，后判断表达式。",
+        "在for循环中，不能用break语句跳出循环体。",
+        "for循环的循环体语句中，可以包含多条语句，但必须用花括号括起来。"
+      ],
+      "answer": "D",
+      "explanation": "",
+      "id": 52
+    },
+    {
+      "type": "choice",
+      "question": "若i、j均为整型变量，则for (i=0,j=-1;j=1;i++,j++) printf(“%d,%d\\n”,i,j); 。",
+      "options": [
+        "循环体只执行一次",
+        "循环体一次也不执行",
+        "判断循环结束的条件不合法",
+        "是无限循环"
+      ],
+      "answer": "D",
+      "explanation": "",
+      "id": 53
+    },
+    {
+      "type": "choice",
+      "question": "语句int k=1; while (k++<10);执行后，变量k的值是。",
+      "options": [
+        "10",
+        "11",
+        "9",
+        "无限循环，值不定"
+      ],
+      "answer": "B",
+      "explanation": "",
+      "id": 54
+    },
+    {
+      "type": "choice",
+      "question": "对于程序段 int  k=0; while(k=1)k++; while 循环执行的次数是。",
+      "options": [
+        "无限次",
+        "有语法错，不能执行",
+        "一次也不执行",
+        "执行1次"
+      ],
+      "answer": "A",
+      "explanation": "",
+      "id": 55
+    },
+    {
+      "type": "choice",
+      "question": "若有说明：int  a[3][4];则对a数组元素的正确引用是。",
+      "options": [
+        "a[2][4]",
+        "a[1,3]",
+        "a[1+1][0]",
+        "a(2)(1)"
+      ],
+      "answer": "C",
+      "explanation": "",
+      "id": 56
+    },
+    {
+      "type": "choice",
+      "question": "若二维数组a有m列，则在a[i][j]前面的元素个数为。",
+      "options": [
+        "j*m+i",
+        "i*m+j",
+        "i*m+j-1",
+        "i*m+j+1"
+      ],
+      "answer": "B",
+      "explanation": "",
+      "id": 57
+    },
+    {
+      "type": "choice",
+      "question": "一个C程序的执行是从。",
+      "options": [
+        "本程序的main函数开始,到main函数结束",
+        "本程序文件的第一个函数开始,到本程序文件的最后一个函数结束",
+        "本程序的main函数开始,到本程序文件的最后一个函数结束",
+        "本程序文件的第一个函数开始,到本程序main函数结束"
+      ],
+      "answer": "A",
+      "explanation": "",
+      "id": 58
+    },
+    {
+      "type": "choice",
+      "question": "有函数fun ( float x ) { float y; y= 3*x-4; return y; }，其函数值的类型是。",
+      "options": [
+        "int",
+        "不确定",
+        "void",
+        "float"
+      ],
+      "answer": "A",
+      "explanation": "",
+      "id": 59
+    },
+    {
+      "type": "choice",
+      "question": "若有定义： int a[5]; 则对数组中首元素的地址可以表示为。",
+      "options": [
+        "&a",
+        "a+1",
+        "a",
+        "&a[1]"
+      ],
+      "answer": "C",
+      "explanation": "",
+      "id": 60
+    },
+    {
+      "type": "choice",
+      "question": "C语言程序能够在不同的操作系统下运行，这说明C语言具有很好的",
+      "options": [
+        "适应性",
+        "移植性",
+        "兼容性",
+        "操作性"
+      ],
+      "answer": "B",
+      "explanation": "",
+      "id": 61
+    },
+    {
+      "type": "choice",
+      "question": "结构化程序由三种基本结构组成, 由这三种基本结构组成的算法",
+      "options": [
+        "可以完成任何复杂的任务",
+        "只能完成部分复杂的任务",
+        "只能完成符合结构化的任务",
+        "只能完成一些简单的任务"
+      ],
+      "answer": "A",
+      "explanation": "",
+      "id": 62
+    },
+    {
+      "type": "choice",
+      "question": "以下叙述不正确的是",
+      "options": [
+        "在C程序中，逗号运算符的优先级最低",
+        "在C程序中，APH和aph是两个不同的变量",
+        "若a和b类型相同，在执行了赋值表达式a=b后b的值将放入a中，而b的值不变",
+        "当从键盘输入数据时，对于整型变量只能输入整型数值，对于实型变量只能输入实型数值"
+      ],
+      "answer": "D",
+      "explanation": "",
+      "id": 63
+    },
+    {
+      "type": "choice",
+      "question": "下列关于赋值运算符的表述中，错误的是",
+      "options": [
+        "赋值运算符优先级高于逗号运算符",
+        "赋值运算符的结合性是从左至右",
+        "赋值运算符是双目运算符",
+        "赋值运算符可在表达式中连用"
+      ],
+      "answer": "B",
+      "explanation": "",
+      "id": 64
+    },
+    {
+      "type": "choice",
+      "question": "若a为int类型，且其值为3，则执行完表达式a+ =a- =a*a后，a的值是",
+      "options": [
+        "-3",
+        "9",
+        "-12",
+        "6"
+      ],
+      "answer": "C",
+      "explanation": "",
+      "id": 65
+    },
+    {
+      "type": "choice",
+      "question": "设 int x=1, y=1; 表达式(!x||y)的值是",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "-1"
+      ],
+      "answer": "B",
+      "explanation": "",
+      "id": 66
+    },
+    {
+      "type": "choice",
+      "question": "设x,y为浮点型变量，合法赋值语句是",
+      "options": [
+        "x=8+y;",
+        "(float)3 ;",
+        "y=(x%2)/10 ;",
+        "*x=10;"
+      ],
+      "answer": "A",
+      "explanation": "",
+      "id": 67
+    },
+    {
+      "type": "choice",
+      "question": "设有定义:int x=10,y=3,z;则执行语句printf(\"%d\\n\",z=(x%y,x/y));后输出结果是",
+      "options": [
+        "1",
+        "0",
+        "4",
+        "3"
+      ],
+      "answer": "D",
+      "explanation": "",
+      "id": 68
+    },
+    {
+      "type": "choice",
+      "question": "在下列选项中,不正确的赋值语句是",
+      "options": [
+        "++t;",
+        "n1=(n2=(n3=0));",
+        "k=i==j;",
+        "a=b+c=1;"
+      ],
+      "answer": "D",
+      "explanation": "",
+      "id": 69
+    },
+    {
+      "type": "choice",
+      "question": "逻辑运算符两侧运算对象的数据类型可以是。",
+      "options": [
+        "只能是0或1",
+        "只能是0或非0正数",
+        "只能是整型或字符型数据",
+        "可以是任何类型的数据"
+      ],
+      "answer": "D",
+      "explanation": "",
+      "id": 70
+    },
+    {
+      "type": "choice",
+      "question": "设int a=3,b=4,c=5，则下面表达式中，值为0的表达式是。",
+      "options": [
+        "'a'&&'b'",
+        "a<=b",
+        "a||b+c&&b-c",
+        "!((a<b)&&!c||1)"
+      ],
+      "answer": "D",
+      "explanation": "",
+      "id": 71
+    },
+    {
+      "type": "choice",
+      "question": "对于条件表达式(k)?(i++):(i--)来说，其中的表达式k等价于。",
+      "options": [
+        "k==0",
+        "k==1",
+        "k!=0",
+        "k!=1"
+      ],
+      "answer": "C",
+      "explanation": "",
+      "id": 72
+    },
+    {
+      "type": "choice",
+      "question": "程序段 int a=1,b=2, c=3, t;  while (a<b<c) {t=a; a=b; b=t; c--;}  printf(“%d,%d,%d”,a,b,c); 的运行结果是。",
+      "options": [
+        "1,2,0",
+        "2,1,0",
+        "1,2,1",
+        "2,1,1"
+      ],
+      "answer": "C",
+      "explanation": "",
+      "id": 73
+    },
+    {
+      "type": "choice",
+      "question": "程序段 int k=2; while (k=0) {printf(“%d”,k);k--;}则描述中正确的是。",
+      "options": [
+        "while循环执行10次",
+        "循环是无限循环",
+        "循环题语句一次也不执行",
+        "循环体语句执行一次"
+      ],
+      "answer": "C",
+      "explanation": "",
+      "id": 74
+    },
+    {
+      "type": "choice",
+      "question": "有int n=0,p;do{scanf(“%d”,&p);n++;}while(p!=12345&&n<3);此处循环的结束条件是。",
+      "options": [
+        "P的值不等于12345并且n的值小于3",
+        "P的值等于12345并且n的值大于等于3",
+        "P的值不等于12345或者n的值小于3",
+        "P的值等于12345或者n的值大于等于3"
+      ],
+      "answer": "D",
+      "explanation": "",
+      "id": 75
+    },
+    {
+      "type": "choice",
+      "question": "若有说明：int  a[10];则对a数组元素的正确引用是。",
+      "options": [
+        "a[10]",
+        "a[3.5]",
+        "a(5)",
+        "a[10-10]"
+      ],
+      "answer": "D",
+      "explanation": "",
+      "id": 76
+    },
+    {
+      "type": "choice",
+      "question": "若有char a[80],b[80];则正确的是。",
+      "options": [
+        "puts(a,b);",
+        "printf(\"%s,%s\",a[ ],b[ ]);",
+        "putchar(a,b);",
+        "puts(a);puts(b);"
+      ],
+      "answer": "D",
+      "explanation": "",
+      "id": 77
+    },
+    {
+      "type": "choice",
+      "question": "下面描述正确的是。",
+      "options": [
+        "字符串所包含的字符个数相同时，才能比较字符串",
+        "字符个数多的字符串比字符个数少的字符串大",
+        "字符串\"stop  \"与\"stop\"相等",
+        "字符串“That”小于字符串\"The\""
+      ],
+      "answer": "D",
+      "explanation": "",
+      "id": 78
+    },
+    {
+      "type": "choice",
+      "question": "程序段char   s[]=\"\\\\141\\141abc\\t\";printf  (\"%d\\n\",strlen(s));的输出结果是。",
+      "options": [
+        "9",
+        "12",
+        "13",
+        "14"
+      ],
+      "answer": "A",
+      "explanation": "",
+      "id": 79
+    },
+    {
+      "type": "choice",
+      "question": "一个完整的C源程序是。",
+      "options": [
+        "要由一个主函数(或)一个以上的非主函数构成",
+        "由一个且仅由一个主函数和零个以上(含零)的非主函数构成",
+        "要由一个主函数和一个以上的非主函数构成",
+        "由一个且只有一个主函数或多个非主函数构成"
+      ],
+      "answer": "B",
+      "explanation": "",
+      "id": 80
+    },
+    {
+      "type": "choice",
+      "question": "在C语言中,若需一变量只在本文件中所有函数使用，则该变量的存储类别是。",
+      "options": [
+        "extern",
+        "register",
+        "auto",
+        "static"
+      ],
+      "answer": "D",
+      "explanation": "",
+      "id": 81
+    },
+    {
+      "type": "choice",
+      "question": "C语言属于",
+      "options": [
+        "机器语言",
+        "低级语言",
+        "中级语言",
+        "高级语言"
+      ],
+      "answer": "D",
+      "explanation": "",
+      "id": 82
+    },
+    {
+      "type": "choice",
+      "question": "以下叙述中正确的是",
+      "options": [
+        "在C程序中，无论是整数还是实数，只要在允许的范围内都能准确无误的表示。",
+        "C程序由主函数组成",
+        "C程序由函数组成",
+        "C程序由函数和过程组成"
+      ],
+      "answer": "C",
+      "explanation": "",
+      "id": 83
+    },
+    {
+      "type": "choice",
+      "question": "以下选项中合法的字符常量是",
+      "options": [
+        "\"B\"",
+        "'\\010'",
+        "68",
+        "D"
+      ],
+      "answer": "B",
+      "explanation": "",
+      "id": 84
+    },
+    {
+      "type": "choice",
+      "question": "若所有变量均为整型，则表达式(a=2,b=5,b++,a+b)的值是",
+      "options": [
+        "7",
+        "8",
+        "6",
+        "2"
+      ],
+      "answer": "B",
+      "explanation": "",
+      "id": 85
+    },
+    {
+      "type": "choice",
+      "question": "已知各变量的类型说明如下：int k,a,b=1; unsigned long w=5;则以下不符合C语言语法的表达式是",
+      "options": [
+        "k=b+2=w",
+        "w+= -2",
+        "k=(a=2,b=3,a+b)",
+        "a+=a-=(b=4)*(a=3)"
+      ],
+      "answer": "A",
+      "explanation": "",
+      "id": 86
+    },
+    {
+      "type": "choice",
+      "question": "下列语句中符合C语言语法的赋值语句是",
+      "options": [
+        "a=7+b+c=a+7;",
+        "a=7+b++=a+7;",
+        "a=7+b,b++,a+7",
+        "a=7+b,c=a+7;"
+      ],
+      "answer": "D",
+      "explanation": "",
+      "id": 87
+    },
+    {
+      "type": "choice",
+      "question": "有以下语句 int m=0,n=0;  char c='a';  scanf(\"%d%c%d\",&m,&c,&n);  printf(\"%d,%c,%d\\n\",m,c,n); 若从键盘上输入：10A10<回车>，则输出结果是",
+      "options": [
+        "10,A,10",
+        "10,a,10",
+        "10,a,0",
+        "10,A,0"
+      ],
+      "answer": "A",
+      "explanation": "",
+      "id": 88
+    },
+    {
+      "type": "choice",
+      "question": "对if语句中表达式的类型，下面正确的描述是。",
+      "options": [
+        "必须是关系表达式",
+        "必须是关系表达式或逻辑表达式",
+        "必须是关系表达式或算术表达式",
+        "可以是任意表达式"
+      ],
+      "answer": "D",
+      "explanation": "",
+      "id": 89
+    },
+    {
+      "type": "choice",
+      "question": "设ch是char型变量，其值为'A'，则表达式ch=(ch>='A'&&ch<='Z')?(ch+32):ch的值是。",
+      "options": [
+        "A",
+        "a",
+        "Z",
+        "z"
+      ],
+      "answer": "B",
+      "explanation": "",
+      "id": 90
+    },
+    {
+      "type": "choice",
+      "question": "设x、y、t均为int型变量，则执行语句：x=y=3;t=++x||++y;后，y的值为。",
+      "options": [
+        "不定值",
+        "4",
+        "3",
+        "1"
+      ],
+      "answer": "C",
+      "explanation": "",
+      "id": 91
+    },
+    {
+      "type": "choice",
+      "question": "若I为整型变量，则for(I=2;I==1;)  printf(“%d”,I--);的循环执行次数是。",
+      "options": [
+        "无限次",
+        "0次",
+        "1次",
+        "2次"
+      ],
+      "answer": "B",
+      "explanation": "",
+      "id": 92
+    },
+    {
+      "type": "choice",
+      "question": "以下对一维整形数组a进行正确初始化的语句是。",
+      "options": [
+        "int a[10]=(0,0,0,0,0);",
+        "int a[10]={};",
+        "int a[]={0};",
+        "int a[10]={10*1};"
+      ],
+      "answer": "D",
+      "explanation": "",
+      "id": 93
+    },
+    {
+      "type": "choice",
+      "question": "以下不能对二维整形数组a进行正确初始化的语句是。",
+      "options": [
+        "int a[2][3]={0};",
+        "int a[][3]={{1,2},{0}};",
+        "int a[2][3]={{1,2},{3,4},{5,6}};",
+        "int a[][3]={1,2,3,4,5,6};"
+      ],
+      "answer": "C",
+      "explanation": "",
+      "id": 94
+    },
+    {
+      "type": "choice",
+      "question": "若使用一维数组名作函数实参，则以下正确的说法是。",
+      "options": [
+        "必须在主调函数中说明此数组的大小",
+        "实参数组类型与形参数组类型可以不匹配",
+        "在被调函数中，不需要考虑形参数组的大小",
+        "实参数组名与形参数组名必须一致"
+      ],
+      "answer": "C",
+      "explanation": "",
+      "id": 95
+    },
+    {
+      "type": "choice",
+      "question": "若有函数调用语句：fun(a+b,(x,y),fun(n+k,d,(a,b)));在此函数调用语句中实参的个数是。",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "answer": "A",
+      "explanation": "",
+      "id": 96
+    },
+    {
+      "type": "choice",
+      "question": "下列说法中正确的是",
+      "options": [
+        "C语言程序书写时，不区分大小写字母",
+        "C语言程序书写时，一行只能够写一个语句",
+        "C语言程序书写时，一个语句可分成几行书写",
+        "C语言程序书写时，每行必须有分号"
+      ],
+      "answer": "C",
+      "explanation": "",
+      "id": 97
+    },
+    {
+      "type": "choice",
+      "question": "一个算法应该具有“确定性”等五个特性，下面对另外4个特性的描述中错误的是",
+      "options": [
+        "有零个或多个输入",
+        "有零个或多个输出",
+        "有穷性",
+        "确定性"
+      ],
+      "answer": "B",
+      "explanation": "",
+      "id": 98
+    },
+    {
+      "type": "choice",
+      "question": "C语言中的标识符只能由字母，数字和下划线三种字符组成，且第一个字符",
+      "options": [
+        "必须为字母",
+        "必须为下划线",
+        "必须为字母或下划线",
+        "可以是字母，数字和下划线中任一字符"
+      ],
+      "answer": "C",
+      "explanation": "",
+      "id": 99
+    },
+    {
+      "type": "choice",
+      "question": "在C语言中，字符型数据在内存中是以形式存放的。",
+      "options": [
+        "原码",
+        "BCD码",
+        "反码",
+        "ASCII码"
+      ],
+      "answer": "D",
+      "explanation": "",
+      "id": 100
+    },
+    {
+      "type": "choice",
+      "question": "若有运算符 >、*=、%，则它们按优先级（由低至高）的正确排列顺序为",
+      "options": [
+        "*=  、  >     、%",
+        ">  、 *=   、 %",
+        ">  、   % 、 *=",
+        "*=  、     %、  >"
+      ],
+      "answer": "A",
+      "explanation": "",
+      "id": 101
+    },
+    {
+      "type": "choice",
+      "question": "以下变量x.、y、z均为double类型且已正确赋值，不能正确表示数学式子x÷y÷z的C语言表达式是",
+      "options": [
+        "x/y*z",
+        "x*(1/(y*z))",
+        "x/y*1/z",
+        "x/y/z"
+      ],
+      "answer": "A",
+      "explanation": "",
+      "id": 102
+    },
+    {
+      "type": "choice",
+      "question": "若a、b、c、d都是int类型变量且初值为0，以下选项中不正确的赋值语句是",
+      "options": [
+        "a=b=c=100;",
+        "d++;",
+        "c+b;",
+        "d=(c=22)-(b++);"
+      ],
+      "answer": "C",
+      "explanation": "",
+      "id": 103
+    },
+    {
+      "type": "choice",
+      "question": "执行以下语句 int x=102，y=012; printf(\"%2d,%2d\\n\",x,y);后输出结果是",
+      "options": [
+        "10,01",
+        "002,12",
+        "102,10",
+        "02,10"
+      ],
+      "answer": "C",
+      "explanation": "",
+      "id": 104
+    },
+    {
+      "type": "choice",
+      "question": "执行下列语句 int k=2, i=2, m;m=(k+=i*=k); printf(\"%d,%d\\n\",m,i);后的输出结果是",
+      "options": [
+        "8,6",
+        "8,3",
+        "6,4",
+        "7,4"
+      ],
+      "answer": "C",
+      "explanation": "",
+      "id": 105
+    },
+    {
+      "type": "choice",
+      "question": "下述表达式中,可以正确表示x≤0或x≥1的关系。",
+      "options": [
+        "(x>=1) || (x<=0)",
+        "x>=1 | x<=0",
+        "x>=1 && x<=0",
+        "(x>=1) && (x<=0)"
+      ],
+      "answer": "A",
+      "explanation": "",
+      "id": 106
+    },
+    {
+      "type": "choice",
+      "question": "能正确表示“当x的取值在［1，100］和［200，300］范围内为真，否则为假”的表达式是。",
+      "options": [
+        "(x>=1)&&(x<=100)&&(x>=200)&&(x<=300)",
+        "(x>=1)||(x<=100)||(x>=200)||(x<=300)",
+        "(x>=1)&&(x<=100)||(x>=200)&&(x<=300)",
+        "(x>=1)||(x<=100)&&(x>=200)||(x<=300)"
+      ],
+      "answer": "C",
+      "explanation": "",
+      "id": 107
+    },
+    {
+      "type": "choice",
+      "question": "下面是错误的if语句(设int x,a,b;)",
+      "options": [
+        "if(a=b) x++;",
+        "if(a=<b) x++;",
+        "if(a-b) x++;",
+        "if( x ) x++;"
+      ],
+      "answer": "B",
+      "explanation": "",
+      "id": 108
+    },
+    {
+      "type": "choice",
+      "question": "执行语句for(I=1;I++<4; );后变量I的值是。",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "不定"
+      ],
+      "answer": "C",
+      "explanation": "",
+      "id": 109
+    },
+    {
+      "type": "choice",
+      "question": "a和b为int型变量，则执行a=1;b=10;do {b-=a;a++; } while (b--<0);后b的值为。",
+      "options": [
+        "9",
+        "-2",
+        "-1",
+        "8"
+      ],
+      "answer": "D",
+      "explanation": "",
+      "id": 110
+    },
+    {
+      "type": "choice",
+      "question": "以下正确的定义语句是。",
+      "options": [
+        "int a[1][4]={1,2,3,4,5};",
+        "float x[3][]={{1},{2},{3}};",
+        "long b[2][3]={{1},{1,2},{1,2,3}};",
+        "double y[2][3]={0};"
+      ],
+      "answer": "D",
+      "explanation": "",
+      "id": 111
+    },
+    {
+      "type": "choice",
+      "question": "程序段char a[7]=”abcdef”; char b[4]=”ABC”;  strcpy(a,b); printf(“%c”,a[5]); 输出结果是。",
+      "options": [
+        "一个空格",
+        "\\0",
+        "e",
+        "f"
+      ],
+      "answer": "D",
+      "explanation": "",
+      "id": 112
+    },
+    {
+      "type": "choice",
+      "question": "在C语言中，引用数组元素时，其数组下标的数据类型允许是。",
+      "options": [
+        "整型常量",
+        "整型表达式",
+        "整型常量或整型表达式",
+        "任何类型的表达式"
+      ],
+      "answer": "C",
+      "explanation": "",
+      "id": 113
+    },
+    {
+      "type": "choice",
+      "question": "已知函数abc的定义为:void  abc() {......}，则函数定义中void的含义是。",
+      "options": [
+        "执行函数abc后",
+        "函数没有返回值",
+        "执行函数abc 后",
+        "函数不再返回"
+      ],
+      "answer": "B",
+      "explanation": "",
+      "id": 114
+    },
+    {
+      "type": "choice",
+      "question": "在定义语句int *f();中,标识符f代表的是。",
+      "options": [
+        "一个用于指向整型数据的指针变量",
+        "一个用于指向一维数组的行指针",
+        "一个用于指向函数的指针变量",
+        "一个返回值为指针型的函数名"
+      ],
+      "answer": "D",
+      "explanation": "",
+      "id": 115
+    },
+    {
+      "type": "choice",
+      "question": "若变量已正确定义并赋值，下面符合C语言语法的表达式是",
+      "options": [
+        "a:=b+1",
+        "a=b=c+2",
+        "int 18.5%3",
+        "a=a+7=c+b"
+      ],
+      "answer": "B",
+      "explanation": "",
+      "id": 116
+    },
+    {
+      "type": "choice",
+      "question": "以下运算符优先级最高的为。",
+      "options": [
+        "&&",
+        "?:",
+        "!=",
+        "||"
+      ],
+      "answer": "C",
+      "explanation": "",
+      "id": 117
+    },
+    {
+      "type": "choice",
+      "question": "已定义ch为字符型变量，以下赋值语句中错误的是",
+      "options": [
+        "ch='\\';",
+        "ch=62+3;",
+        "ch=' ';",
+        "ch='\\xaa';"
+      ],
+      "answer": "A",
+      "explanation": "",
+      "id": 118
+    },
+    {
+      "type": "choice",
+      "question": "逻辑运算符两侧运算对象的数据类型可以是。",
+      "options": [
+        "只能是0或1",
+        "只能是0或非0正数",
+        "只能是整型或字符型数据",
+        "可以是任何类型的数据"
+      ],
+      "answer": "D",
+      "explanation": "",
+      "id": 119
+    },
+    {
+      "type": "choice",
+      "question": "执行程序段int a=-1,b=4,k;k=(++a<0)&&!(b--<=0);printf(“%d %d %d\\n”,k,a,b);后的输出结果是 。",
+      "options": [
+        "1 0 4",
+        "1 0 3",
+        "0 0 3",
+        "0 0 4"
+      ],
+      "answer": "D",
+      "explanation": "",
+      "id": 120
+    },
+    {
+      "type": "choice",
+      "question": "对for（表达式1； ；表达式3）可以理解为。",
+      "options": [
+        "for（表达式1；0；表达式3）",
+        "for（表达式1；1；表达式3）",
+        "for（表达式1；表达式1；表达式3）",
+        "for（表达式1；表达式3；表达式3）"
+      ],
+      "answer": "B",
+      "explanation": "",
+      "id": 121
+    },
+    {
+      "type": "choice",
+      "question": "设j为int型变量，则for(j=10;j>3;j--) {if (j%3)  j--; --j;--j;printf(“%d    “,j); }的执行结果是。",
+      "options": [
+        "7    4",
+        "4    7",
+        "5    6",
+        "1    3"
+      ],
+      "answer": "A",
+      "explanation": "",
+      "id": 122
+    },
+    {
+      "type": "choice",
+      "question": "判断字符串a是否大于b，应当使用。",
+      "options": [
+        "if (a>b)",
+        "if (strcmp(a,b))",
+        "if (strcmp(b,a)>0)",
+        "if (strcmp(a,b)>0)"
+      ],
+      "answer": "D",
+      "explanation": "",
+      "id": 123
+    },
+    {
+      "type": "choice",
+      "question": "若用数组名作为函数调用的实参，传递给形参的是。",
+      "options": [
+        "数组的首地址",
+        "数组第一个元素的值",
+        "数组中全部元素的值",
+        "数组元素的个数"
+      ],
+      "answer": "A",
+      "explanation": "",
+      "id": 124
+    },
+    {
+      "type": "choice",
+      "question": "假设所有变量均为整型，则表达式(a=2,b=5, a+b)的值是",
+      "options": [
+        "7",
+        "8",
+        "6",
+        "2"
+      ],
+      "answer": "A",
+      "explanation": "",
+      "id": 125
+    },
+    {
+      "type": "choice",
+      "question": "以下选项中非法的表达式是",
+      "options": [
+        "0<=x<100",
+        "i=j==0",
+        "(char)(65+3)",
+        "x+1=x+1"
+      ],
+      "answer": "D",
+      "explanation": "",
+      "id": 126
+    },
+    {
+      "type": "choice",
+      "question": "若变量已正确说明为float类型，要通过语句scanf(\"%f%f%f\",&a,&b,&c);给a赋于10.0，b赋予22.0，c赋予33.0，不正确的输入形式是：",
+      "options": [
+        "10<回车>22<回车>33<回车>",
+        "10.0,22.0,33.0<回车>",
+        "10.0<回车>22.0  33.0<回车>",
+        "10  22<回车>33<回车>"
+      ],
+      "answer": "B",
+      "explanation": "",
+      "id": 127
+    },
+    {
+      "type": "choice",
+      "question": "若有以下定义和语句：char c1='b',c2='e';printf(\"%d,%c\\n\",c2-c1,c2-'a'+’A’);则输出结果是",
+      "options": [
+        "2,M",
+        "3,E",
+        "2,E",
+        "输出项与对应的格式控制不一致,输出结果不确定"
+      ],
+      "answer": "B",
+      "explanation": "",
+      "id": 128
+    },
+    {
+      "type": "choice",
+      "question": "执行语句int x=5,a=0,b=0;if(x=a+b) printf(\"****\\n\");else printf(\"####\\n\");后，结论是。",
+      "options": [
+        "有语法错，不能通过编译",
+        "能通过编译，但不能连接",
+        "输出****",
+        "输出 ####"
+      ],
+      "answer": "D",
+      "explanation": "",
+      "id": 129
+    },
+    {
+      "type": "choice",
+      "question": "下面有关for循环的正确描述是。",
+      "options": [
+        "for循环只能用于循环次数已经确定的情况",
+        "for循环是先执行循环体语句，后判定表达式",
+        "在for循环中，不能用break语句跳出循环体",
+        "for循环体语句中，可以包含多条语句，但要用花括号括起来"
+      ],
+      "answer": "D",
+      "explanation": "",
+      "id": 130
+    },
+    {
+      "type": "choice",
+      "question": "执行语句x=y=0; while (x<15) y++,x+=++y ;printf(“%d,%d”,y,x);的结果是。",
+      "options": [
+        "20,7",
+        "6,12",
+        "20,8",
+        "8,20"
+      ],
+      "answer": "D",
+      "explanation": "",
+      "id": 131
+    },
+    {
+      "type": "choice",
+      "question": "a和b为int型变量，则执行a=1;b=10;do {b-=a;a++; } while (b--<0);后b的值为。                     A 、 9",
+      "options": [
+        "-2",
+        "-1",
+        "8"
+      ],
+      "answer": "D",
+      "explanation": "",
+      "id": 132
+    },
+    {
+      "type": "choice",
+      "question": "若二维数组a有m列，则计算任一元素a[I][j]在数组中位置的公式为。",
+      "options": [
+        "i*m+j",
+        "j*m+i",
+        "i*m+j-1",
+        "i*m+j+1"
+      ],
+      "answer": "A",
+      "explanation": "",
+      "id": 133
+    },
+    {
+      "type": "choice",
+      "question": "在C语言中，若对函数类型未加明显式说明，则函数的隐含类型是类型。",
+      "options": [
+        "void",
+        "double",
+        "int",
+        "char"
+      ],
+      "answer": "C",
+      "explanation": "",
+      "id": 134
+    },
+    {
+      "type": "choice",
+      "question": "C语言程序的注释是",
+      "options": [
+        "只能由\"/*\"开头，\"*/\"结尾",
+        "只能由\"/*\"开头，\"/*\"结尾",
+        "只能由\"//\"开头",
+        "只能由\"/*\"或\"//\"开头"
+      ],
+      "answer": "D",
+      "explanation": "",
+      "id": 135
+    },
+    {
+      "type": "choice",
+      "question": "下列关于赋值运算符的表述中，错误的是",
+      "options": [
+        "赋值运算符优先级高于逗号运算符",
+        "赋值运算符的结合性是从左至右",
+        "赋值运算符是双目运算符",
+        "赋值运算符可在表达式中连用"
+      ],
+      "answer": "B",
+      "explanation": "",
+      "id": 136
+    },
+    {
+      "type": "choice",
+      "question": "以下选项中正确的实型常量是",
+      "options": [
+        "0",
+        "3.1415",
+        "0.03x10",
+        ".32e"
+      ],
+      "answer": "B",
+      "explanation": "",
+      "id": 137
+    },
+    {
+      "type": "choice",
+      "question": "下列表达式中，不满足“当x的值为偶数时值为真，为奇数时值为假”的要求。",
+      "options": [
+        "x%2==0",
+        "!x%2!=0",
+        "(x/2*2-x)==0",
+        "!(x%2)"
+      ],
+      "answer": "B",
+      "explanation": "",
+      "id": 138
+    },
+    {
+      "type": "choice",
+      "question": "以下描述正确的是。",
+      "options": [
+        "由于do-while循环中循环体语句只能是一条可执行语句，所以循环体内不能使用复合语句。",
+        "do-while循环由do开始，用while结束，在while（表达式）后面不能写分号。",
+        "在do-while循环体中，一定要有能使while后面表达式的值变成零（“假”）的操作。",
+        "do-while循环中，根据情况可以省略while"
+      ],
+      "answer": "C",
+      "explanation": "",
+      "id": 139
+    },
+    {
+      "type": "choice",
+      "question": "在C语言中，一位数组的定义方式为：类型说明符 数组名。",
+      "options": [
+        "[常量表达式]",
+        "整型表达式",
+        "[整型常量]或[整型表达式]",
+        "[整型常量]"
+      ],
+      "answer": "A",
+      "explanation": "",
+      "id": 140
+    },
+    {
+      "type": "choice",
+      "question": "以下叙述中正确的是",
+      "options": [
+        "C语言的源程序不必通过编译就可以直接运行",
+        "C语言中的每条可执行语句最终都将被转换成二进制的机器指令",
+        "C源程序经编译形成的二进制代码可以直接运行",
+        "C语言中的函数不可以单独进行编译"
+      ],
+      "answer": "B",
+      "explanation": "",
+      "id": 141
+    },
+    {
+      "type": "choice",
+      "question": "以下所列的C语言常量中，错误的是",
+      "options": [
+        "0xFF",
+        "1.2e0.5",
+        "2L",
+        "'\\72'"
+      ],
+      "answer": "B",
+      "explanation": "",
+      "id": 142
+    },
+    {
+      "type": "choice",
+      "question": "若有定义：int a=7;float x=2.5,y=4.7;则表达式x+a%3*(int)(x+y)%2/4的值是",
+      "options": [
+        "2.500000",
+        "2.750000",
+        "3.500000",
+        "0.000000"
+      ],
+      "answer": "A",
+      "explanation": "",
+      "id": 143
+    },
+    {
+      "type": "choice",
+      "question": "若执行以下语句:int  a;float b,c;scanf(“%2d%3f%4f”, &a, &b, &c); printf(“\\na=%d,b=%f,c=%f\\n”,a, b, c);在键盘上从第一列开始，输入9876543210<CR>(此处<CR>表示Enter)，则程序的输出结果是",
+      "options": [
+        "a=98,b=765,c=4321",
+        "a=10,b=432,c=8765",
+        "a=98,b=765.000000,c=4321.000000",
+        "a=98,b=765.0,c=4321.0"
+      ],
+      "answer": "C",
+      "explanation": "",
+      "id": 144
+    },
+    {
+      "type": "choice",
+      "question": "已知i、j、k为int型变量，若从键盘输入：1，2，3＜回车＞，使i的值为1、j的值为2、k的值为3，以下选项中正确的输入语句是",
+      "options": [
+        "scanf(\"%2d%2d%2d\",&i,&j,&k);",
+        "scanf(\"%d %d %d\",&i,&j,&k);",
+        "scanf(\"%d,%d,%d\",&i,&j,&k);",
+        "scanf(\"i=%d,j=%d,k=%d\",&i,&j,&k);"
+      ],
+      "answer": "C",
+      "explanation": "",
+      "id": 145
+    },
+    {
+      "type": "choice",
+      "question": "若变量已正确定义，执行以下语句: x=5.16894;   printf(“%f\\n”, (int)(x*1000+0.5)/(float)1000); 的输出结果是",
+      "options": [
+        "输出格式说明与输出项不匹配，输出无定值",
+        "5.17000",
+        "5.168000",
+        "5.169000"
+      ],
+      "answer": "D",
+      "explanation": "",
+      "id": 146
+    },
+    {
+      "type": "choice",
+      "question": "若w,x,y,z,m均为int型变量,则执行语句w=1;x=2;y=3;z=4; m=(w<y)?w:x;m=(m<y)?m:y;m=(m<z)?m:z;后的m值是。",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": "A",
+      "explanation": "",
+      "id": 147
+    },
+    {
+      "type": "choice",
+      "question": "程序 int i,sum;  for(i=1;i<=3;i++)sum+=i;   printf(“%d\\n”,sum); 的执行结果是。",
+      "options": [
+        "6",
+        "3",
+        "不确定",
+        "0"
+      ],
+      "answer": "C",
+      "explanation": "",
+      "id": 148
+    },
+    {
+      "type": "choice",
+      "question": "下面的函数是无参函数的是。",
+      "options": [
+        "main()",
+        "int max(int x, int y)",
+        "return(z)",
+        "scanf(\"%d\",&a)"
+      ],
+      "answer": "A",
+      "explanation": "",
+      "id": 149
+    },
+    {
+      "type": "choice",
+      "question": "以下正确的说法是。",
+      "options": [
+        "定义函数时，形参的类型说明可以放在函数体内",
+        "return后边的值不能为表达式",
+        "如果函数值的类型与返回值类型不一致，以函数值类型为准",
+        "如果形参与实参类型不一致，以实参类型为准"
+      ],
+      "answer": "C",
+      "explanation": "",
+      "id": 150
+    },
+    {
+      "type": "choice",
+      "question": "以下运算符中优先级最低的算符为",
+      "options": [
+        "&&",
+        "?:",
+        "!=",
+        "||"
+      ],
+      "answer": "B",
+      "explanation": "",
+      "id": 151
+    },
+    {
+      "type": "choice",
+      "question": "正确的标识符是：",
+      "options": [
+        "?a",
+        "a=2",
+        "a.3",
+        "a_3"
+      ],
+      "answer": "D",
+      "explanation": "",
+      "id": 152
+    },
+    {
+      "type": "choice",
+      "question": "以下不是关键字的是",
+      "options": [
+        "continue",
+        "char",
+        "If",
+        "default"
+      ],
+      "answer": "C",
+      "explanation": "",
+      "id": 153
+    },
+    {
+      "type": "choice",
+      "question": "设有定义:int x=10,y=3,z;则执行语句printf(\"%d\\n\",z=(x%y,x/y));后输出结果是",
+      "options": [
+        "1",
+        "0",
+        "4",
+        "3"
+      ],
+      "answer": "D",
+      "explanation": "",
+      "id": 154
+    },
+    {
+      "type": "choice",
+      "question": "执行下列语句int a;printf(\"%d\\n\",(a=3*5,a*4,a+5));后,a的值是",
+      "options": [
+        "65",
+        "20",
+        "15",
+        "10"
+      ],
+      "answer": "C",
+      "explanation": "",
+      "id": 155
+    },
+    {
+      "type": "choice",
+      "question": "若w=1,x=2,y=3,z=4,则条件表达式w<x?w:y<z?y:z的值是。",
+      "options": [
+        "4",
+        "3",
+        "2",
+        "1"
+      ],
+      "answer": "D",
+      "explanation": "",
+      "id": 156
+    },
+    {
+      "type": "choice",
+      "question": "设：int a=1,b=2,c=3,d=4,m=2,n=2;执行(m=a>b) && (n=c>d)后n的值为 。",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": "B",
+      "explanation": "",
+      "id": 157
+    },
+    {
+      "type": "choice",
+      "question": "对于某个函数调用，不用给出被调用函数的原形的情况是。",
+      "options": [
+        "被调用函数是无参函数",
+        "被调用函数是无返回值的函数",
+        "函数的定义在调用处之前",
+        "函获得的定义在别的程序文件中"
+      ],
+      "answer": "C",
+      "explanation": "",
+      "id": 158
+    },
+    {
+      "type": "choice",
+      "question": "在C语言中，逻辑表达式的操作数为非0时，则表示为",
+      "options": [
+        "真",
+        "假",
+        "0",
+        "1"
+      ],
+      "answer": "D",
+      "explanation": "",
+      "id": 159
+    },
+    {
+      "type": "choice",
+      "question": "若执行以下程序段: int  a=0, b=0, c=0;c=(a-=a-5), (a=b, b+3); printf(“%d,%d,%d\\n”,a, b, c); 其输出结果是",
+      "options": [
+        "0,0,-10",
+        "0,0,5",
+        "-10,3,-10",
+        "3,3,-10"
+      ],
+      "answer": "B",
+      "explanation": "",
+      "id": 160
+    },
+    {
+      "type": "choice",
+      "question": "对于程序 int a,b; scanf (\"%d,%d\",&a,&b); if(a>b)a=b; b=a; else a++; b++; printf(\"%d,%d\",a,b); 正确的判断是。",
+      "options": [
+        "有语法错误不能通过编译",
+        "若输入4，5则输出5，6",
+        "若输入5，4则输出4，5",
+        "若输入5，4则输出5，5"
+      ],
+      "answer": "A",
+      "explanation": "",
+      "id": 161
+    },
+    {
+      "type": "choice",
+      "question": "for(x＝0,y＝0；(y!=123)&&(x<4);x++);循环是。",
+      "options": [
+        "无限循环",
+        "循环次数不定",
+        "执行4次",
+        "执行3次"
+      ],
+      "answer": "C",
+      "explanation": "",
+      "id": 162
+    },
+    {
+      "type": "choice",
+      "question": "以下正确的定义语句是。",
+      "options": [
+        "int a[1][4]={1,2,3,4,5};",
+        "float x[3][]={{1},{2},{3}};",
+        "long b[2][3]={{1},{1,2},{1,2,3}};",
+        "double y[2][3]={0};"
+      ],
+      "answer": "D",
+      "explanation": "",
+      "id": 163
+    },
+    {
+      "type": "choice",
+      "question": "程序段int k,a[3][3]={1,2,3,4,5,6,7,8,9};  for (k=0;k<3;k++)  printf(“%d ”,a[k][2-k]); 输出结果是。",
+      "options": [
+        "3 5 7",
+        "3 6 9",
+        "1 5 9",
+        "1 4 7"
+      ],
+      "answer": "A",
+      "explanation": "",
+      "id": 164
+    },
+    {
+      "type": "choice",
+      "question": "若有说明：int  a[3][4]={0};则下面正确的叙述是。",
+      "options": [
+        "只有元素a[0][0]可得到初值0",
+        "此说明语句不正确",
+        "数组a中各元素都可得到初值，但其值不一定为0",
+        "数组a中每个元素均可得到初值0"
+      ],
+      "answer": "D",
+      "explanation": "",
+      "id": 165
+    },
+    {
+      "type": "choice",
+      "question": "以下不正确的说法是。",
+      "options": [
+        "C语言规定实参可以是常量、变量或表达式",
+        "形参可以是常量、变量或表达式",
+        "实参可以是任意类型",
+        "形参应与其对应得实参类型一致"
+      ],
+      "answer": "B",
+      "explanation": "",
+      "id": 166
+    },
+    {
+      "id": 167,
+      "type": "choice",
+      "question": "在计算机系统中，一个字节的二进制位数为（ ）。",
+      "options": [
+        "16",
+        "8",
+        "4",
+        "由CPU型号决定"
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 168,
+      "type": "choice",
+      "question": "完整的计算机存储器系统应包括（ ）。",
+      "options": [
+        "软盘、硬盘",
+        "磁盘、磁带、光盘",
+        "内存储器、外存储器",
+        "RAM、ROM"
+      ],
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 169,
+      "type": "choice",
+      "question": "可移植性最好的计算机语言是（ ）。",
+      "options": [
+        "机器语言",
+        "汇编语言",
+        "高级语言",
+        "自然语言"
+      ],
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 170,
+      "type": "choice",
+      "question": "一个C程序的基本结构是（ ）。",
+      "options": [
+        "一个主函数和若干个非主函数",
+        "若干个主函数和若干个非主函数",
+        "一个主函数和最多一个非主函数",
+        "若干个主函数和最多一个非主函数"
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 171,
+      "type": "choice",
+      "question": "C程序编译时，程序中的注释部分（ ）。",
+      "options": [
+        "参加编译，并会出现在目标程序中",
+        "参加编译，但不会出现在目标程序中",
+        "不参加编译，但会出现在目标程序中",
+        "不参加编译，也不会出现在目标程序中"
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 172,
+      "type": "choice",
+      "question": "CPU中包含控制器和（ ）。",
+      "options": [
+        "运算器",
+        "存储器",
+        "输入设备",
+        "输出设备"
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 173,
+      "type": "choice",
+      "question": "计算机中运算器的作用是（ ）。",
+      "options": [
+        "控制数据的输入/输出",
+        "控制主存与辅存间的数据交换",
+        "完成各种算术运算和逻辑运算",
+        "协调和指挥整个计算机系统的操作"
+      ],
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 174,
+      "type": "choice",
+      "question": "下列述叙中正确的是（ ）。",
+      "options": [
+        "显示器和打印机都是输出设备",
+        "显示器只能显示字符",
+        "通常的彩色显示器都有7种颜色",
+        "打印机只能打印字符和表格"
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 175,
+      "type": "choice",
+      "question": "在计算机中，一个字长的二进制位数是（ ）。",
+      "options": [
+        "8",
+        "16",
+        "32",
+        "字长是CPU一次能处理的二进制位数，随CPU型号而定"
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 176,
+      "type": "choice",
+      "question": "下列叙述中正确的是（ ）。",
+      "options": [
+        "指令由操作数和操作码两部分组成",
+        "常用参数MIPS表示计算机的速度",
+        "计算机的一个字长总是等于两个字节",
+        "计算机语言是完成某一任务的指令集"
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 177,
+      "type": "choice",
+      "question": "软件与程序的区别是∶（ ）。",
+      "options": [
+        "程序价格便宜，软件价格昂贵",
+        "程序是用户自己编写的，而软件是由厂家提供的",
+        "程序是用高级语言编写的，而软件是由机器语言编写的",
+        "软件是程序以及开发、使用和维护所需要的所有文档的总称，而程序只是软件的一部分"
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 178,
+      "type": "choice",
+      "question": "切断计算机电源后，下列存储器中的信息会丢失的是：（ ）。",
+      "options": [
+        "RAM",
+        "ROM",
+        "软盘",
+        "硬盘"
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 179,
+      "type": "choice",
+      "question": "用8位无符号二进制数能表示的最大十进制数为（ ）。",
+      "options": [
+        "127",
+        "128",
+        "255",
+        "256"
+      ],
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 180,
+      "type": "choice",
+      "question": "下列数值最大的是（ ）。",
+      "options": [
+        "1100000B",
+        "144O",
+        "64H",
+        "101(10进制)"
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 181,
+      "type": "choice",
+      "question": "如果X为负数，由[X]补求[-X]补是将（ ）。",
+      "options": [
+        "[X]补各值保持不变",
+        "[X]补符号位变反，其它各位不变",
+        "[X]补除符号位外，各位变反，末位加1",
+        "[X]补连同符号位一起各位变反，末位加1"
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 182,
+      "type": "choice",
+      "question": "ASCII码(含扩展)可以用一个字节表示，则可以表示的ASCII码值个数为（ ）。",
+      "options": [
+        "1024",
+        "256",
+        "128",
+        "80"
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 183,
+      "type": "choice",
+      "question": "在计算机系统中，存储一个汉字的国标码所需要的字节数为（ ）。",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 184,
+      "type": "choice",
+      "question": "下列计算机语言中，CPU能直接识别的是（ ）。",
+      "options": [
+        "自然语言",
+        "高级语言",
+        "汇编语言",
+        "机器语言"
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 185,
+      "type": "choice",
+      "question": "要把高级语言编写的源程序转换为目标程序，需要使用（ ）。",
+      "options": [
+        "编辑程序",
+        "驱动程序",
+        "诊断程序",
+        "编译程序"
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 186,
+      "type": "choice",
+      "question": "计算机算法指的是：（ ）。",
+      "options": [
+        "计算方法",
+        "排序方法",
+        "解决问题的有限运算序列",
+        "调度方法"
+      ],
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 187,
+      "type": "choice",
+      "question": "结构化程序设计所规定的三种基本控制结构是（ ）。",
+      "options": [
+        "输入、处理、输出",
+        "树形、网形、环形",
+        "顺序、选择、循环",
+        "主程序、子程序、函数"
+      ],
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 188,
+      "type": "choice",
+      "question": "下面选项中不属于面向对象程序设计特征的是（ ）。",
+      "options": [
+        "继承性",
+        "多态性",
+        "类比性",
+        "封装性"
+      ],
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 189,
+      "type": "choice",
+      "question": "C程序是由 （ ）组成的。",
+      "options": [
+        "过程",
+        "函数",
+        "子程序",
+        "主程序和子程序"
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 190,
+      "type": "choice",
+      "question": "以下四个程序中，完全正确的是（ ）。",
+      "options": [
+        "#include <stdio.h> int main(); { /*programming*/ printf(\"programming!\\n\"); return 0; }",
+        "#include <stdio.h> int main() { /*programming*/ printf(\"programming!\\n\"); return 0; }",
+        "include <stdio.h> void main() { /*programming*/ printf(\"programming!\\n\"); return 0; }",
+        "#include <stdio.h> int mian() { /*programming*/ printf(\"programming!\\n\"); return 0; }"
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 191,
+      "type": "choice",
+      "question": "以下叙述中错误的是（ ）。",
+      "options": [
+        "C语言源程序经编译后生成后缀为obj的目标程序",
+        "C程序经过编译、连接步骤之后才能形成一个真正可执行的二进制机器指令文件",
+        "用C语言编写的程序称为源程序，它以ASCII代码形式存放在一个文本文件中",
+        "C语言中的每条可执行语句和非执行语句最终都将被转换成二进制的机器指令"
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 192,
+      "type": "choice",
+      "question": "以下选项中可作为C语言数值常量的是（ ）。",
+      "options": [
+        "-80.0",
+        "-080",
+        "-8e1.0",
+        "-80.0e"
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 193,
+      "type": "choice",
+      "question": "对于char cx='\\039';正确的判断是（ ）。",
+      "options": [
+        "不合法",
+        "cx的值是'\\03'",
+        "cx的值为四个字符",
+        "cx的值为三个字符"
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 194,
+      "type": "choice",
+      "question": "以下选项中合法的C语言标识符是（ ） 。",
+      "options": [
+        "long",
+        "_2Test",
+        "3Dmax",
+        "dat"
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 195,
+      "type": "choice",
+      "question": "设有int x=11;则表达式(x++*1/3)的值是（ ）。",
+      "options": [
+        "3",
+        "4",
+        "11",
+        "12"
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 196,
+      "type": "choice",
+      "question": "设以下变量均为int类型，则值不等于7的表达式是（ ）。",
+      "options": [
+        "(x=y=6,x+y,x+1)",
+        "(x=y=6,x+y,y+1)",
+        "(x=6,x+1,y=6,x+y)",
+        "(y=6,y+1,x=y,x+1)"
+      ],
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 197,
+      "type": "choice",
+      "question": "假定有变量定义：int k=6,x=12;则能使x的值为5、k值为6的表达式是（ ）。",
+      "options": [
+        "x%=++k%10",
+        "x%=k+k%5",
+        "x-=++k%5",
+        "x-=k++%5"
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 198,
+      "type": "choice",
+      "question": "设int a=0,b=0,m=0,n=0;则执行(m=a==b)||(n=b==a)后m和n的值是（ ）。",
+      "options": [
+        "0，0",
+        "0，1",
+        "1，0",
+        "1，1"
+      ],
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 199,
+      "type": "choice",
+      "question": "表达式!x||a==b等效于（ ） 。",
+      "options": [
+        "!((x||a)==b)",
+        "!(x||y)==b",
+        "!(x||(a==b))",
+        "(!x)||(a==b)"
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 200,
+      "type": "choice",
+      "question": "若有int i=5,j=4,k=6;float f;执行语句f=(i<j&&j<k)?i:(j<k)?j:k;后f的值为（ ）。",
+      "options": [
+        "4.0",
+        "5.0",
+        "6.0",
+        "7.0"
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 201,
+      "type": "choice",
+      "question": "若变量已正确定义并赋值，下面符合C语言语法的表达式是（ ）。",
+      "options": [
+        "a:=b+1",
+        "a=b=c+2",
+        "int(18.5%3)",
+        "a=a+7=c+b"
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 202,
+      "type": "choice",
+      "question": "以下叙述中错误的是（ ）。",
+      "options": [
+        "表达式a&=b等价于a=a&b",
+        "表达式a|=b等价于a=a|b",
+        "表达式a^=b等价于a=a^b",
+        "表达式a!=b等价于a=a!b"
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 203,
+      "type": "choice",
+      "question": "与数学公式3xn/(2x-1)对应的C语言表达式是（ ）。",
+      "options": [
+        "3*x^n/(2*x-1)",
+        "3*x**n/(2*x-1)",
+        "3*pow(x,n)/(2*x-1)",
+        "3*pow(n,x)/(2*x-1)"
+      ],
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 204,
+      "type": "choice",
+      "question": "设x，y，u，v均为浮点型，与数学公式(x*y)/(u*v)不等价的C语言表达式是（ ）。",
+      "options": [
+        "x*y/u*v",
+        "x*y/u/v",
+        "x*y/(u*v)",
+        "x/(u*v)*y"
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 205,
+      "type": "choice",
+      "question": "（ ）是C语言的数据类型说明保留字。",
+      "options": [
+        "float",
+        "signed",
+        "int",
+        "char"
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 206,
+      "type": "choice",
+      "question": "类型修饰符unsigned不能修饰（ ）。",
+      "options": [
+        "char",
+        "int",
+        "long int",
+        "float"
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 207,
+      "type": "choice",
+      "question": "下列选项中，均是合法的C语言整型常量的是（ ）。",
+      "options": [
+        "160 -0xffff 0011",
+        "--0xcdf 01a 0xe",
+        "--01 986,012 0668",
+        "--0x48a 2e5 0x"
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 208,
+      "type": "choice",
+      "question": "C语言中将-8赋值给无符号字符型，则它的内存数据形式为（ ）。",
+      "options": [
+        "11111000",
+        "10001000",
+        "00001000",
+        "11110111"
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 209,
+      "type": "choice",
+      "question": "下列选项中，均是合法的C语言实型常量的是（ ）。",
+      "options": [
+        "+1e+1 5e-9.4 03e2",
+        "-.60 12e-4 -8e5",
+        "123e 1.2e-.4 +2e-1",
+        "--e3 .8e-4 5.e-0"
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 210,
+      "type": "choice",
+      "question": "设char a='\\70';则变量a（ ）。",
+      "options": [
+        "包含1个字符",
+        "包含2个字符",
+        "包含3个字符",
+        "说明不合法"
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 211,
+      "type": "choice",
+      "question": "（ ）是非法的C语言转义字符。",
+      "options": [
+        "\\b",
+        "\\0xf",
+        "\\037",
+        "\\r"
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 212,
+      "type": "choice",
+      "question": "以下选项中（ ）不是C语言常量。",
+      "options": [
+        "e-2",
+        "012",
+        "\"a\"",
+        "'\\n'"
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 213,
+      "type": "choice",
+      "question": "以下不是C语言支持的存储类别的是（ ）。",
+      "options": [
+        "auto",
+        "static",
+        "dynamic",
+        "register"
+      ],
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 214,
+      "type": "choice",
+      "question": "在以下各组标识符中，合法的C语言标识符是（ ）。",
+      "options": [
+        "B01 _table",
+        "3table _1t1",
+        "_t W-10",
+        "k_point for"
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 215,
+      "type": "choice",
+      "question": "在以下各组标识符中，合法的C语言标识符是（ ）。",
+      "options": [
+        "Fast_",
+        "void abs",
+        "pbl Fabs",
+        "<book> beep"
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 216,
+      "type": "choice",
+      "question": "在以下各组标识符中，合法的C语言标识符是（ ）。",
+      "options": [
+        "xy_变量1",
+        "longdouble-signed",
+        "*p_history",
+        "CHAR_Flaut"
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 217,
+      "type": "choice",
+      "question": "以下叙述中错误的是（ ）。",
+      "options": [
+        "C语言的标识符允许使用保留字",
+        "C语言的标识符应尽量做到\"见其名知其意\"",
+        "C语言的标识符必须以字母或下划线开头",
+        "C语言的标识符中，大、小写字母代表不同标识"
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 218,
+      "type": "choice",
+      "question": "下面不属于C语言保留字的是（ ）。",
+      "options": [
+        "char",
+        "while",
+        "typedef",
+        "look"
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 219,
+      "type": "choice",
+      "question": "已知 short x=0xabcde; 则 x 的结果是（ ）。",
+      "options": [
+        "赋值非法",
+        "不确定",
+        "abcd",
+        "bcde"
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 220,
+      "type": "choice",
+      "question": "下列变量定义及赋初值中，合法的是（ ）。",
+      "options": [
+        "short _a=1-.1e-1;",
+        "double b=1+5e2.5;",
+        "long do=0xfdaL;",
+        "float 2_and=1-e-3;"
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 221,
+      "type": "choice",
+      "question": "假设某表达式中包含int、long、unsigned、char类型的数据，则表达式最后的运算结果是（ ）类型。",
+      "options": [
+        "int",
+        "long",
+        "unsigned",
+        "char"
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 222,
+      "type": "choice",
+      "question": "在C语言中，要求参加运算的数必须是整数的运算符是（ ）。",
+      "options": [
+        "/",
+        "+",
+        "%",
+        "="
+      ],
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 223,
+      "type": "choice",
+      "question": "下列运算符中，优先级最高的是（ ）。",
+      "options": [
+        "()",
+        "%",
+        "++",
+        "，"
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 224,
+      "type": "choice",
+      "question": "若int k=7,x=12;则值为3的表达式是（ ）。",
+      "options": [
+        "x%=(k%=5)",
+        "x%=(k-k%5)",
+        "x%=k-k%5",
+        "(x%=k)-(k%=5)"
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 225,
+      "type": "choice",
+      "question": "对于语句：f=(3.0,4.0,5.0),(2.0,1.0,0.0)；的判断中，（ ）是正确的。",
+      "options": [
+        "语法错误",
+        "f为5.0",
+        "f为0.0",
+        "f为2.0"
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 226,
+      "type": "choice",
+      "question": "设变量n为float类型，m为int型，则以下（ ）表达式能实现将n中的数值保留小数点后两位，第三位进行四舍五入运算。",
+      "options": [
+        "n=(n*100+0.5)/100.0",
+        "m=n*100+0.5,n=m/100.0",
+        "n=n*100+0.5/100.0",
+        "n=(n/100+0.5)*100.0"
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 227,
+      "type": "choice",
+      "question": "若变量a为int类型，且其值为3，则执行表达式a+=a-=a*a后，a的值是（ ）。",
+      "options": [
+        "-3",
+        "9",
+        "-12",
+        "6"
+      ],
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 228,
+      "type": "choice",
+      "question": "表达式3.6-5/2+1.2+5%2的值是（ ）。",
+      "options": [
+        "4.3",
+        "4.8",
+        "3.3",
+        "3.8"
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 229,
+      "type": "choice",
+      "question": "关于C程序在作逻辑运算时判断操作数真、假的表述中，正确的是（ ）。",
+      "options": [
+        "0为假，非0为真",
+        "只有1为真",
+        "-1为假，1为真",
+        "0为真，非0为假"
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 230,
+      "type": "choice",
+      "question": "关于C程序关系运算、逻辑运算后得到的逻辑值的表述中，正确的是（ ）。",
+      "options": [
+        "假为0，真为随机的一个非0值",
+        "假为0，真为1",
+        "假为-1，真为1",
+        "假为0，真为不确定的值"
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 231,
+      "type": "choice",
+      "question": "下列运算符中，优先级从高到低依次为（ ）。",
+      "options": [
+        "&& ! ||",
+        "|| && !",
+        "&& || !",
+        "! && ||"
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 232,
+      "type": "choice",
+      "question": "设int a=1,b=2,c=3,d=4,m=2,n=2;执行(m=a>b)&&(n=c>d)后n的值为（ ）。",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 233,
+      "type": "choice",
+      "question": "设int i=10; 表达式 (30-i <= i) && (i <= 9) 的值是（ ）。",
+      "options": [
+        "0",
+        "1",
+        "9",
+        "20"
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 234,
+      "type": "choice",
+      "question": "表达式!x等效于（ ）。",
+      "options": [
+        "x==1",
+        "x==0",
+        "x!=1",
+        "x!=0"
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 235,
+      "type": "choice",
+      "question": "设int a=1,b=2,c=4;经过表达式(c=a!=b)&&(a==b)&&(c=b)运算后，a、b和c的值分别是（ ）。",
+      "options": [
+        "1，2，0",
+        "1，2，1",
+        "1，2，2",
+        "1，2，3"
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 236,
+      "type": "choice",
+      "question": "已有定义int x=3,y=4,z=5;则表达式!(x+y)+z-1 && y+z/2的值是（ ）。",
+      "options": [
+        "6",
+        "2",
+        "1",
+        "0"
+      ],
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 237,
+      "type": "choice",
+      "question": "在大多数32位和64位平台上，sizeof(long)的值是（ ）。",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 238,
+      "type": "choice",
+      "question": "以下运算符优先级最低的是（ ）。",
+      "options": [
+        "&&",
+        "&",
+        "||",
+        "|"
+      ],
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 239,
+      "type": "choice",
+      "question": "表达式0x13 ^ 0x17的值是（ ）。",
+      "options": [
+        "0x04",
+        "0x13",
+        "0xe8",
+        "0x17"
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 240,
+      "type": "choice",
+      "question": "若有定义int x=2,y=3;则x & y的值是（ ）。",
+      "options": [
+        "0",
+        "2",
+        "3",
+        "5"
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 241,
+      "type": "choice",
+      "question": "在位运算中，操作数每右移一位，其结果相当于（ ）。",
+      "options": [
+        "操作数乘以2",
+        "操作数除以2",
+        "操作数除以4",
+        "操作数乘以4"
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 242,
+      "type": "choice",
+      "question": "若有定义char c1=92,c2=92;则以下表达式中值为零的是（ ）。",
+      "options": [
+        "~c2",
+        "c1&c2",
+        "c1^c2",
+        "c1|c2"
+      ],
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 243,
+      "type": "choice",
+      "question": "若x和y为整型数，以下表达式中不能正确表示数学关系 |x-y| < 10的是（ ）。",
+      "options": [
+        "abs(x-y) < 10",
+        "x-y>-10 && x-y < 10",
+        "!(y-x)>10 || !(x-y) <-10",
+        "(x-y)*(x-y) < 100"
+      ],
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 244,
+      "type": "choice",
+      "question": "以下叙述中正确的是（ ）。",
+      "options": [
+        "在程序的一行上可以出现多个有效的预处理命令行",
+        "使用带参数的宏时，参数的类型应与宏定义时的一致",
+        "宏替换不占用运行时间，只占用编译时间",
+        "C语言的编译预处理就是对源程序进行初步的语法检查"
+      ],
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 245,
+      "type": "choice",
+      "question": "若有宏定义#define MOD(x,y) x%y，下面程序段的结果是（ ）。",
+      "options": [
+        "11",
+        "10",
+        "6",
+        "语法错误"
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 246,
+      "type": "choice",
+      "question": "若有宏定义：#define N 3 #define Y(n) ((N+1)*n) 则表达式2*(N+Y(5+1))的值是（ ）。",
+      "options": [
+        "出错",
+        "42",
+        "48",
+        "54"
+      ],
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 247,
+      "type": "choice",
+      "question": "在\"文件包含\"预处理命令形式中，当#include后面的文件名用<>（尖括号）括起时，寻找被包含文件的方式是（ ）。",
+      "options": [
+        "直接按系统设定的标准方式搜索目录",
+        "先在源程序所在目录中搜索，再按系统设定的标准方式搜索",
+        "仅仅搜索源程序所在目录",
+        "仅仅搜索当前目录"
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 248,
+      "type": "choice",
+      "question": "以下叙述中错误的是（ ）。",
+      "options": [
+        "预处理命令行都必须以#开始",
+        "在程序中凡是以#开始的语句行都是预处理命令行",
+        "C程序在执行过程中对预处理命令行进行处理",
+        "预处理命令行可以出现在C程序中任意一行上"
+      ],
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 249,
+      "type": "choice",
+      "question": "以下有关宏替换的叙述中错误的是（ ）。",
+      "options": [
+        "宏替换不占用运行时",
+        "宏名无类型",
+        "宏替换只是字符替换",
+        "宏名必须用大写字母表示"
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 250,
+      "type": "choice",
+      "question": "设#define L(x) 2*3.14*x，则L(x)是（ ）。",
+      "options": [
+        "函数名",
+        "函数调用",
+        "无参数的宏名",
+        "带参数的宏名"
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 251,
+      "type": "choice",
+      "question": "设#define P(x) x/x执行语句printf(\"%d\",P(4+6));后的输出结果是（ ）。",
+      "options": [
+        "1",
+        "8.5",
+        "11",
+        "11.5"
+      ],
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 252,
+      "type": "choice",
+      "question": "在任何情况下计算平方都不会引起二义性的宏定义是（ ）。",
+      "options": [
+        "#define POWER(x) x*x",
+        "#define POWER(x) (x)*(x)",
+        "#define POWER(x) (x*x)",
+        "#define POWER(x) ((x)*(x))"
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 253,
+      "type": "choice",
+      "question": "定义宏将两个float类型变量的数据交换，下列写法中最好的是（ ）。",
+      "options": [
+        "#define jh(a,b) t=a;a=b;b=t;",
+        "#define jh(a,b) {float t;t=a;a=b;b=t;}",
+        "#define jh(a,b) a=b;b=a;",
+        "#define jh(a,b,t) t=a;a=b;b=t;"
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 254,
+      "type": "choice",
+      "question": "已知宏定义#define p(x,y,z) x=y*z;则宏替换p(a,x+5,y-3.1)应为（ ）。",
+      "options": [
+        "a=x+5*y-3.1;",
+        "a=(x+5)*(y-3.1);",
+        "a=x+5*y-3.1",
+        "a=(x+5)*(y-3.1)"
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 255,
+      "type": "choice",
+      "question": "C语言中的预定义宏__DATE__指定程序编译的日期格式为（ ）。",
+      "options": [
+        "Mmm dd yyyy",
+        "yyyy Mmm dd",
+        "yyyy-Mmm-dd",
+        "dd Mmm yyyy"
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 256,
+      "type": "choice",
+      "question": "在\"文件包含\"预处理命令形式中，当#include后面的文件名用\" \"（双引号）括起时，寻找被包含文件的方式是（ ）。",
+      "options": [
+        "直接按系统设定的标准方式搜索目录",
+        "先在源程序所在目录中搜索，再按系统设定的标准方式搜索",
+        "仅仅搜索源程序所在目录",
+        "仅仅搜索当前目录"
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 257,
+      "type": "choice",
+      "question": "设 int a=1234; 执行语句 printf(\"%2d\",a); 后的输出结果是（ ）。",
+      "options": [
+        "12",
+        "34",
+        "1234",
+        "出错"
+      ],
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 258,
+      "type": "choice",
+      "question": "若有定义:float w; int a,b;则合法的switch语句是（ ）。",
+      "options": [
+        "switch (w) { case 1.0:printf(\"*\\n\"); case 2.0:printf(\"**\\n\"); }",
+        "switch (a); { case 1:printf(\"*\\n\"); case 2:printf(\"**\\n\"); }",
+        "switch (b) { case 1:printf(\"*\\n\"); default:printf(\"\\n\"); case 1+2:printf(\"**\\n\"); }",
+        "switch (a+b); { case 1:printf(\"*\\n\"); case 2:printf(\"**\\n\"); default:printf(\"\\n\"); }"
+      ],
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 259,
+      "type": "choice",
+      "question": "下面程序段中，（ ）与其他三个程序段的作用不同。",
+      "options": [
+        "k=1; while (1) { s += k; k = k + 1; if (k > 100) break; } printf(\"%d\", s);",
+        "k=1; Repeat: s += k; if (++k <= 100) goto Repeat; printf(\"%d\", s);",
+        "int k, s = 0; for (k = 1; k <= 100; s += ++k); printf(\"%d\", s);",
+        "k=1; do s += k; while (++k <= 100); printf(\"%d\", s);"
+      ],
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 260,
+      "type": "choice",
+      "question": "以下是死循环的程序段是（ ）。",
+      "options": [
+        "for (i=1;;) { if (i++%2==0) continue ; if (i++%3==0) break ; }",
+        "for (i=1;;) if (++i <10) continue ;",
+        "i=32767; do { if (i <0) break ; } while (++i) ;",
+        "i=1 ; while (i--);"
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 261,
+      "type": "choice",
+      "question": "以下叙述中错误的是（ ）。",
+      "options": [
+        "C语句必须以分号结束",
+        "空语句出现在选择结构或循环结构中可能会影响程序运行",
+        "复合语句在语法上被看作一条语句",
+        "赋值表达式末尾加分号就构成赋值语句"
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 262,
+      "type": "choice",
+      "question": "以下叙述中正确的是（ ）。",
+      "options": [
+        "调用printf函数时，必须要有输出项",
+        "使用putchar函数时，必须在此之前包含头文件stdio.h",
+        "在C语言中，整数可以以多种进制例如十二进制、八进制或十六进制的形式输出",
+        "调用getchar函数读取字符时，可以从键盘上输入字符所对应的ASCII码值"
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 263,
+      "type": "choice",
+      "question": "有以下程序段：",
+      "options": [
+        "变量c1被赋予字符a，c2被赋予回车符",
+        "程序将等待用户输入第2个字符",
+        "变量c1被赋予字符a，c2中仍是原有字符'2'",
+        "变量c1被赋予字符a，c2中将无确定值"
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 264,
+      "type": "choice",
+      "question": "已知如下定义和输入语句，若要求a1,a2,c1,c2的值分别为10,20,A和B，当从第一列开始输入数据时，正确的数据输入方式是（ ）。",
+      "options": [
+        "1020AB↙",
+        "10 20↙ AB↙",
+        "10 20 AB↙",
+        "10 20AB↙"
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 265,
+      "type": "choice",
+      "question": "有输入语句：scanf(\"a=%d,b=%d,c=%d\",&a,&b,&c);为使变量a的值为1，b的值为3,c的值为2,正确的数据输入方式是（ ）。",
+      "options": [
+        "132↙",
+        "1,3,2↙",
+        "a=1 b=3 c=2↙",
+        "a=1,b=3,c=2↙"
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 266,
+      "type": "choice",
+      "question": "若定义x为double型变量，则能正确输入x值的语句是（ ）。",
+      "options": [
+        "scanf(\"%f\",x);",
+        "scanf(\"%f\",&x);",
+        "scanf(\"%lf\",&x);",
+        "scanf(\"%5.1f\",&x);"
+      ],
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 267,
+      "type": "choice",
+      "question": "若定义了short a=32768;执行语句printf(\"a=%d\",a);后的输出结果是（ ）。",
+      "options": [
+        "a=-32768",
+        "a=-1",
+        "a=32768",
+        "数据类型不一致，出错"
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 268,
+      "type": "choice",
+      "question": "在Visual C++ 6.0中，执行语句printf(\"%x\",-1);后的输出结果是（ ）。",
+      "options": [
+        "-1",
+        "1",
+        "-ffffffff",
+        "ffffffff"
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 269,
+      "type": "choice",
+      "question": "设 int a=7,b=8;，执行语句 printf(\"%d,%d\",(a+b,a),(b,a+b)); 后的输出结果是（ ）。",
+      "options": [
+        "出错",
+        "8,15",
+        "15,7",
+        "7,15"
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 270,
+      "type": "choice",
+      "question": "执行语句printf(\"a\\bre'hi'y\\bou\");后的输出结果是（ ）。",
+      "options": [
+        "abre'hi'ybou",
+        "a\\bre'hi'y\\bou",
+        "re'hi'you",
+        "abre'hi'y\\bou"
+      ],
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 271,
+      "type": "choice",
+      "question": "下面程序段运行时从键盘上输入：12345678↙，其输出结果是（ ）。",
+      "options": [
+        "46",
+        "579",
+        "5690",
+        "出错"
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 272,
+      "type": "choice",
+      "question": "C语言对嵌套if语句的规定是else总是与（ ）配对。",
+      "options": [
+        "之前最近的尚未配对的if",
+        "第一个if",
+        "缩进位置相同的if",
+        "最前面的if"
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 273,
+      "type": "choice",
+      "question": "\"if(表达式) \"中的\"表达式\"（ ）。",
+      "options": [
+        "只能是逻辑表达式",
+        "只能是关系表达式",
+        "只能是算术表达式",
+        "以上三种都可以"
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 274,
+      "type": "choice",
+      "question": "对于下面程序，（ ）是正确的判断。",
+      "options": [
+        "有语法错误，不能通过编译",
+        "若输入3和4，则输出4和5",
+        "若输入4和3，则输出3和4",
+        "若输入4和3，则输出4和5"
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 275,
+      "type": "choice",
+      "question": "对于下面程序段，（ ）是正确的判断。",
+      "options": [
+        "有语法错误，不能通过编译",
+        "输出：****",
+        "可以编译，但不能通过连接，所以不能运行",
+        "输出：###"
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 276,
+      "type": "choice",
+      "question": "若a=1,b=3,c=5,d=4，则执行下面程序段后x的值是（ ）。",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 277,
+      "type": "choice",
+      "question": "与y=(x>0 ? 1: x<0 ? -1:0);的功能相同的if语句是（ ）。",
+      "options": [
+        "y=0; if (x>=0) if (x>0) y=1; else y=-1;",
+        "if (x) if (x>0) y=1; else if (x <0) y=-1; else y=0;",
+        "y=-1; if (x) if (x>0) y=1; else if (x==0) y=0; else y=-1;",
+        "if (x>0) y=1; else if (x <0) y=-1; else y=0;"
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 278,
+      "type": "choice",
+      "question": "下面程序段表示以下（ ）式子。",
+      "options": [
+        "选项1的图片描述",
+        "选项2的图片描述",
+        "选项3的图片描述",
+        "选项4的图片描述"
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 279,
+      "type": "choice",
+      "question": "若int i=10;执行下面程序段后，变量i的值是（ ）。",
+      "options": [
+        "10",
+        "11",
+        "12",
+        "13"
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 280,
+      "type": "choice",
+      "question": "若int i=1;执行下面程序段后，变量i的值是（ ）。",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 281,
+      "type": "choice",
+      "question": "无条件转移语句的一般形式是：goto语句标号；其中的语句标号可以是（ ）。",
+      "options": [
+        "整型数",
+        "标识符",
+        "保留字",
+        "实型数"
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 282,
+      "type": "choice",
+      "question": "有以下程序段：",
+      "options": [
+        "while循环执行10次",
+        "循环是无限循环",
+        "循环体语句一次也不执行",
+        "循环体语句执行一次"
+      ],
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 283,
+      "type": "choice",
+      "question": "下面程序的功能是从键盘输入一组字符，从中统计大写字母和小写字母的个数，选择（ ）填入到【 】中。",
+      "options": [
+        "c=getchar()",
+        "getchar()",
+        "c==getchar()",
+        "scanf(\"%c\",&c)"
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 284,
+      "type": "choice",
+      "question": "语句while (!E){...}; 中的表达式!E等价于（ ）。",
+      "options": [
+        "E==0",
+        "E!=1",
+        "E!=0",
+        "E==1"
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 285,
+      "type": "choice",
+      "question": "下面程序段运行时从键盘上输入：2473↙，其输出结果是（ ）。",
+      "options": [
+        "668977",
+        "668966",
+        "66778777",
+        "6688766"
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 286,
+      "type": "choice",
+      "question": "下面程序段中while循环的循环次数是（ ）。",
+      "options": [
+        "1",
+        "10",
+        "6",
+        "死循环，不能确定次数"
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 287,
+      "type": "choice",
+      "question": "以下程序段（ ）。",
+      "options": [
+        "是死循环",
+        "循环执行2次",
+        "循环执行1次",
+        "有语法错误"
+      ],
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 288,
+      "type": "choice",
+      "question": "以下叙述正确的是（ ）。",
+      "options": [
+        "do-while语句构成的循环不能用其它语句构成的循环来代替",
+        "do-while语句构成的循环只能用break语句退出",
+        "用do-while语句构成的循环,在while后的表达式为非零时结束循环",
+        "用do-while语句构成的循环,在while后的表达式为零时结束循环"
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 289,
+      "type": "choice",
+      "question": "有以下程序段：",
+      "options": [
+        "p的值不等于12345并且n的值小于3",
+        "p的值等于12345并且n的值大于等于3",
+        "p的值不等于12345或者n的值小于3",
+        "p的值等于12345或者n的值大于等于3"
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 290,
+      "type": "choice",
+      "question": "下面for循环语句（ ）。",
+      "options": [
+        "判断循环结束的条件非法",
+        "是无限循环",
+        "只循环一次",
+        "一次也不循环"
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 291,
+      "type": "choice",
+      "question": "下面程序段的循环次数是（ ）。",
+      "options": [
+        "无限次",
+        "0次",
+        "1次",
+        "2次"
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 292,
+      "type": "choice",
+      "question": "若有以下程序段，其中s、a、b、c均定义为整型变量,且a、c均已赋值（c大于0）",
+      "options": [
+        "s=a+b;",
+        "s=a+c;",
+        "s=s+c;",
+        "s=b+c;"
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 293,
+      "type": "choice",
+      "question": "若变量已正确定义，不能完成5!的程序段是（ ）。",
+      "options": [
+        "for(i=1,p=1;i<=5;i++) p*=i;",
+        "for(i=1;i<=5;i++){ p=1; p*=i;}",
+        "i=1;p=1;while(i<=5){p*=i; i++;}",
+        "i=1;p=1;do{p*=i; i++; }while(i<=5);"
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 294,
+      "type": "choice",
+      "question": "以下不是死循环的程序段是（ ）。",
+      "options": [
+        "int i=100; while (1) { i=i%100+1 ; if (i>100) break ; }",
+        "for ( ; ; ) ;",
+        "int k=0; do { ++k ; } while (k>=0);",
+        "int s=36; while (s) ; --s ;"
+      ],
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 295,
+      "type": "choice",
+      "question": "以下不正确的数组定义是( )。",
+      "options": [
+        "double x[5]={2.0,4.0,6.0,8.0,10.0};",
+        "int y[5]={0,1,3,5,7,9} ;",
+        "char c1[]={'1','2','3','4','5'} ;",
+        "char c2[]={'\\x10','\\xa','\\x8'};"
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 296,
+      "type": "choice",
+      "question": "以下不能对二维数组a进行初始化的是( )。",
+      "options": [
+        "int a[2][3]={0};",
+        "int a[][3]={{1,2},{0}};",
+        "int a[2][3]={{1,2},{3,4},{5,6}};",
+        "int a[][3]={1,2,3,4,5,6};"
+      ],
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 297,
+      "type": "choice",
+      "question": "以下叙述中正确的是（ ）。",
+      "options": [
+        "两个字符串所包含的字符个数相同时，才能比较字符串",
+        "字符个数多的字符串比字符个数少的字符串大",
+        "字符串\"STOP \"与\"STOP\"相等",
+        "字符串\"That\"小于字符串\"The\""
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 298,
+      "type": "choice",
+      "question": "设char x[]=\"12345\",y[]={'1','2','3','4','5','\\0'};以下叙述中正确的是（ ）。",
+      "options": [
+        "x数组的长度等于y数组的长度",
+        "x数组的长度大于y数组的长度",
+        "x数组的长度少于y数组的长度",
+        "x数组与y数组的存储区域相同"
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 299,
+      "type": "choice",
+      "question": "在C语言中引用数组元素时，下面关于数组下标数据类型的说法错误的是（ ）。",
+      "options": [
+        "整型常量",
+        "整型表达式",
+        "整型常量或整型表达式",
+        "任何类型的表达式"
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 300,
+      "type": "choice",
+      "question": "以下能正确定义一维数组a的选项是（ ）。",
+      "options": [
+        "int a[5]={0,1,2,3,4,5};",
+        "char a[]={0,1,2,3,4,5};",
+        "char a={'A','B','C'};",
+        "int a[5]=\"0123\""
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 301,
+      "type": "choice",
+      "question": "以下能正确定义一维数组a的选项是（ ）。",
+      "options": [
+        "int a(10);",
+        "int n=10,a(n);",
+        "int n; int a[n];",
+        "#define SIZE 10 int a[SIZE];"
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 302,
+      "type": "choice",
+      "question": "若有定义：int a[10];则正确引用数组a元素的是（ ）。",
+      "options": [
+        "a[10]",
+        "a[3]",
+        "a(5)",
+        "a[-10]"
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 303,
+      "type": "choice",
+      "question": "以下叙述中错误的是（ ）。",
+      "options": [
+        "对于double类型数组，不可以直接用数组名对数组进行整体输入或输出",
+        "数组名代表的是数组所占存储区的首地址，其值不可改变",
+        "当程序执行中，数组元素的下标超出所定义的下标范围时，系统会自动给出'下标越界'的错误信息并终止程序",
+        "可以通过赋初值的方式确定数组元素的个数"
+      ],
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 304,
+      "type": "choice",
+      "question": "以下正确的二维数组定义是（ ）。",
+      "options": [
+        "int a[][]= {1,2,3,4,5,6};",
+        "int a[2][]={1,2,3,4,5,6};",
+        "int a[][3]={1,2,3,4,5,6};",
+        "int a[2,3]={1,2,3,4,5,6};"
+      ],
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 305,
+      "type": "choice",
+      "question": "以下对二维数组a进行初始化正确的是（ ）。",
+      "options": [
+        "int a[2][]={{1,0,1},{5,2,3}};",
+        "int a[][3]={{1,2,3},{4,5,6}};",
+        "int a[2][4]={{1,2,3},{4,5},{6}};",
+        "int a[][2]={{1,0,1},{},{1,1}};"
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 306,
+      "type": "choice",
+      "question": "若有定义：int a[3][4];则正确引用数组a元素的是（ ）。",
+      "options": [
+        "a[2][4]",
+        "a[3][3]",
+        "a[0][0]",
+        "a[3][4]"
+      ],
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 307,
+      "type": "choice",
+      "question": "若定义了int b[][3]={1,2,3,4,5,6,7};则b数组第一维的长度是（ ）。",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "无确定值"
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 308,
+      "type": "choice",
+      "question": "若有定义：int a[3][4]={0};以下叙述中正确的是（ ）。",
+      "options": [
+        "只有元素a[0][0]可得到初值0",
+        "此说明语句不正确",
+        "数组a中各元素都可得到初值，但其值不一定为0",
+        "数组a中每个元素均可得到初值0"
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 309,
+      "type": "choice",
+      "question": "若有定义：int a[][4]={0,0};以下叙述中错误的是（ ）。",
+      "options": [
+        "数组a的每个元素都可得到初值0",
+        "二维数组a的第一维大小为1",
+        "因为初值个数除以a中第二维大小的值的商为0，故数组a的行数为1",
+        "只有元素a[0][0]和a[0][1]可得到初值0，其余元素均得不到初值0"
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 310,
+      "type": "choice",
+      "question": "若二维数组a有m列，假设 a[0][0]位于数组的第0个位置上，则计算元素a[i][j]在数组中相对位置的公式为（ ）。",
+      "options": [
+        "i*m+j",
+        "j*m+i",
+        "i*m+j-1",
+        "i*m+j+1"
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 311,
+      "type": "choice",
+      "question": "下面是对字符数组s进行初始化，其中不正确的是（ ）。",
+      "options": [
+        "char s[5]={\"abc\"};",
+        "char s[5]={'a','b','c'};",
+        "char s[5]=\"\";",
+        "char s[5]=\"abcde\";"
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 312,
+      "type": "choice",
+      "question": "字符数组s不能作为字符串使用的是（ ）。",
+      "options": [
+        "char s[]=\"happy\";",
+        "char s[6]={'h','a','p','p','y','\\0'};",
+        "char s[]={\"happy\"};",
+        "char s[5]={'h','a','p','p','y'};"
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 313,
+      "type": "choice",
+      "question": "下面有关字符数组的描述中错误的是（ ）。",
+      "options": [
+        "字符数组可以存放字符串",
+        "字符串可以整体输入、输出",
+        "可以在赋值语句中通过赋值运算对字符数组整体赋值",
+        "不可以用关系运算符对字符数组中的字符串进行比较"
+      ],
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 314,
+      "type": "choice",
+      "question": "有两个字符数组a、b，以下哪个选项是正确的输入语句，用于从标准输入读取两个字符串并分别存储到a和b中？",
+      "options": [
+        "gets(a,b);",
+        "scanf(\"%s%s\",a,b);",
+        "scanf(\"%s%s\",&a,&b);",
+        "gets(\"a\");gets(\"b\");"
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 315,
+      "type": "choice",
+      "question": "判断字符串a是否大于b，应当使用（ ）。",
+      "options": [
+        "if (a>b)",
+        "if (strcmp(a,b))",
+        "if (strcmp(b,a)>0)",
+        "if (strcmp(a,b)>0)"
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 316,
+      "type": "choice",
+      "question": "表达式strcmp(\"3.14\",\"3.278\")的值是（ ）。",
+      "options": [
+        "非零整数",
+        "浮点数",
+        "0",
+        "字符"
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 317,
+      "type": "choice",
+      "question": "有以下程序：",
+      "options": [
+        "在给p和q数组置初值时，系统会自动添加字符串结束符，故输出的长度都为3",
+        "由于p数组中没有字符串结束符，长度不能确定；但q数组中字符串长度为3",
+        "由于q数组中没有字符串结束符，长度不能确定；但p数组中字符串长度为3",
+        "由于p和q数组中都没有字符串结束符，故长度都不能确定"
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 318,
+      "type": "choice",
+      "question": "下面程序运行时从键盘输入：123 456 789↙，其输出结果是（ ）。",
+      "options": [
+        "123,456,789",
+        "1,456,789",
+        "1,23,456,789",
+        "1,23,456"
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 319,
+      "type": "choice",
+      "question": "下面程序运行时从键盘上输入：ABC↙，其输出结果是（ ）。",
+      "options": [
+        "ABC6789",
+        "ABC67",
+        "12345ABC6",
+        "ABC456789"
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 320,
+      "type": "choice",
+      "question": "若用数组名作为函数调用的实参，传递给形参的是（ ）。",
+      "options": [
+        "数组的首地址",
+        "数组中第一个元素的值",
+        "数组中的全部元素的值",
+        "数组元素的个数"
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 321,
+      "type": "choice",
+      "question": "设主调函数为如下程序段，则函数f中对形参数组定义错误的是（ ）。",
+      "options": [
+        "f(int array[3][4])",
+        "f(int array[][4])",
+        "f(int array[3][])",
+        "f(int array[4][4])"
+      ],
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 322,
+      "type": "choice",
+      "question": "设函数fun的定义形式为：void fun(char ch[], float x) { ...... }，则以下对函数fun的调用语句中，正确的是（ ）。",
+      "options": [
+        "fun(\"abc\",3.0);",
+        "t=fun('D',16.5);",
+        "fun('65',2.8);",
+        "fun(32,32);"
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 323,
+      "type": "choice",
+      "question": "下列关于算法的叙述，错误的是（ ）。",
+      "options": [
+        "算法是为解决一个特定的问题而采取的特定的有限的步骤",
+        "算法是用于求解某个特定问题的一些指令的集合",
+        "算法是从计算机的操作角度对解题过程的抽象，是程序的核心",
+        "算法是从如何组织处理操作对象的角度进行抽象"
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 324,
+      "type": "choice",
+      "question": "以下叙述中正确的是（ ）。",
+      "options": [
+        "用C程序实现的算法必须要有输入和输出操作",
+        "用C程序实现的算法可以没有输出但必须要输入",
+        "用C程序实现的算法可以没有输入但必须要有输出",
+        "用C程序实现的算法可以既没有输入也没有输出"
+      ],
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 325,
+      "type": "choice",
+      "question": "下面说法错误的是（ ）。",
+      "options": [
+        "(1)",
+        "(1)(2)",
+        "(1)(4)",
+        "(3)"
+      ],
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 326,
+      "type": "choice",
+      "question": "下述几种排序方法中，要求内存最大的是（ ）",
+      "options": [
+        "插入排序",
+        "快速排序",
+        "归并排序",
+        "选择排序"
+      ],
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 327,
+      "type": "choice",
+      "question": "算法是一种（ ）。",
+      "options": [
+        "加工方法",
+        "解题方案的准确而完整的描述",
+        "排序方法",
+        "查询方法"
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 328,
+      "type": "choice",
+      "question": "以下叙述中错误的是（ ）。",
+      "options": [
+        "算法正确的程序最终一定会结束",
+        "算法正确的程序可以有零个输出",
+        "算法正确的程序可以有零个输入",
+        "算法正确的程序对于相同的输入一定有相同的结果"
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 329,
+      "type": "choice",
+      "question": "对于算法的每一步，指令必须是可执行的。算法的（ ）要求算法在有限步骤之后能够达到预期的目的。",
+      "options": [
+        "可行性",
+        "有穷性",
+        "正确性",
+        "确定性"
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 330,
+      "type": "choice",
+      "question": "结构化程序由三种基本结构组成，三种基本结构组成的算法（ ）。",
+      "options": [
+        "可以完成任何复杂的任务",
+        "只能完成部分复杂的任务",
+        "只能完成符合结构化的任务",
+        "只能完成一些简单的任务"
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 331,
+      "type": "choice",
+      "question": "算法分析的目的是（ ）。",
+      "options": [
+        "找出数据结构的合理性",
+        "找出算法中输入和输出之间的关系",
+        "分析算法的易懂性和可靠性",
+        "分析算法的效率以求改进"
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 332,
+      "type": "choice",
+      "question": "算法分析的两个主要方面是：（ ）。",
+      "options": [
+        "空间复杂性和时间复杂性",
+        "正确性和简明性",
+        "可读性和文档性",
+        "数据复杂性和程序复杂性"
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 333,
+      "type": "choice",
+      "question": "算法的空间复杂度是指（ ）。",
+      "options": [
+        "算法程序的长度",
+        "算法程序中的指令条数",
+        "算法程序所占的存储空间",
+        "算法执行过程中所需要的存储空间"
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 334,
+      "type": "choice",
+      "question": "下列叙述中正确的是（ ）。",
+      "options": [
+        "一个算法的空间复杂度大，则其时间复杂度也必定大",
+        "一个算法的空间复杂度大，则其时间复杂度必定小",
+        "一个算法的时间复杂度大，则其空间复杂度必定小",
+        "上述三种说法都不对"
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 335,
+      "type": "choice",
+      "question": "下列叙述中正确的是（ ）。",
+      "options": [
+        "算法的执行效率与数据的存储结构无关",
+        "算法的空间复杂度是指算法程序中指令（或语句）的条数",
+        "算法的有穷性是指算法必须能在执行有限个步骤之后终止",
+        "以上三种描述都不对"
+      ],
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 336,
+      "type": "choice",
+      "question": "下列程序段的时间复杂度为（ ）。",
+      "options": [
+        "O(n)",
+        "O(n1/2)",
+        "O(1)",
+        "O(n2)"
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 337,
+      "type": "choice",
+      "question": "折半查找的时间复杂性为（ ）。",
+      "options": [
+        "O(n2)",
+        "O(n)",
+        "O(nlogn )",
+        "O(logn )"
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 338,
+      "type": "choice",
+      "question": "用二分查找法对具有n个结点的线性表查找一个结点所需的平均比较次数为（ ）。",
+      "options": [
+        "O(n2)",
+        "O (nlogn )",
+        "O(n)",
+        "O(logn )"
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 339,
+      "type": "choice",
+      "question": "在对n个元素进行冒泡排序的过程中，最好情况下的时间复杂度为（ ）。",
+      "options": [
+        "O(n2)",
+        "O(n)",
+        "O(nlogn)",
+        "O(1)"
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 340,
+      "type": "choice",
+      "question": "在下面的排序方法中，辅助空间为O(n)的是（ ）。",
+      "options": [
+        "希尔排序",
+        "堆排序",
+        "选择排序",
+        "归并排序"
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 341,
+      "type": "choice",
+      "question": "下列排序算法中，占用辅助空间最多的是（ ）",
+      "options": [
+        "归并排序",
+        "快速排序",
+        "希尔排序",
+        "堆排序"
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 342,
+      "type": "choice",
+      "question": "直接插入排序在最好情况下的时间复杂度为（ ）",
+      "options": [
+        "O(logn)",
+        "O(n)",
+        "O(n*logn)",
+        "O(n2)"
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 343,
+      "type": "choice",
+      "question": "对有n个记录的表作快速排序，在最坏情况下，算法的时间复杂度是（ ）",
+      "options": [
+        "O(n³)",
+        "O(n)",
+        "O(nlog₂n)",
+        "O(n²)"
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 344,
+      "type": "choice",
+      "question": "在对n个元素进行冒泡排序的过程中，最坏情况下的时间复杂度为（ ）。",
+      "options": [
+        "O(n²)",
+        "O(n)",
+        "O(nlog₂n)",
+        "O(1)"
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 345,
+      "type": "choice",
+      "question": "以下叙述中正确的是（ ）。",
+      "options": [
+        "函数的定义可以嵌套，但函数的调用不可以嵌套",
+        "函数的定义不可以嵌套，但函数的调用可以嵌套",
+        "函数的定义和函数的调用均不可以嵌套",
+        "函数的定义和函数的调用均可以嵌套"
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 346,
+      "type": "choice",
+      "question": "以下叙述中正确的是（ ）。",
+      "options": [
+        "C语言编译时不检查语法",
+        "C语言不区分过程和函数，统一使用函数",
+        "C语言的函数可以嵌套定义",
+        "C语言所有函数都是外部函数"
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 347,
+      "type": "choice",
+      "question": "以下叙述中错误的是（ ）。",
+      "options": [
+        "在不同函数中可以使用相同名字的变量",
+        "形式参数只在本函数范围内有定义",
+        "在函数内的复合语句中定义的变量在本复合语句内有定义",
+        "全局变量在函数内有同名变量定义时，在该函数范围内没有定义"
+      ],
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 348,
+      "type": "choice",
+      "question": "以下叙述中错误的是（ ）。",
+      "options": [
+        "全局变量、静态变量的初值是在编译时指定的",
+        "静态变量如果没有指定初值，则其初值是0",
+        "局部变量如果没有指定初值，则其初值不确定",
+        "函数中的静态变量在函数每次调用时，都会重新设置初值"
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 349,
+      "type": "choice",
+      "question": "以下函数定义正确的是（ ）。",
+      "options": [
+        "必须有形式参数",
+        "必须有返回类型说明",
+        "必须有返回语句",
+        "必须包含函数体"
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 350,
+      "type": "choice",
+      "question": "以下关于函数的叙述中正确的是（ ）。",
+      "options": [
+        "每个函数都可以被其它函数调用（包括main函数）",
+        "每个函数都可以被单独编译",
+        "每个函数都可以单独运行",
+        "在一个函数内部可以定义另一个函数"
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 351,
+      "type": "choice",
+      "question": "以下函数定义正确的是（ ）。",
+      "options": [
+        "double f(int x,int y) { z=x+y; return z; }",
+        "double f(int x,y) { double z=x+y; return z; }",
+        "double f(x, y) { int x, y; double z; z = x + y; return z; }",
+        "double f(int x,int y) { double z; z = x + y; return z; }"
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 352,
+      "type": "choice",
+      "question": "若调用一个函数int f()，且此函数中没有return语句，则正确的说法是（ ）。",
+      "options": [
+        "该函数没有返回值",
+        "该函数返回一个系统默认值",
+        "该函数返回一个确定的值",
+        "该函数的行为是未定义的"
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 353,
+      "type": "choice",
+      "question": "若定义函数：",
+      "options": [
+        "void",
+        "int",
+        "float",
+        "不确定"
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 354,
+      "type": "choice",
+      "question": "C语言规定，函数返回值的类型是由（ ）决定的。",
+      "options": [
+        "return语句中的表达式类型",
+        "调用该函数时的主调函数",
+        "调用该函数时由系统临时",
+        "在定义函数时所指定的函数类型"
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 355,
+      "type": "choice",
+      "question": "对于函数返回类型，不正确的说法是（ ）。",
+      "options": [
+        "可以是int类型",
+        "可以是数组类型",
+        "可以是char类型",
+        "可以是void类型"
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 356,
+      "type": "choice",
+      "question": "若已定义的函数有返回值，则以下关于该函数调用的叙述中错误的是（ ）。",
+      "options": [
+        "函数调用可以作为独立的语句存在",
+        "函数调用可以作为另一个函数的实参",
+        "函数调用可以出现在表达式中",
+        "函数调用可以作为另一个函数的形参"
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 357,
+      "type": "choice",
+      "question": "基本类型变量做实参时，它和对应的形参之间的数据传递方式是（ ）。",
+      "options": [
+        "值传递",
+        "地址传递",
+        "由实参传给形参，再由形参传给实参",
+        "由函数定义指定传递方式"
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 358,
+      "type": "choice",
+      "question": "以下叙述中错误的是（ ）。",
+      "options": [
+        "实参可以是常量、变量或表达式",
+        "形参可以是常量、变量或表达式",
+        "实参可以为任意类型",
+        "如果形参与实参的类型不一致，以形参类型为准"
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 359,
+      "type": "choice",
+      "question": "以下函数调用语句中，含有的实参个数是（ ）。",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 360,
+      "type": "choice",
+      "question": "在函数调用时，以下叙述中正确的是（ ）。",
+      "options": [
+        "函数调用后必须带回返回值",
+        "实际参数和形式参数可以同名",
+        "函数间的数据传递不可以使用全局变量",
+        "主调函数和被调函数总是在同一个文件里"
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 361,
+      "type": "choice",
+      "question": "设函数f的定义形式为：",
+      "options": [
+        "f(\"abc\",3.0);",
+        "t=f('D',16.5);",
+        "f('65',2.8);",
+        "f(32,32);"
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 362,
+      "type": "choice",
+      "question": "若程序中定义了以下函数：",
+      "options": [
+        "double f(double a,B);",
+        "double f(double,double);",
+        "double f(double b,double A);",
+        "double f(double x,double y);"
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 363,
+      "type": "choice",
+      "question": "若各选项中所用变量已正确定义，函数fun中通过return语句返回一个函数值，以下选项中错误的程序是（ ）。",
+      "options": [
+        "int main() {...... x=fun(2,10); ......} float fun(int a,int b){......}",
+        "float fun(int a,int b){......} int main() {...... x=fun(i,j); ......}",
+        "float fun(int,int); int main() {...... x=fun(2,10); ......} float fun(int a,int b){......}",
+        "int main() {float fun(int i,int j); ...... x=fun(i,j); ......} float fun(int a,int b){......}"
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 364,
+      "type": "choice",
+      "question": "关于函数原型声明，以下叙述中错误的是（ ）。",
+      "options": [
+        "如果函数定义出现在函数调用之前，可以不必加函数原型声明",
+        "如果在所有函数定义之前，在函数外部已做了声明，则各个主调函数不必再做函数原型声明",
+        "函数在调用之前，一定要给出函数原型或函数定义，保证编译系统进行调用检查",
+        "标准库函数不需要函数原型声明"
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 365,
+      "type": "choice",
+      "question": "有以下程序：",
+      "options": [
+        "若只在主函数中对函数f进行说明，则只能主函数中正确调用函数f",
+        "若在主函数前对函数f进行说明，则在主函数和其它的其他函数中都可以正确调用函数f",
+        "对于以上程序，编译时系统会提示出错信息：\"提示对f函数重复说明\"。",
+        "函数f无返回值，所以可用void将其类型定义为无值型"
+      ],
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 366,
+      "type": "choice",
+      "question": "下列哪个类型函数不适合声明为内联函数（ ）。",
+      "options": [
+        "函数体语句较多",
+        "函数体语句较少",
+        "函数执行时间较短",
+        "函数执行时间过长"
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 367,
+      "type": "choice",
+      "question": "在（ ）情况下适宜采用inline定义内联函数。",
+      "options": [
+        "函数体含有循环语句",
+        "函数体含有递归语句",
+        "函数规模较小、语句不多（1~5个）、频繁使用",
+        "函数代码多、不常调用"
+      ],
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 368,
+      "type": "choice",
+      "question": "在函数调用过程中，如果函数A调用了函数 B,函数B又调用了函数A，则（ ）。",
+      "options": [
+        "称为函数的直接递归调用",
+        "称为函数的间接递归调用",
+        "称为函数的循环调用",
+        "C语言中不允许这样的调用"
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 369,
+      "type": "choice",
+      "question": "有以下程序段：",
+      "options": [
+        "5.21",
+        "5",
+        "5.0",
+        "0.0"
+      ],
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 370,
+      "type": "choice",
+      "question": "设存在函数int max(int，int)返回两参数中较大值，若求22，59，70三者中最大值，下列表达式不正确的是（ ）。",
+      "options": [
+        "int m = max(22，max(59，70));",
+        "int m = max(max(22，59)，70);",
+        "int m = max(22，59，70);",
+        "int m = max(59，max(22，70));"
+      ],
+      "answer": "C",
+      "explanation": ""
+    },
+    {
+      "id": 371,
+      "type": "choice",
+      "question": "在某源程序文件中，若全局变量与局部变量同名，则（ ）。",
+      "options": [
+        "视为同一个变量",
+        "变量作用域不确定",
+        "不允许",
+        "允许"
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 372,
+      "type": "choice",
+      "question": "如果在一个函数的复合语句中定义了一个变量，则该变量（ ）。",
+      "options": [
+        "只在该复合语句中有定义",
+        "在该函数中有定义",
+        "在本程序范围内有定义",
+        "为非法定义"
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 373,
+      "type": "choice",
+      "question": "以下叙述中错误的是（ ）。",
+      "options": [
+        "形参的存储单元是动态分配的",
+        "函数中的局部变量都是动态存储",
+        "全局变量都是静态存储",
+        "动态分配变量的存储空间在函数结束调用后就被释放了"
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 374,
+      "type": "choice",
+      "question": "若函数中局部变量的值经函数调用后仍然保留，则该局部变量定义为（ ）。",
+      "options": [
+        "自动变量",
+        "内部变量",
+        "外部变量",
+        "静态变量"
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 375,
+      "type": "choice",
+      "question": "若变量定义时未初始化，则其值不确定的是（ ）。",
+      "options": [
+        "静态全局变量",
+        "局部变量",
+        "静态局部变量",
+        "静态变量"
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 376,
+      "type": "choice",
+      "question": "以下叙述中正确的是（ ）。",
+      "options": [
+        "局部变量说明为static存储类型，其生存期将得到延长，但作用域仍为局部",
+        "全局变量说明为static存储类型，其作用域将被扩大",
+        "任何存储类型的变量在未赋初值时，其值都是不确定的",
+        "形参可以使用的存储类型说明符与局部变量完全相同"
+      ],
+      "answer": "A",
+      "explanation": ""
+    },
+    {
+      "id": 377,
+      "type": "choice",
+      "question": "全局变量的存储类型可以定义为（ ）。",
+      "options": [
+        "auto或static",
+        "extern或register",
+        "auto或extern",
+        "extern或static"
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 378,
+      "type": "choice",
+      "question": "以下只有在使用时才为该类型变量分配内存的存储类型是（ ）。",
+      "options": [
+        "auto和 static",
+        "auto和 register",
+        "register和 static",
+        "extern和 register"
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 379,
+      "type": "choice",
+      "question": "在C语言中，计算xy正确的是（ ）。",
+      "options": [
+        "x^y",
+        "pow(x,y)",
+        "x**y",
+        "pow(y,x)"
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "id": 380,
+      "type": "choice",
+      "question": "【提高题】自动型局部变量分配在（ ）。",
+      "options": [
+        "内存的数据区中",
+        "CPU的通用寄存器中",
+        "内存的程序区中",
+        "内存的堆栈区中"
+      ],
+      "answer": "D",
+      "explanation": ""
+    },
+    {
+      "id": 381,
+      "type": "choice",
+      "question": "如果在一个源文件中定义的函数，只能被本文件中的函数调用，而不能被同一程序其它文件中的函数调用，则说明这个函数为（ ）。",
+      "options": [
+        "私有函数",
+        "内部函数",
+        "外部函数",
+        "库函数"
+      ],
+      "answer": "B",
+      "explanation": ""
+    },
+    {
+      "type": "judge",
+      "question": "C 语言具有简洁明了的特点。",
+      "answer": true,
+      "explanation": "",
+      "id": 382
+    },
+    {
+      "type": "judge",
+      "question": "预处理命令的前面必须加一个“#”号。",
+      "answer": true,
+      "explanation": "",
+      "id": 383
+    },
+    {
+      "type": "judge",
+      "question": "标准格式输入函数scanf()可以从键盘上接收不同数据类型的数据项。",
+      "answer": true,
+      "explanation": "",
+      "id": 384
+    },
+    {
+      "type": "judge",
+      "question": "在if语句的三种形式中，如果要想在满足条件时执行一组(多个)语句，则必须把这一组语句用{}括起来组成一个复合语句。",
+      "answer": true,
+      "explanation": "",
+      "id": 385
+    },
+    {
+      "type": "judge",
+      "question": "continue 不是结束本次循环，而是终止整个循环的执行。",
+      "answer": false,
+      "explanation": "",
+      "id": 386
+    },
+    {
+      "type": "judge",
+      "question": "在对数组全部元素赋初值时，不可以省略行数，但能省略列数",
+      "answer": false,
+      "explanation": "",
+      "id": 387
+    },
+    {
+      "type": "judge",
+      "question": "函数的实参传递到形参有两种方式值传递和地址传递",
+      "answer": true,
+      "explanation": "",
+      "id": 388
+    },
+    {
+      "type": "judge",
+      "question": "直接访问就是直接利用变量的地址进行存取直接访问",
+      "answer": true,
+      "explanation": "",
+      "id": 389
+    },
+    {
+      "type": "judge",
+      "question": "C 语言标准格式输入函数 scanf() 的参数表中要使用变量的地址值。",
+      "answer": true,
+      "explanation": "",
+      "id": 390
+    },
+    {
+      "type": "judge",
+      "question": "浮点型常量的指数表示中 ,e 是可以省略的。",
+      "answer": false,
+      "explanation": "",
+      "id": 391
+    },
+    {
+      "type": "judge",
+      "question": "任何表达式语句都是表达式加分号组成的。",
+      "answer": true,
+      "explanation": "",
+      "id": 392
+    },
+    {
+      "type": "judge",
+      "question": "在switch语句中，每一个的case常量表达式的值可以相同。",
+      "answer": false,
+      "explanation": "",
+      "id": 393
+    },
+    {
+      "type": "judge",
+      "question": "do-while循环的while后的分号可以省略。",
+      "answer": false,
+      "explanation": "",
+      "id": 394
+    },
+    {
+      "type": "judge",
+      "question": "用字符串方式赋值比用字符逐个赋值要多占一个字节， 用于存放字符串结束标志'\\0'。",
+      "answer": true,
+      "explanation": "",
+      "id": 395
+    },
+    {
+      "type": "judge",
+      "question": "C语言函数返回类型的默认定义类型是void",
+      "answer": false,
+      "explanation": "",
+      "id": 396
+    },
+    {
+      "type": "judge",
+      "question": "可以用一个指针变量指向一个函数，然后通过该指针变量调用此函数",
+      "answer": true,
+      "explanation": "",
+      "id": 397
+    },
+    {
+      "type": "judge",
+      "question": "C 语言是一种具有某些低级语言特征的高级语言。",
+      "answer": true,
+      "explanation": "",
+      "id": 398
+    },
+    {
+      "type": "judge",
+      "question": "case语句后如没有break，顺序向下执行。",
+      "answer": true,
+      "explanation": "",
+      "id": 399
+    },
+    {
+      "type": "judge",
+      "question": "do-while循环至少要执行一次循环语句。",
+      "answer": true,
+      "explanation": "",
+      "id": 400
+    },
+    {
+      "type": "judge",
+      "question": "数组名能与其它变量名相同。数组名后是用方括号括起来的常量表达式，不能用圆括号。",
+      "answer": true,
+      "explanation": "",
+      "id": 401
+    },
+    {
+      "type": "judge",
+      "question": "函数形参的存储单元是动态分配的",
+      "answer": true,
+      "explanation": "",
+      "id": 402
+    },
+    {
+      "type": "judge",
+      "question": "表达式语句和表达式没有什么区别。",
+      "answer": false,
+      "explanation": "",
+      "id": 403
+    },
+    {
+      "type": "judge",
+      "question": "条件运算符?和:是一对运算符，不能分开单独使用。",
+      "answer": true,
+      "explanation": "",
+      "id": 404
+    },
+    {
+      "type": "judge",
+      "question": "函数strcmp从头至尾顺序地将其对应字符比较，遇到两个字符不等时，两个字符相减得到一个int型值，两个字符串完全相同时，则返回0。",
+      "answer": true,
+      "explanation": "",
+      "id": 405
+    },
+    {
+      "type": "judge",
+      "question": "函数的实参可以是常量，变量或表达式",
+      "answer": true,
+      "explanation": "",
+      "id": 406
+    },
+    {
+      "type": "judge",
+      "question": "C 语言标准输入操作中 ,gets() 函数一次只可读取一个字符。",
+      "answer": false,
+      "explanation": "",
+      "id": 407
+    },
+    {
+      "type": "judge",
+      "question": "在C语言中，逗号既可以作为运算符，也可以作为分隔符。",
+      "answer": true,
+      "explanation": "",
+      "id": 408
+    },
+    {
+      "type": "judge",
+      "question": "C语言的书写格式不会影响程序的可读性。",
+      "answer": false,
+      "explanation": "",
+      "id": 409
+    },
+    {
+      "type": "judge",
+      "question": "条件表达式不能取代一般if的语句。",
+      "answer": true,
+      "explanation": "",
+      "id": 410
+    },
+    {
+      "type": "judge",
+      "question": "break 则是结束整个循环过程，不再判断执行循环的条件是否成立。",
+      "answer": true,
+      "explanation": "",
+      "id": 411
+    },
+    {
+      "type": "judge",
+      "question": "C语言允许用字符串的方式对数组作初始化赋值。",
+      "answer": true,
+      "explanation": "",
+      "id": 412
+    },
+    {
+      "type": "judge",
+      "question": "如果函数定义出现在函数调用之前，可以不必加函数原型声明",
+      "answer": true,
+      "explanation": "",
+      "id": 413
+    },
+    {
+      "type": "judge",
+      "question": "C 语言程序中可以有多个函数 , 但只能有一个主函数。",
+      "answer": true,
+      "explanation": "",
+      "id": 414
+    },
+    {
+      "type": "judge",
+      "question": "变量的两个值 : 本身值和地址值都是可以改变的。",
+      "answer": false,
+      "explanation": "",
+      "id": 415
+    },
+    {
+      "type": "judge",
+      "question": "if(a=5) 是允许的。",
+      "answer": true,
+      "explanation": "",
+      "id": 416
+    },
+    {
+      "type": "judge",
+      "question": "C语言的三种循环不可以互相嵌套。",
+      "answer": false,
+      "explanation": "",
+      "id": 417
+    },
+    {
+      "type": "judge",
+      "question": "在对数组全部元素赋初值时，可以省略行数，但不能省略列数",
+      "answer": true,
+      "explanation": "",
+      "id": 418
+    },
+    {
+      "type": "judge",
+      "question": "增1减1运算符的前缀运算和后缀运算的表达式值是相同的。",
+      "answer": false,
+      "explanation": "",
+      "id": 419
+    },
+    {
+      "type": "judge",
+      "question": "在C语言中能逐个地使用下标变量，也能一次引用整个数组。",
+      "answer": false,
+      "explanation": "",
+      "id": 420
+    },
+    {
+      "type": "judge",
+      "question": "函数返回值的类型是由在定义函数时所指定的函数类型",
+      "answer": true,
+      "explanation": "",
+      "id": 421
+    },
+    {
+      "type": "judge",
+      "question": "逻辑表达式的值只能为1或0。",
+      "answer": true,
+      "explanation": "",
+      "id": 422
+    },
+    {
+      "type": "judge",
+      "question": "continue 只能用于循环体中。",
+      "answer": true,
+      "explanation": "",
+      "id": 423
+    },
+    {
+      "type": "judge",
+      "question": "凡在函数中未指定存储类别的局部变量，其默认的存储类别为static",
+      "answer": false,
+      "explanation": "",
+      "id": 424
+    },
+    {
+      "type": "judge",
+      "question": "变量被定义后 , 它不仅有一个确定的地址值 , 而且还会有一个确定的本身值。",
+      "answer": false,
+      "explanation": "",
+      "id": 425
+    },
+    {
+      "type": "judge",
+      "question": "C 语言程序实现与其他高级语言一样也要经过编辑、编译连接和运行这样的三步曲。",
+      "answer": true,
+      "explanation": "",
+      "id": 426
+    },
+    {
+      "type": "judge",
+      "question": "变量被定义后 , 它的作用域和寿命就被确定了 , 并且不可改变。 。",
+      "answer": true,
+      "explanation": "",
+      "id": 427
+    },
+    {
+      "type": "judge",
+      "question": "break 可用于循环体中，不可用于switch语句中。]",
+      "answer": false,
+      "explanation": "",
+      "id": 428
+    },
+    {
+      "type": "judge",
+      "question": "使用static k定义的变量属于静态变量",
+      "answer": true,
+      "explanation": "",
+      "id": 429
+    },
+    {
+      "type": "judge",
+      "question": "C 语言是一种非结构化程序设计语言。",
+      "answer": false,
+      "explanation": "",
+      "id": 430
+    },
+    {
+      "type": "judge",
+      "question": "在 C 语言程序中 , 凡是没有出现存储类说明符的变量都是自动类的。",
+      "answer": true,
+      "explanation": "",
+      "id": 431
+    },
+    {
+      "type": "judge",
+      "question": "在switch语句中，多个case可以共用一组执行语句。",
+      "answer": true,
+      "explanation": "",
+      "id": 432
+    },
+    {
+      "type": "judge",
+      "question": "do-while语句先执行循环中的语句,然后再判断表达式是否为真, 如果为真则继续循环；如果为假, 则终止循环。",
+      "answer": true,
+      "explanation": "",
+      "id": 433
+    },
+    {
+      "type": "judge",
+      "question": "下划线是标识符中的合法字符。",
+      "answer": true,
+      "explanation": "",
+      "id": 434
+    },
+    {
+      "type": "judge",
+      "question": "数组元素通常也称为下标变量。必须先定义数组， 才能使用下标变量。",
+      "answer": true,
+      "explanation": "",
+      "id": 435
+    },
+    {
+      "type": "judge",
+      "question": "函数的形参可以是常量，变量或表达式",
+      "answer": false,
+      "explanation": "C语言的函数形参只能是变量名，不能是常量或表达式。而函数的实参可以是常量、变量或表达式",
+      "id": 436
+    },
+    {
+      "type": "judge",
+      "question": "C 语言程序只能有一个文件。",
+      "answer": false,
+      "explanation": "",
+      "id": 437
+    },
+    {
+      "type": "judge",
+      "question": "在同一个作用域中不可定义同名变量 , 在不同的作用域中可以定义同名变量。",
+      "answer": true,
+      "explanation": "",
+      "id": 438
+    },
+    {
+      "type": "judge",
+      "question": "内存中的每个存储单元都有一个惟一的地址",
+      "answer": true,
+      "explanation": "",
+      "id": 439
+    },
+    {
+      "type": "judge",
+      "question": "C 语言的应用比较广泛 , 不仅可用来编写应用软件 , 而且可用来编写系统软件。",
+      "answer": true,
+      "explanation": "",
+      "id": 440
+    },
+    {
+      "type": "judge",
+      "question": "C 语言程序中 , 出现非法字符时会发出错误信息。",
+      "answer": true,
+      "explanation": "",
+      "id": 441
+    },
+    {
+      "type": "judge",
+      "question": "在多层循环中, 一个break语句只向外跳一层。",
+      "answer": true,
+      "explanation": "",
+      "id": 442
+    },
+    {
+      "type": "judge",
+      "question": "局部变量如果没有指定初值，则其初值不确定",
+      "answer": true,
+      "explanation": "",
+      "id": 443
+    },
+    {
+      "type": "judge",
+      "question": "C 语言程序在书写上只能是一条语句写一行。",
+      "answer": false,
+      "explanation": "",
+      "id": 444
+    },
+    {
+      "type": "judge",
+      "question": "寄存器类变量的作用域和寿命与自动类变量的相同。",
+      "answer": true,
+      "explanation": "",
+      "id": 445
+    },
+    {
+      "type": "judge",
+      "question": "在一个函数内部调用另一个函数的调用方式称为嵌套调用",
+      "answer": true,
+      "explanation": "",
+      "id": 446
+    },
+    {
+      "type": "judge",
+      "question": "内存单元的地址与内存单元中的数据是两个完全相同的概念",
+      "answer": false,
+      "explanation": "",
+      "id": 447
+    },
+    {
+      "type": "judge",
+      "question": "C 语言中 , 字符串常量存放在字符数组中要有一个结束符 , 该结束符是0 。",
+      "answer": false,
+      "explanation": "",
+      "id": 448
+    },
+    {
+      "type": "judge",
+      "question": "分号是 C 语言中语句的结束符 , 不可用作分隔符。",
+      "answer": false,
+      "explanation": "",
+      "id": 449
+    },
+    {
+      "type": "judge",
+      "question": "double 型变量在内存中占的字节数比 int 型变量在内存中占的字节数多。",
+      "answer": true,
+      "explanation": "",
+      "id": 450
+    },
+    {
+      "type": "judge",
+      "question": "循环体如包括有一个以上的语句，则必须用{}括起来，组成复合语句。",
+      "answer": true,
+      "explanation": "",
+      "id": 451
+    },
+    {
+      "type": "judge",
+      "question": "C 语言标准输出操作中 ,putchar() 函数可以输出显示一个字符串。",
+      "answer": false,
+      "explanation": "",
+      "id": 452
+    },
+    {
+      "type": "judge",
+      "question": "变量的类型通常指存储类型和数据类型两种。",
+      "answer": true,
+      "explanation": "",
+      "id": 453
+    },
+    {
+      "type": "judge",
+      "question": "局部变量如果没有指定初值，则其初值为0",
+      "answer": false,
+      "explanation": "",
+      "id": 454
+    },
+    {
+      "type": "judge",
+      "question": "C 语言规定 : 定义符号常量时必须用大写字母。",
+      "answer": false,
+      "explanation": "",
+      "id": 455
+    },
+    {
+      "type": "judge",
+      "question": "for循环的三个表达式可以任意省略，while,do-while也是如此。",
+      "answer": false,
+      "explanation": "",
+      "id": 456
+    },
+    {
+      "type": "judge",
+      "question": "C 语言标准格式输出函数 printf() 的参数表是由若干个表达式组成。",
+      "answer": true,
+      "explanation": "",
+      "id": 457
+    },
+    {
+      "type": "judge",
+      "question": "一个变量的数据类型被强制转换后，它将保持被强制转换后的数据类型。",
+      "answer": false,
+      "explanation": "",
+      "id": 458
+    },
+    {
+      "type": "judge",
+      "question": "内部静态类变量的作用域和寿命与自动类变量的相同。",
+      "answer": false,
+      "explanation": "",
+      "id": 459
+    },
+    {
+      "type": "judge",
+      "question": "函数的定义和函数的调用均可以嵌套。",
+      "options": [],
+      "answer": "错误",
+      "explanation": "",
+      "id": 460
+    },
+    {
+      "type": "judge",
+      "question": "函数必须有返回值，否则不能定义成函数。",
+      "options": [],
+      "answer": "错误",
+      "explanation": "",
+      "id": 461
+    },
+    {
+      "type": "judge",
+      "question": "在C语言中，调用函数时，只能把实参的值传递给形参，形参的值不能传递给实参。",
+      "options": [],
+      "answer": "正确",
+      "explanation": "",
+      "id": 462
+    },
+    {
+      "type": "judge",
+      "question": "程序中定义的整型变量的初值都为0。",
+      "options": [],
+      "answer": "错误",
+      "explanation": "",
+      "id": 463
+    },
+    {
+      "type": "judge",
+      "question": "C程序中，有调用关系的所有函数必须放在同一个源程序文件中。",
+      "options": [],
+      "answer": "错误",
+      "explanation": "",
+      "id": 464
+    },
+    {
+      "type": "judge",
+      "question": "宏替换时先求出实参表达式的值，然后代入形参运算值。",
+      "options": [],
+      "answer": "错误",
+      "explanation": "",
+      "id": 465
+    },
+    {
+      "type": "judge",
+      "question": "宏替换不存在类型问题，它的参数也是无类型。",
+      "options": [],
+      "answer": "正确",
+      "explanation": "",
+      "id": 466
+    },
+    {
+      "type": "judge",
+      "question": "在C语言标准库头文件中，包含了许多系统函数的原型声明，因此只要程序中使用了这些函数，则应包含这些头文件，以便编译系统能对这些函数调用进行检查。",
+      "options": [],
+      "answer": "正确",
+      "explanation": "",
+      "id": 467
+    },
+    {
+      "type": "judge",
+      "question": "H头文件只能由编译系统提供。",
+      "options": [],
+      "answer": "错误",
+      "explanation": "",
+      "id": 468
+    },
+    {
+      "type": "judge",
+      "question": "#include命令可以包含一个含有函数定义的C语言源程序文件。",
+      "options": [],
+      "answer": "正确",
+      "explanation": "",
+      "id": 469
+    },
+    {
+      "type": "judge",
+      "question": "用#include包含的头文件的后缀必须是.h。",
+      "options": [],
+      "answer": "错误",
+      "explanation": "",
+      "id": 470
+    },
+    {
+      "type": "judge",
+      "question": "#include \"C:\\USER\\F1.H\" 是正确的包含命令，表示文件F1.H存放在C盘的USER目录下。",
+      "options": [],
+      "answer": "正确",
+      "explanation": "",
+      "id": 471
+    },
+    {
+      "type": "judge",
+      "question": "#include 命令中的文件名是可以包含路径的。",
+      "options": [],
+      "answer": "正确",
+      "explanation": "",
+      "id": 472
+    },
+    {
+      "type": "judge",
+      "question": "可以使用条件编译命令来选择某部分程序是否被编译。",
+      "options": [],
+      "answer": "正确",
+      "explanation": "",
+      "id": 473
+    },
+    {
+      "type": "judge",
+      "question": "在软件开发中，常用条件编译命令来形成程序的调试或正式版本。",
+      "options": [],
+      "answer": "正确",
+      "explanation": "",
+      "id": 474
+    },
+    {
+      "type": "judge",
+      "question": "switch语句的case表达式必须是常量表达式。",
+      "options": [],
+      "answer": "正确",
+      "explanation": "",
+      "id": 475
+    },
+    {
+      "type": "judge",
+      "question": "if语句、switch语句可以嵌套，而且嵌套的层数没有限制。",
+      "options": [],
+      "answer": "正确",
+      "explanation": "",
+      "id": 476
+    },
+    {
+      "type": "judge",
+      "question": "条件表达式可以替代if语句，或者用if语句替代条件表达式。",
+      "options": [],
+      "answer": "错误",
+      "explanation": "",
+      "id": 477
+    },
+    {
+      "type": "judge",
+      "question": "switch语句中各case和default出现先后顺序不影响程序执行结果。",
+      "options": [],
+      "answer": "正确",
+      "explanation": "",
+      "id": 478
+    },
+    {
+      "type": "judge",
+      "question": "在大多数编程语言中（如C/Java），多个case标签可以关联到同一段代码块执行。",
+      "options": [],
+      "answer": "正确",
+      "explanation": "",
+      "id": 479
+    },
+    {
+      "type": "judge",
+      "question": "内层break语句可以终止嵌套的switch，使最外层的switch结束。",
+      "options": [],
+      "answer": "错误",
+      "explanation": "",
+      "id": 480
+    },
+    {
+      "type": "judge",
+      "question": "switch语句的case分支可以使用{}复合语句、多个语句序列。",
+      "options": [],
+      "answer": "正确",
+      "explanation": "",
+      "id": 481
+    },
+    {
+      "type": "judge",
+      "question": "switch语句的表达式和case表达式的类型必须一致，且case表达式必须是常量表达式。",
+      "options": [],
+      "answer": "正确",
+      "explanation": "",
+      "id": 482
+    },
+    {
+      "type": "judge",
+      "question": "语句标号与C语言标识符的语法规定是完全一样的。",
+      "options": [],
+      "answer": "正确",
+      "explanation": "",
+      "id": 483
+    },
+    {
+      "type": "judge",
+      "question": "continue语句只能用于三个循环语句中。",
+      "options": [],
+      "answer": "正确",
+      "explanation": "",
+      "id": 484
+    },
+    {
+      "type": "fill",
+      "question": "一个C源程序中至少应包含一个____ 函数。",
+      "answer": "main",
+      "explanation": "",
+      "id": 485
+    },
+    {
+      "type": "fill",
+      "question": "a是整型变量，则执行表达式a=25/3%3后a的值为。____",
+      "answer": "2",
+      "explanation": "",
+      "id": 486
+    },
+    {
+      "type": "fill",
+      "question": "int m=5,y=2;则表达式y+=y-=m*=y的值为。____",
+      "answer": "-16",
+      "explanation": "",
+      "id": 487
+    },
+    {
+      "type": "fill",
+      "question": "执行下列语句: int a=1, b=2; a=a+b; b=a-b; a=a-b; printf(\"%d , %d \\n\", a,b );的输出结果分别是____",
+      "answer": "2,1",
+      "explanation": "",
+      "id": 488
+    },
+    {
+      "type": "fill",
+      "question": "条件表达式的格式为表达式1？表达式2：表达式3,若表达式2和表达式3的类型不同，此时条件表达式的值的类型为二者中较____的类型",
+      "answer": "高",
+      "explanation": "",
+      "id": 489
+    },
+    {
+      "type": "fill",
+      "question": "C语言中的数组必须先____,然后使用。",
+      "answer": "定义",
+      "explanation": "",
+      "id": 490
+    },
+    {
+      "type": "fill",
+      "question": "如果需要从被调用函数返回一个函数值，被调用函数必须包含____语句。",
+      "answer": "return",
+      "explanation": "",
+      "id": 491
+    },
+    {
+      "type": "fill",
+      "question": "字符串常量”123”在内存中的字节数是 。____",
+      "answer": "4字节",
+      "explanation": "",
+      "id": 492
+    },
+    {
+      "type": "fill",
+      "question": "已有定义 :int x=3 ;则表达式 :x=x+1.78 的值是 。____",
+      "answer": "4",
+      "explanation": "",
+      "id": 493
+    },
+    {
+      "type": "fill",
+      "question": "int a=24; printf(\"%o \", a );输出结果是 。____",
+      "answer": "30",
+      "explanation": "",
+      "id": 494
+    },
+    {
+      "type": "fill",
+      "question": "当a=3,b=2,c=1时，表达式f=a>b>c的值是 。____",
+      "answer": "0",
+      "explanation": "",
+      "id": 495
+    },
+    {
+      "type": "fill",
+      "question": "以下语句char str____={\"China\"}; printf(\"%d\",strlen(str))的输出结果是 。[5]",
+      "answer": "10",
+      "explanation": "",
+      "id": 496
+    },
+    {
+      "type": "fill",
+      "question": "为了便于区别全局变量和局部变量，通常将全局变量的首字母 。____",
+      "answer": "用大写字母表示",
+      "explanation": "",
+      "id": 497
+    },
+    {
+      "type": "fill",
+      "question": "引用C语言标准库函数，一般要用____ 预处理命令将其头文件包含进来。",
+      "answer": "文件包含",
+      "explanation": "",
+      "id": 498
+    },
+    {
+      "type": "fill",
+      "question": "在C语言程序中，符号常量的定义要使用____ 预处理命令。",
+      "answer": "宏定义",
+      "explanation": "",
+      "id": 499
+    },
+    {
+      "type": "fill",
+      "question": "逻辑运算符！是____ 结合性。",
+      "answer": "自右至左",
+      "explanation": "",
+      "id": 500
+    },
+    {
+      "type": "fill",
+      "question": "下面的程序的运行结果是 。____\n#include<stdio.h>\nmain( )\n{int a,s,n,count;\na=2;s=0;n=1;count=1;\nwhile(count<=7)   {n=n*a; s=s+n; ++count;}\nprintf(\"s=%d\",s);\n}",
+      "answer": "s=254",
+      "explanation": "",
+      "id": 501
+    },
+    {
+      "type": "fill",
+      "question": "____  (字符数组名1，字符数组名2)把字符数组2中的字符串连接到字符数组1 中字符串的后面，并删去字符串1后的串标志”\\0”。",
+      "answer": "strcat",
+      "explanation": "",
+      "id": 502
+    },
+    {
+      "type": "fill",
+      "question": "Ｃ语言允许函数值类型缺省定义，此时该函数值隐含的类型是____ 。",
+      "answer": "整形",
+      "explanation": "",
+      "id": 503
+    },
+    {
+      "type": "fill",
+      "question": "数组在内存中占用一段连续的存储空间，它的首地址由 ____表示",
+      "answer": "数组名",
+      "explanation": "",
+      "id": 504
+    },
+    {
+      "type": "fill",
+      "question": "在一个C源程序中，注释部分二侧的分界符为 。____",
+      "answer": "/*和*/",
+      "explanation": "",
+      "id": 505
+    },
+    {
+      "type": "fill",
+      "question": "在C语言程序中，转义字符“\\n”的功能是 ____ 。",
+      "answer": "换行",
+      "explanation": "",
+      "id": 506
+    },
+    {
+      "type": "fill",
+      "question": "当a=5,b=4,c=2时，表达式a>b!=c的值是 。____",
+      "answer": "1",
+      "explanation": "",
+      "id": 507
+    },
+    {
+      "type": "fill",
+      "question": "在C语言程序中，用关键字定义字符型变量。\n27若m是一个三位数，则百位数字为",
+      "answer": "",
+      "explanation": "",
+      "id": 508
+    },
+    {
+      "type": "fill",
+      "question": "执行下列语句：float a; int b; a = b =24.5/5; printf(“%f,%d”, a, b); 输出结果是 ____",
+      "answer": "4.000000,4",
+      "explanation": "",
+      "id": 509
+    },
+    {
+      "type": "fill",
+      "question": "若x和n均是int型变量，且x和n的初值均为5，则计算表达式x+=n++后x的值为，n的值为",
+      "answer": "",
+      "explanation": "",
+      "id": 510
+    },
+    {
+      "type": "fill",
+      "question": "若a=6,b=4,c=2，则表达式!(a-b)+c-1&&b+c/2的值是 。____",
+      "answer": "1",
+      "explanation": "",
+      "id": 511
+    },
+    {
+      "type": "fill",
+      "question": "如果一函数只允许同一程序文件中的函数调用，则应在该函数定义前加上____ 修饰。",
+      "answer": "static",
+      "explanation": "",
+      "id": 512
+    },
+    {
+      "type": "fill",
+      "question": "在C语言中，八进制整型常量以____ 作为前缀。",
+      "answer": "0",
+      "explanation": "",
+      "id": 513
+    },
+    {
+      "type": "fill",
+      "question": "已有定义 :int x=0,y=0;, 则计算表达式 :(x+=2,y=x+3/2,y+5) 后 , 表达式的值是 。____",
+      "answer": "8",
+      "explanation": "",
+      "id": 514
+    },
+    {
+      "type": "fill",
+      "question": "C语言程序是由____ 构成的。",
+      "answer": "函数",
+      "explanation": "",
+      "id": 515
+    },
+    {
+      "type": "fill",
+      "question": "在C语言程序中，用关键字 ____定义单精度实型变量。",
+      "answer": "float",
+      "explanation": "",
+      "id": 516
+    },
+    {
+      "type": "fill",
+      "question": "若m是一个三位数的整数，则十位数字为 ____。",
+      "answer": "m/10-m/100*10或者m/10%10",
+      "explanation": "",
+      "id": 517
+    },
+    {
+      "type": "fill",
+      "question": "int a=24; printf(\"%x \", a );输出结果是 。____",
+      "answer": "18",
+      "explanation": "",
+      "id": 518
+    },
+    {
+      "type": "fill",
+      "question": "设x，y，z均为int型变量，请写出描述“x或y中有一个小于z”的表达式 。\n____",
+      "answer": "x<z||y<z",
+      "explanation": "",
+      "id": 519
+    },
+    {
+      "type": "fill",
+      "question": "形式参数也是____变量。",
+      "answer": "局部",
+      "explanation": "",
+      "id": 520
+    },
+    {
+      "type": "fill",
+      "question": "运算符%、*=、||、==中，优先级最低的是 。____",
+      "answer": "*=",
+      "explanation": "",
+      "id": 521
+    },
+    {
+      "type": "fill",
+      "question": "在C语言中，\"x\"在内存中占____字节。",
+      "answer": "2",
+      "explanation": "",
+      "id": 522
+    },
+    {
+      "type": "fill",
+      "question": "设y为int型变量，请写出描述“y是偶数”的表达式 。____",
+      "answer": "y%2==0",
+      "explanation": "",
+      "id": 523
+    },
+    {
+      "type": "fill",
+      "question": "下面程序段中循环体的执行次数是____。\na=10;\nb=0;\ndo{b+=2;a-=2+b; }while (a>=0);",
+      "answer": "3次",
+      "explanation": "",
+      "id": 524
+    },
+    {
+      "type": "fill",
+      "question": "在C语言的赋值表达式中，赋值号左边必须是____。",
+      "answer": "变量",
+      "explanation": "",
+      "id": 525
+    },
+    {
+      "type": "fill",
+      "question": "运算符的结合性有____种。",
+      "answer": "2",
+      "explanation": "",
+      "id": 526
+    },
+    {
+      "type": "fill",
+      "question": "己有定义 :float f=13.8;, 则表达式 :(int)f% 3 的值是 ____。",
+      "answer": "1",
+      "explanation": "",
+      "id": 527
+    },
+    {
+      "type": "fill",
+      "question": "判断char型变量ch是否为大写字母的正确表达式是____。",
+      "answer": "ch>=’A’&&ch<=’Z’",
+      "explanation": "",
+      "id": 528
+    },
+    {
+      "type": "fill",
+      "question": "C语言中的字符数组中的一个元素存放____个字符。",
+      "answer": "1",
+      "explanation": "",
+      "id": 529
+    },
+    {
+      "type": "fill",
+      "question": "在C语言中，运算符++和—的运算量必须是 ____。",
+      "answer": "变量",
+      "explanation": "",
+      "id": 530
+    },
+    {
+      "type": "fill",
+      "question": "局部变量只在该____有效。",
+      "answer": "函数",
+      "explanation": "",
+      "id": 531
+    },
+    {
+      "type": "fill",
+      "question": "设char *s=”\\ta\\017bc”; 则指针变量s指向的字符串所占的字节数是 ____个",
+      "answer": "6",
+      "explanation": "",
+      "id": 532
+    },
+    {
+      "type": "fill",
+      "question": "在C语言中，十六进制整型常量以____ 作为前缀。",
+      "answer": "0x",
+      "explanation": "",
+      "id": 533
+    },
+    {
+      "type": "fill",
+      "question": "表达式3.6/6+1/2+55%10的值是 。____",
+      "answer": "5.6",
+      "explanation": "",
+      "id": 534
+    },
+    {
+      "type": "fill",
+      "question": "C语言的三种逻辑运算符中优先级最高的为____ 。",
+      "answer": "逻辑非!",
+      "explanation": "",
+      "id": 535
+    },
+    {
+      "type": "fill",
+      "question": "____ 可以被本文件中的其他函数所共用。",
+      "answer": "全局变量",
+      "explanation": "",
+      "id": 536
+    },
+    {
+      "type": "fill",
+      "question": "int a=2,b=3;float x=3.5,y=2.5;则表达式(float)(a+b)/2+(int)x%(int)y的值为 。____",
+      "answer": "3.5",
+      "explanation": "",
+      "id": 537
+    },
+    {
+      "type": "fill",
+      "question": "用数组元素作为函数的实参时，与用变量做实参一样，是____传递。",
+      "answer": "值",
+      "explanation": "",
+      "id": 538
+    },
+    {
+      "type": "fill",
+      "question": "按序排列的同类型变量的集合称为____",
+      "answer": "数组",
+      "explanation": "",
+      "id": 539
+    },
+    {
+      "type": "fill",
+      "question": "C语言中按函数在程序中出现的位置来分，函数的调用有函数语句、函数参数和____ 三种方式。",
+      "answer": "函数表达式",
+      "explanation": "",
+      "id": 540
+    },
+    {
+      "type": "fill",
+      "question": "如果被调用函数的实参列表包含多个实参，则各参数间用____ 隔开。（使用汉字填",
+      "answer": "逗号",
+      "explanation": "",
+      "id": 541
+    },
+    {
+      "type": "fill",
+      "question": "double d1=1.2,d2=2.4;将表达式d1+2*d2强制转换为整型值的语句是 。____",
+      "answer": "(int)(d1+2*d2);",
+      "explanation": "",
+      "id": 542
+    },
+    {
+      "type": "fill",
+      "question": "定义一个整型数组a____,则下标最大的数组元素为[a[9]] 。",
+      "answer": "10",
+      "explanation": "",
+      "id": 543
+    },
+    {
+      "type": "fill",
+      "question": "下列程序的输出结果是 ____。\nvoid fun(int *n)\n{  while( (*n)--);\nprintf(“%d”,++(*n));\n}\nmain()\n{  int  a=100;\nfun(&a);\n}",
+      "answer": "0",
+      "explanation": "",
+      "id": 544
+    },
+    {
+      "type": "fill",
+      "question": "char c=’\\010’；则变量c中包含字符的个数为____ 。",
+      "answer": "1",
+      "explanation": "",
+      "id": 545
+    },
+    {
+      "type": "fill",
+      "question": "运算符=的结合性是____ 。",
+      "answer": "自右至左",
+      "explanation": "",
+      "id": 546
+    },
+    {
+      "type": "fill",
+      "question": "若x为整型变量，执行语句x='b'-'A';后，x的值为____ 。",
+      "answer": "33",
+      "explanation": "",
+      "id": 547
+    },
+    {
+      "type": "fill",
+      "question": "x是整型变量，表达式：(x=8,x%=x+5)的值是 。____",
+      "answer": "8",
+      "explanation": "",
+      "id": 548
+    },
+    {
+      "type": "fill",
+      "question": "条件“2<x<3或x<-10”的C语言表达式是 ____。",
+      "answer": "x>2&&x<3||x<-10",
+      "explanation": "",
+      "id": 549
+    },
+    {
+      "type": "fill",
+      "question": "已知：int a____,*p=a;若“ printf(\"%d\",p);”的输出结果是200，那么：“ printf(\"%d\",p+1);”的输出结果是 。[204]",
+      "answer": "5",
+      "explanation": "",
+      "id": 550
+    },
+    {
+      "type": "fill",
+      "question": "把 al 、 a2 定义为长整型变量的定义语句是 。____",
+      "answer": "long int a1,a2;",
+      "explanation": "",
+      "id": 551
+    },
+    {
+      "type": "fill",
+      "question": "若已有定义语句：int k=7;，赋值表达式：k+=k%=k-3的值是 。____",
+      "answer": "6",
+      "explanation": "",
+      "id": 552
+    },
+    {
+      "type": "fill",
+      "question": "用来存放____的数组称为字符数组。",
+      "answer": "字符数据",
+      "explanation": "",
+      "id": 553
+    },
+    {
+      "type": "fill",
+      "question": "若m是一个三位数，则个位数字为 。____",
+      "answer": "m%10",
+      "explanation": "",
+      "id": 554
+    },
+    {
+      "type": "fill",
+      "question": "若有定义：double x____[5]；则x数组中列下标的上限为 。[4]",
+      "answer": "3",
+      "explanation": "",
+      "id": 555
+    },
+    {
+      "type": "fill",
+      "question": "当被调用函数的定义出现在主调函数的____，可以不加以声明。",
+      "answer": "前面",
+      "explanation": "",
+      "id": 556
+    },
+    {
+      "type": "fill",
+      "question": "在C语言中的标识符只能由3种字符组成，它们是。____",
+      "answer": "字母、数字、下划线",
+      "explanation": "",
+      "id": 557
+    },
+    {
+      "type": "fill",
+      "question": "int x=12, n=5;则执行表达式x%=(n%=2)后x的值为 。____",
+      "answer": "0",
+      "explanation": "",
+      "id": 558
+    },
+    {
+      "type": "fill",
+      "question": "执行下列语句：float a; int b; b=a=24.5/5; printf(“%f,%d” , a, b); 输出结果是 。____",
+      "answer": "4.900000,4",
+      "explanation": "",
+      "id": 559
+    },
+    {
+      "type": "fill",
+      "question": "在C语言中，二维数组元素的内存中的存放顺序是____",
+      "answer": "按行存放",
+      "explanation": "",
+      "id": 560
+    },
+    {
+      "type": "fill",
+      "question": "已有定义 :double x=3.5;, 则表达式 :x=(int)x+1 的值是 。____",
+      "answer": "4.0",
+      "explanation": "",
+      "id": 561
+    },
+    {
+      "type": "fill",
+      "question": "局部变量只在____有效。",
+      "answer": "该函数中",
+      "explanation": "",
+      "id": 562
+    },
+    {
+      "type": "fill",
+      "question": "在C语言程序中，符号常量的定义要使用 ____预处理命令。",
+      "answer": "宏定义",
+      "explanation": "",
+      "id": 563
+    },
+    {
+      "type": "fill",
+      "question": "C语言中每个变量和函数有两个属性：数据类型和数据的____ 类别。",
+      "answer": "存储",
+      "explanation": "",
+      "id": 564
+    },
+    {
+      "type": "fill",
+      "question": "已知:下面程序段中第一个printf语句的输出是200,则第二个printf语句的输出是  。【200】\nint  a____[4],*p=*a;\nprintf(\"%d\",a);\nprintf(\"%d\",p);",
+      "answer": "3",
+      "explanation": "",
+      "id": 565
+    },
+    {
+      "type": "fill",
+      "question": "若有定义：int b=7;float a=2.5,c=4.7;则表达式a+(int)(b/3*(int)(a+c)/2)%4的值为 。____",
+      "answer": "5.5",
+      "explanation": "",
+      "id": 566
+    },
+    {
+      "type": "fill",
+      "question": "如果一函数直接或间接地调用自身，这样的调用称为____ 。",
+      "answer": "递归调用",
+      "explanation": "",
+      "id": 567
+    },
+    {
+      "type": "fill",
+      "question": "以下程序的输出结果是 。____\nmain()\n{ int  x=0;\nsub(&x,8,1);\nprintf(\"%d\\n\",x);\n}\nsub(int  *a,int  n,int   k)\n{  if(k<=n)  sub(a,n/2,2*k);\n*a+=k;\n}",
+      "answer": "7",
+      "explanation": "",
+      "id": 568
+    },
+    {
+      "type": "fill",
+      "question": "int s=6;则表达式s%2+(s+1)%2的值为 。____",
+      "answer": "1",
+      "explanation": "",
+      "id": 569
+    },
+    {
+      "type": "fill",
+      "question": "int a=2,b=3;float x=3.5,y=2.5;则表达式(float)(a+b)/2+(int)x%(int)y的值为 。3.5",
+      "answer": "",
+      "explanation": "",
+      "id": 570
+    },
+    {
+      "type": "fill",
+      "question": "函数内部可以在复合语句中定义变量，这些变量在____ 的范围内有效。",
+      "answer": "该复合语句中",
+      "explanation": "",
+      "id": 571
+    },
+    {
+      "id": 572,
+      "type": "fill",
+      "question": "函数调用语句fun((a,b),(c,d,e));的实参个数是____。",
+      "answer": "2",
+      "explanation": ""
+    },
+    {
+      "id": 573,
+      "type": "fill",
+      "question": "函数调用语句func(rec1,rec2+rec3,(rec4,rec5));的实参个数是____。",
+      "answer": "3",
+      "explanation": ""
+    },
+    {
+      "id": 574,
+      "type": "fill",
+      "question": "函数的实参传递到形参有两种方式：和。",
+      "answer": "值传递、引用传递",
+      "explanation": ""
+    },
+    {
+      "id": 575,
+      "type": "fill",
+      "question": "C语言函数返回类型的默认定义类型是____。",
+      "answer": "int",
+      "explanation": ""
+    },
+    {
+      "id": 576,
+      "type": "fill",
+      "question": "可以将被调函数中得到的值返回给主调函数的语句是____。",
+      "answer": "return",
+      "explanation": ""
+    },
+    {
+      "id": 577,
+      "type": "fill",
+      "question": "在C语言中，当定义一个函数的类型为void时，说明执行该函数____。",
+      "answer": "不返回值",
+      "explanation": ""
+    },
+    {
+      "id": 578,
+      "type": "fill",
+      "question": "若函数定义为 int data(){ float x=9.9; return(x); } 则函数返回的值是____。",
+      "answer": "9",
+      "explanation": ""
+    },
+    {
+      "id": 579,
+      "type": "fill",
+      "question": "在C语言中，若函数的形参是整型变量，而对应的实参是整型数，则形实结合的方式是____传递。",
+      "answer": "值",
+      "explanation": ""
+    },
+    {
+      "id": 580,
+      "type": "fill",
+      "question": "函数fun的功能是计算x的n次方，主函数中调用fun计算 m=a⁴+b⁴-(a+b)³ 的调用语句为____。",
+      "answer": "m = fun(a, 4) + fun(b, 4) - fun(a + b, 3);",
+      "explanation": ""
+    },
+    {
+      "id": 581,
+      "type": "fill",
+      "question": "已知函数定义：void dothat(int n, double x) { ...... }，其函数声明的两种写法为____和____。",
+      "answer": "void dothat(int, double); 、void dothat(int n, double x);",
+      "explanation": ""
+    },
+    {
+      "id": 582,
+      "type": "fill",
+      "question": "在一个函数内部调用另一个函数的调用方式称为____。在一个函数内部直接或间接调用该函数称为函数____的调用方式。",
+      "answer": "嵌套、递归",
+      "explanation": ""
+    },
+    {
+      "id": 583,
+      "type": "fill",
+      "question": "对于以下递归函数f，调用f(4)的返回值是____。",
+      "answer": "10",
+      "explanation": ""
+    },
+    {
+      "id": 584,
+      "type": "fill",
+      "question": "函数pi的功能是根据近似公式求π值。请在下面的函数中填空：s = s + ____; return(sqrt(6 * s));",
+      "answer": "1.0/(i*i)",
+      "explanation": ""
+    },
+    {
+      "id": 585,
+      "type": "fill",
+      "question": "C语言变量按其作用域分为____和____。按其生存期分为____和____。",
+      "answer": "局部变量、全局变量、动态存储变量、静态存储变量",
+      "explanation": ""
+    },
+    {
+      "id": 586,
+      "type": "fill",
+      "question": "凡在函数中未指定存储类别的局部变量，其默认的存储类别为____。",
+      "answer": "auto",
+      "explanation": ""
+    },
+    {
+      "id": 587,
+      "type": "fill",
+      "question": "被调用函数执行结束时，此函数中定义的____类型的变量不被释放。",
+      "answer": "静态[或者]static",
+      "explanation": ""
+    },
+    {
+      "id": 588,
+      "type": "fill",
+      "question": "在一个C程序中，若要定义一个只允许本文件中函数使用的全局变量，则该变量需要定义的存储类别为____。",
+      "answer": "static",
+      "explanation": ""
+    },
+    {
+      "id": 589,
+      "type": "fill",
+      "question": "变量赋初值可以在两个阶段：即____和____。",
+      "answer": "编译阶段、运行阶段",
+      "explanation": ""
+    },
+    {
+      "id": 590,
+      "type": "fill",
+      "question": "设有char a,b; 若要通过 a&b运算屏蔽掉a中的其它位，只保留第1和第7位（右起为第0位），则b的二进制数是____。",
+      "answer": "10000010",
+      "explanation": ""
+    },
+    {
+      "id": 591,
+      "type": "fill",
+      "question": "测试char型变量a的第五位是否为1的表达式是____。",
+      "answer": "a & 0x20",
+      "explanation": ""
+    },
+    {
+      "id": 592,
+      "type": "fill",
+      "question": "将int型变量low中的低字节和int型变量high中的高字节合并放入int型变量s中的表达式是____。",
+      "answer": "s = (high & 0xFF000000) | (low & 0xFF)",
+      "explanation": ""
+    },
+    {
+      "id": 593,
+      "type": "fill",
+      "question": "表达式((4|1)&3)的值是____。",
+      "answer": "1",
+      "explanation": ""
+    },
+    {
+      "id": 594,
+      "type": "fill",
+      "question": "表达式 10 << 3 + 1 的值是____。",
+      "answer": "160",
+      "explanation": ""
+    },
+    {
+      "id": 595,
+      "type": "fill",
+      "question": "设 int a=-3，b=7，c=-1；则执行 (a==0) && (a = (a % b) < (b / c)) 后变量 a 的值是____。",
+      "answer": "-3",
+      "explanation": ""
+    },
+    {
+      "id": 596,
+      "type": "fill",
+      "question": "写出条件“y能被4整除但不能被100整除，或y能被400整除也能被100整除”的C语言表达式____。",
+      "answer": "(y%4==0&&y%100!=0)||(y%400==0)",
+      "explanation": ""
+    },
+    {
+      "id": 597,
+      "type": "fill",
+      "question": "判断整型变量n是否是负的偶数的C语言表达式为____。",
+      "answer": "n<0&&n%2==0",
+      "explanation": ""
+    },
+    {
+      "id": 598,
+      "type": "fill",
+      "question": "判断变量a、b、c的值是否是一个等差数列中连续三项的C语言表达式为____。",
+      "answer": "b - a == c - b",
+      "explanation": ""
+    },
+    {
+      "id": 599,
+      "type": "fill",
+      "question": "C语句可以分为____、、、____和____五种类型。C控制语句有____种。",
+      "answer": "控制语句 、函数调用语句 、表达式语句 、空语句 、复合语句 、6",
+      "explanation": ""
+    },
+    {
+      "id": 600,
+      "type": "fill",
+      "question": "复合语句是用一对____界定的语句块。",
+      "answer": "花括号[或者]{}",
+      "explanation": ""
+    },
+    {
+      "id": 601,
+      "type": "fill",
+      "question": "C语言本身不提供输入输出语句，其输入和输出操作是由____来实现的。",
+      "answer": "函数",
+      "explanation": ""
+    },
+    {
+      "id": 602,
+      "type": "fill",
+      "question": "一般地，调用标准字符或格式输入输出库函数时，文件开头应有以下预编译命令：____。",
+      "answer": "#include <stdio.h>",
+      "explanation": ""
+    },
+    {
+      "id": 603,
+      "type": "fill",
+      "question": "在执行switch结构时，能够立即退出该结构的语句是____。",
+      "answer": "break",
+      "explanation": ""
+    },
+    {
+      "id": 604,
+      "type": "fill",
+      "question": "C语言三个循环语句分别是____语句、____语句和 ____语句。",
+      "answer": "while 、do-while 、for",
+      "explanation": ""
+    },
+    {
+      "id": 605,
+      "type": "fill",
+      "question": "至少执行一次循环体的循环语句是____。",
+      "answer": "do-while",
+      "explanation": ""
+    },
+    {
+      "id": 606,
+      "type": "fill",
+      "question": "C语言允许循环嵌套使用____层。",
+      "answer": "多",
+      "explanation": ""
+    },
+    {
+      "id": 607,
+      "type": "fill",
+      "question": "continue语句可以出现在for、while和____语句中。",
+      "answer": "do-while",
+      "explanation": ""
+    },
+    {
+      "id": 608,
+      "type": "fill",
+      "question": "在大多数编程语言中，最通用的循环语句是____。",
+      "answer": "for",
+      "explanation": ""
+    },
+    {
+      "id": 609,
+      "type": "fill",
+      "question": "用下面的scanf函数输入数据，使a=3，b=7，x=8.5，y=71.82，c1='A'，c2='a'，写出运行时从键盘上的数据输入形式____。",
+      "answer": "a=3 b=7 8.5 71.82 A a",
+      "explanation": ""
+    },
+    {
+      "id": 610,
+      "type": "fill",
+      "question": "C语言数组的下标总是从____开始，不可以为负数；数组各个元素具有相同的____。",
+      "answer": "0 、数据类型",
+      "explanation": ""
+    },
+    {
+      "id": 611,
+      "type": "fill",
+      "question": "在C语言中，二维数组的元素在内存中的存放顺序是____。",
+      "answer": "按行顺序存放，先存放第一行的元素，再存放第二行的元素",
+      "explanation": ""
+    },
+    {
+      "id": 612,
+      "type": "fill",
+      "question": "在C语言中，一个二维数组可以看成若干个____数组。",
+      "answer": "一维",
+      "explanation": ""
+    },
+    {
+      "id": 613,
+      "type": "fill",
+      "question": "若有定义：int a[3][4]={{1,2},{0},{4,6,8,10}};则初始化后a[1][2]的值为____，a[2][1]得到的值为____。",
+      "answer": "0 、6",
+      "explanation": ""
+    },
+    {
+      "id": 614,
+      "type": "fill",
+      "question": "若有定义：double x[3][5];则x数组中行下标的上限为____，列下标的上限为____。",
+      "answer": "2 、4",
+      "explanation": ""
+    },
+    {
+      "id": 615,
+      "type": "fill",
+      "question": "字符串是以____为结束标志的一维字符数组。若有定义：char a[]=\"\";则a数组的长度是____。",
+      "answer": "\\0 、1",
+      "explanation": ""
+    },
+    {
+      "id": 616,
+      "type": "fill",
+      "question": "字符串\"ab\\n\\012\"\"的长度是____。",
+      "answer": "8（具体依原解析）",
+      "explanation": ""
+    },
+    {
+      "id": 617,
+      "type": "fill",
+      "question": "若有定义：char a[]=\"abcdefg\",b[10]=\"abcdefg\";语句printf(\"%d %d\", sizeof(a),sizeof(b));执行后的输出结果是____。",
+      "answer": "8 10",
+      "explanation": ""
+    },
+    {
+      "id": 618,
+      "type": "fill",
+      "question": "欲为字符串S1输入\"Hello World!\"，其语句是____。",
+      "answer": "gets(S1);",
+      "explanation": ""
+    },
+    {
+      "id": 619,
+      "type": "fill",
+      "question": "使用字符串函数将字符串S1复制到字符串S2中，其语句是____。",
+      "answer": "strcpy(S2,S1);",
+      "explanation": ""
+    },
+    {
+      "id": 620,
+      "type": "fill",
+      "question": "如果在程序中调用了strcat函数，则需要预处理命令____。如果调用了gets函数，则需要预处理命令____。",
+      "answer": "#include <string.h> 、#include <stdio.h>",
+      "explanation": ""
+    },
+    {
+      "id": 621,
+      "type": "fill",
+      "question": "程序中使用了字符运算函数(如isupper)，则需要预处理命令____。",
+      "answer": "#include <ctype.h>",
+      "explanation": ""
+    },
+    {
+      "id": 622,
+      "type": "fill",
+      "question": "若有定义：char a[]=\"windows\",b[]=\"9x\";则执行语句printf(\"%s\", strcat(a,b));后的输出结果为____。",
+      "answer": "windows9x",
+      "explanation": ""
+    },
+    {
+      "id": 623,
+      "type": "fill",
+      "question": "计算机技术中，为解决一个特定问题而采取的特定的有限的步骤称为____。",
+      "answer": "算法",
+      "explanation": ""
+    },
+    {
+      "id": 624,
+      "type": "fill",
+      "question": "算法运行过程中所耗费的时间称为算法的____。",
+      "answer": "时间代价（或时间复杂度）",
+      "explanation": ""
+    },
+    {
+      "id": 625,
+      "type": "fill",
+      "question": "直接或间接地调用自身的算法称为____。",
+      "answer": "递归",
+      "explanation": ""
+    },
+    {
+      "id": 626,
+      "type": "fill",
+      "question": "算法的复杂度主要包括____复杂度和____复杂度。",
+      "answer": "时间、空间",
+      "explanation": ""
+    },
+    {
+      "id": 627,
+      "type": "fill",
+      "question": "计算下面程序段的时间复杂度：for (i=0; i<n; i++) for (j=0; j<m; j++) A[i][j]=0;",
+      "answer": "O(mn)",
+      "explanation": ""
+    },
+    {
+      "id": 628,
+      "type": "fill",
+      "question": "计算下面程序段的时间复杂度：i=1; while(i<=n) i=i*2;",
+      "answer": "O(log n)",
+      "explanation": ""
+    },
+    {
+      "id": 629,
+      "type": "fill",
+      "question": "计算下面算法的时间复杂度：Sum(int n){ int sum=0; for(i=1;i<=n;i++){ p=1; for(j=1;j<=i;j++) p=p*j; sum=sum+p; } return sum; }",
+      "answer": "O(n^2)",
+      "explanation": ""
+    }
+  ]
+}
