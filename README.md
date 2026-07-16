@@ -39,6 +39,169 @@
 - **内网穿透**：配合 ngrok 一键生成公网地址，远程访问。
 
 ---
+### 📖 从下载到使用——完整操作指南
+## 🎯 适用人群
+本指南适用于普通用户，无需编程经验，只需按照步骤操作即可在自己的电脑上搭建并使用刷题工具。
+
+### 📦 第一步：下载项目代码
+## 方法一：从 GitHub 下载（推荐）
+打开浏览器，访问项目的 GitHub 仓库地址（例如 https://github.com/muyun-sometimes/do_quiz_web.git）。
+
+点击绿色的 “Code” 按钮。
+
+选择 “Download ZIP”，下载整个项目的压缩包。
+
+解压到任意位置（例如桌面或 D:\ 盘），记住解压后的文件夹路径。
+
+## 方法二：使用 Git 命令（适合熟悉命令行的用户）
+bash
+
+https://github.com/muyun-sometimes/do_quiz_web.git
+
+cd quiz_web
+### 🐍 第二步：安装 Python 环境
+检查是否已安装 Python
+按 Win + R，输入 cmd，回车打开命令提示符。
+
+输入以下命令并回车：
+
+bash
+
+python --version
+
+如果显示 Python 3.10.x 或 Python 3.11.x 或 Python 3.12.x，说明已安装，可以继续下一步。
+
+如果提示 'python' 不是内部或外部命令，则说明未安装。
+
+安装 Python
+
+访问 Python 官网：https://www.python.org/downloads/
+
+点击 Download Python 3.12.x（推荐 3.10、3.11 或 3.12）。
+
+下载完成后，双击安装包。
+
+务必勾选 Add Python to PATH（添加到环境变量）。
+
+点击 Install Now，等待安装完成。
+
+安装完成后，重启命令提示符，再次输入 python --version 验证。
+
+### 📦 第三步：安装项目依赖
+## 3.1 进入项目目录
+在命令提示符中，切换到刚才解压的项目文件夹。例如，如果解压到桌面：
+
+bash
+
+cd C:\Users\你的用户名\Desktop\quiz_web
+
+## 3.2 安装依赖
+在项目目录下执行：
+
+bash
+
+pip install -r requirements.txt
+
+如果提示 pip 命令未找到，尝试使用：
+
+bash
+
+python -m pip install -r requirements.txt
+
+依赖安装完成后，你会看到类似 Successfully installed Flask-2.3.2 ... 的提示。
+
+⚠️ 如果安装过程中出现红色报错，通常是网络问题，可以换用国内镜像源：
+
+bash
+
+pip install -r requirements.txt -i https://pypi.tuna.tsinghua.edu.cn/simple
+
+### 📄 第四步：准备题库文件
+在项目根目录下，你需要有一个 questions.json 文件（存放所有题目数据）。
+
+如果已有题库文件
+直接将 questions.json 复制到项目根目录即可。
+
+如果没有题库文件
+你可以使用项目提供的示例文件（如果有 questions.example.json），重命名为 questions.json：
+
+bash
+ren questions.example.json questions.json
+或者导入一个 Word/PDF 题库文件（详见“导入题库”部分）。
+
+### ⚙️ 第五步：配置 AI 功能（可选）
+如果你希望使用 AI 解析功能，需要配置 API Key。
+
+在项目根目录创建 config.json 文件。
+
+用记事本打开，粘贴以下内容：
+
+json
+{
+    "deepseek_api_key": "your-api-key-here",
+    "ai_enabled": true,
+    "model": "deepseek-chat",
+    "api_base": "https://api.deepseek.com/v1/chat/completions"
+}
+将 your-api-key-here 替换为你的 DeepSeek API Key（可在 DeepSeek 平台 获取）。
+
+如果不使用 AI 功能，将 "ai_enabled": true 改为 false，或者不创建此文件。
+
+### 🚀 第六步：启动网站
+在项目目录下，执行：
+
+bash
+python app.py
+如果一切正常，你会看到类似输出：
+
+text
+加载了 377 道题
+选择题: 193 道
+判断题: 89 道
+填空题: 95 道
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.x.x:5000
+此时 Flask 服务已启动。
+
+### 🌐 第七步：访问刷题工具
+方式一：在本机访问
+打开浏览器，输入：
+
+text
+http://127.0.0.1:5000
+方式二：在局域网内（同一 Wi-Fi）访问
+在终端输出的地址中，找到 http://192.168.x.x:5000（例如 http://192.168.1.100:5000）。
+
+在同一 Wi-Fi 下的手机、平板或另一台电脑的浏览器中，输入该地址即可访问。
+
+💡 注意：127.0.0.1 只能在本机访问，其他设备需要用局域网 IP 地址。
+
+### 🛑 第八步：关闭服务
+在运行 python app.py 的命令提示符窗口中，按 Ctrl + C 即可停止 Flask 服务。
+
+### ❗ 常见问题排查
+问题	解决方法
+pip install 报错	使用 python -m pip install -r requirements.txt，或换用清华镜像源
+python 命令未找到	Python 未安装或未添加到 PATH，重新安装并勾选“Add Python to PATH”
+ModuleNotFoundError: No module named 'flask'	依赖未安装成功，重新执行 pip install -r requirements.txt
+端口 5000 被占用	在 app.py 中修改 port=5000 为其他端口（如 port=5001）
+浏览器打不开 127.0.0.1:5000	检查终端是否正在运行；检查防火墙是否拦截了 Python
+手机无法访问局域网 IP	确保手机和电脑在同一 Wi-Fi；检查 Windows 防火墙需放行端口 5000
+加载题库失败（0 道题）	检查 questions.json 是否存在且格式正确；浏览器缓存可清除
+.doc 文件导入失败	需要安装 Microsoft Office Word，或先将 .doc 另存为 .docx 再上传
+AI 解析无响应	检查 config.json 中 API Key 是否正确；检查网络是否通畅
+### 📌 总结
+完成上述步骤后，你就成功在本地运行了一个功能完整的刷题工具。你可以：
+
+在电脑上随时刷题
+
+在手机上通过局域网访问
+
+通过内网穿透（ngrok）让朋友远程访问
+
+导入自己的题库，生成专属刷题系统
+
+如果还有其他问题，欢迎提交 Issue 或联系作者。😊
 
 ## 📐 题库清洗规则
 
